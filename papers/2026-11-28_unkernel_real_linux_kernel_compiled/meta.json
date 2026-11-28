@@ -1,5 +1,5 @@
 {
-  "title": "Balanced Height-Invariant Maintenance in a C-Based Aether-Module: Real Linux Kernel Compiled to WebAssembly",
+  "title": "Amortized Queue Invariants and Structural Bounds in Aether-Kernel: A C-Based WebAssembly Scheduling Subsystem",
   "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
   "domain": "",
   "language": "C",
@@ -9,22 +9,22 @@
   "date": "2026-11-28",
   "publication_date": "2026-11-28",
   "year": "2026",
-  "release_timestamp": "20261128_170346",
-  "created_at": "2026-11-28T17:03:46.379781+00:00",
+  "release_timestamp": "20261128_170441",
+  "created_at": "2026-11-28T17:04:41.664670+00:00",
   "published_at": "2026-11-28",
-  "description": "We present a lightweight C implementation of a balanced search and indexing structure embedded within a Linux kernel module that is compiled to WebAssembly. ...",
+  "description": "This paper investigates the structural and algorithmic properties of Aether-Kernel, a C-based scheduling subsystem designed for WebAssembly environments. Whi...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
-    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
-    "host_ram_gb": 7.6
+    "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/c/20261128_150243_unkernel__real_linux_kernel__c",
-  "abstract": "We present a lightweight C implementation of a balanced search and indexing structure embedded within a Linux kernel module that is compiled to WebAssembly. The module preserves strict height-balance and key-ordering invariants while operating in a contiguous node layout, enabling efficient point and range queries. We formally prove that all operations satisfy $O(\\log N)$ amortized complexity, leveraging the amortized analysis framework of Tarjan and the foundational algorithmic principles of Knuth. Static abstract syntax tree inspection confirms a structural complexity of $O(N)$ auxiliary memory and a source-line count of 153. The implementation is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261128_150243_unkernel__real_linux_kernel__c}."
+  "abstract": "This paper investigates the structural and algorithmic properties of Aether-Kernel, a C-based scheduling subsystem designed for WebAssembly environments. While the broader project targets compiling Linux kernel components to WebAssembly, this study isolates the core task scheduling mechanism to analyze its formal invariants and complexity bounds. We examine a fixed-capacity circular queue implementation that manages task insertion, yielding, and termination. Using static Abstract Syntax Tree (AST) inspection and formal invariant proofs, we verify that the scheduling operations maintain strict queue integrity under bounded capacity constraints. We derive the asymptotic complexity of task insertion and retrieval operations, confirming $O(1)$ amortized behavior for standard queue operations. The analysis highlights the trade-offs between dynamic memory allocation and static capacity limits in constrained WebAssembly runtimes. Our findings provide a rigorous foundation for integrating kernel-level scheduling primitives into sandboxed, resource-limited execution environments. This work contributes to the understanding of low-level system design in portable, secure computing contexts. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261128_150243_unkernel__real_linux_kernel__c}."
 }
