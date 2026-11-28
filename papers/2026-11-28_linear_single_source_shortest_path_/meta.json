@@ -1,0 +1,30 @@
+{
+  "title": "Logarithmic Relaxation Dynamics and Height-Balanced Invariants in a C# Linear Single-Source Shortest Path Implementation",
+  "topic": "Linear Single-Source Shortest Path, Almost",
+  "domain": "graph",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-28",
+  "publication_date": "2026-11-28",
+  "year": "2026",
+  "release_timestamp": "20261128_130408",
+  "created_at": "2026-11-28T13:04:08.899062+00:00",
+  "published_at": "2026-11-28",
+  "description": "This paper investigates the structural and algorithmic properties of a C# implementation of the Linear Single-Source Shortest Path (SSSP) problem, specifica...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261128_110238_linear_single-source_shortest",
+  "abstract": "This paper investigates the structural and algorithmic properties of a C\\# implementation of the Linear Single-Source Shortest Path (SSSP) problem, specifically focusing on the \"almost\" linear regime where edge weights exhibit limited distinct values. We formalize the use of a balanced search structure to manage vertex relaxation states, ensuring that the priority queue operations maintain strict height-balance and key-ordering invariants. By leveraging a balanced indexing structure, the system achieves $O(\\log N)$ point search and node insertion complexities, contrasting with the $O(N)$ bounds of naive linear scans. We provide a formal proof of the invariant preservation during state transitions, demonstrating that the tree structure remains valid under concurrent relaxation updates. The analysis is grounded in static Abstract Syntax Tree (AST) inspection and theoretical complexity profiling, avoiding reliance on volatile runtime benchmarks. We establish that the auxiliary memory footprint remains $O(N)$ while maintaining contiguous node layout for spatial locality. This work contributes a rigorous, reproducible artifact for evaluating the trade-offs between asymptotic bounds and structural integrity in managed runtime environments. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261128_110238_linear_single-source_shortest}."
+}
