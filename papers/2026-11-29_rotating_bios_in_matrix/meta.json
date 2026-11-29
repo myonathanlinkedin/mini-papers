@@ -1,0 +1,30 @@
+{
+  "title": "In-Place Rotation of Square Matrices in Rust: Invariants, Complexity, and Empirical Performance",
+  "topic": "Rotating bios in Matrix",
+  "domain": "concurrency, matrix",
+  "language": "Rust",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-29",
+  "publication_date": "2026-11-29",
+  "year": "2026",
+  "release_timestamp": "20261129_200400",
+  "created_at": "2026-11-29T20:04:00.113730+00:00",
+  "published_at": "2026-11-29",
+  "description": "Rotating a square matrix in place is a canonical problem in systems programming, yet its formal invariants and empirical performance on modern hardware remai...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 751.82,
+    "p99_latency_us": 828.73,
+    "throughput_ops_sec": 1330105.2,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/rust/20261129_190244_rotating_bios_in_matrix",
+  "abstract": "Rotating a square matrix in place is a canonical problem in systems programming, yet its formal invariants and empirical performance on modern hardware remain under-explored. We present a Rust implementation that performs a 90\u00b0 clockwise rotation layer by layer, preserving the matrix's square shape and element ordering. The algorithm achieves an asymptotic time bound of $\\Theta(n^2)$ for an $n \\times n$ matrix, as proven by a simple invariant argument. Empirical evaluation on an AMD EPYC 9V74 80-Core Processor (1 core / 2 threads, 7.7~GB RAM, Linux 7.0.0-1020-azure) yields a mean latency of 751.82 \\textmu{}s, a throughput of 1,330,105 ops/s, and a P99 tail latency of 828.73 \\textmu{}s over 30 iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261129_190244_rotating_bios_in_matrix}."
+}
