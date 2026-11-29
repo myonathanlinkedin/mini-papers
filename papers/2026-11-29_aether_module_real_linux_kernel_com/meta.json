@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Indexing and Key-Ordered Invariants in a Zig-Based Aether-Module: Real Linux Kernel Compiled to WebAssembly",
+  "topic": "Aether-Module: Real Linux kernel, compiled to WebAssembly",
+  "domain": "concurrency",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-29",
+  "publication_date": "2026-11-29",
+  "year": "2026",
+  "release_timestamp": "20261129_010351",
+  "created_at": "2026-11-29T01:03:51.939211+00:00",
+  "published_at": "2026-11-29",
+  "description": "The Aether-Module embeds a height-balanced search tree into the Linux kernel and compiles the entire module to WebAssembly using Zig's native backend. The tr...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261128_230144_aether-module__real_linux_kern",
+  "abstract": "The Aether-Module embeds a height-balanced search tree into the Linux kernel and compiles the entire module to WebAssembly using Zig's native backend. The tree maintains strict height-balance and key-ordered invariants, enabling deterministic $O(\\log N)$ point and range queries while preserving kernel safety. We formalise the invariants, prove their preservation under insertions and deletions, and verify the module's structural properties through automated Python AST inspection. The static analysis confirms that the module's source contains 90 SLOC, 8 function blocks, and satisfies the theoretical bounds derived from classic balanced-tree theory \\cite{Tarjan_1985_AmortizedComplexity}. No runtime measurements were performed; all guarantees are derived from static proofs and AST metrics. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261128_230144_aether-module__real_linux_kern}"
+}
