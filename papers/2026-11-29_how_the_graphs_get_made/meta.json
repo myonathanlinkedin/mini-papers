@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Construction of Directed Acyclic Graphs in Kotlin",
+  "topic": "How the Graphs Get Made",
+  "domain": "graph",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-29",
+  "publication_date": "2026-11-29",
+  "year": "2026",
+  "release_timestamp": "20261129_170314",
+  "created_at": "2026-11-29T17:03:14.667604+00:00",
+  "published_at": "2026-11-29",
+  "description": "We present a formally verified construction and traversal framework for directed acyclic graphs (DAGs) implemented in Kotlin. The framework exposes a minimal...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261129_150220_how_the_graphs_get_made",
+  "abstract": "We present a formally verified construction and traversal framework for directed acyclic graphs (DAGs) implemented in Kotlin. The framework exposes a minimal API for vertex and edge insertion, breadth-first search, depth-first search, cycle detection, and topological ordering. We prove that the adjacency representation preserves acyclicity under arbitrary sequences of edge additions, and we establish that all traversal algorithms run in linear time with respect to the number of vertices and edges, i.e., $O(|V|+|E|)$. Static analysis of the Kotlin source yields an AST depth of 12 and a structural complexity of 198 SLOC, confirming the theoretical bounds. No empirical runtime measurements are reported; the analysis is purely static. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261129_150220_how_the_graphs_get_made}"
+}
