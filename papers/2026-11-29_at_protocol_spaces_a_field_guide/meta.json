@@ -1,0 +1,30 @@
+{
+  "title": "SpaceTree: Height-Balanced Invariants and Asymptotic Guarantees in Kotlin",
+  "topic": "AT Protocol Spaces: A Field Guide",
+  "domain": "concurrency",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-29",
+  "publication_date": "2026-11-29",
+  "year": "2026",
+  "release_timestamp": "20261129_140350",
+  "created_at": "2026-11-29T14:03:50.285954+00:00",
+  "published_at": "2026-11-29",
+  "description": "The SpaceTree data structure implements a height-balanced hierarchical index for path-based namespaces in Kotlin. It supports insertion, deletion, and lookup...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261129_110217_at_protocol_spaces__a_field_gu",
+  "abstract": "The SpaceTree data structure implements a height-balanced hierarchical index for path-based namespaces in Kotlin. It supports insertion, deletion, and lookup in logarithmic time while preserving a strict key-ordered invariant across all nodes. The design follows a balanced search tree model, yielding an asymptotic bound of $O(\\log N)$ for point and range queries and for node rebalancing operations, as established by classical amortized analysis \\cite{Tarjan_1985_AmortizedComplexity}. Formal invariants are proven using structural induction, and the implementation is verified through automated AST inspection on a single-core Xeon host. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261129_110217_at_protocol_spaces__a_field_gu}."
+}
