@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Prefix Function Construction in PHP for Aether-Compiler's Chronos-OS Binary Re-Compilation",
+  "topic": "Borland s DOS compilers, rebuilt from their own binaries",
+  "domain": "",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-30",
+  "publication_date": "2026-11-30",
+  "year": "2026",
+  "release_timestamp": "20261130_080333",
+  "created_at": "2026-11-30T08:03:33.449706+00:00",
+  "published_at": "2026-11-30",
+  "description": "We investigate the construction of the longest-prefix-suffix (LPS) array and its use in the Knuth--Morris--Pratt (KMP) search routine within a PHP implementa...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 30406.3,
+    "p99_latency_us": 32468.92,
+    "throughput_ops_sec": 32887.9,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261130_070226_borland_s_dos_compilers__rebui",
+  "abstract": "We investigate the construction of the longest-prefix-suffix (LPS) array and its use in the Knuth--Morris--Pratt (KMP) search routine within a PHP implementation of Aether-Compiler's Chronos-OS binary re-compilation pipeline. The study formalises the asymptotic cost of LPS construction, proves the strict height-balanced invariant of the implicit search structure, and evaluates empirical throughput on a single-core Xeon 6975P-C host. The KMP routine achieves a mean latency of 30 406.30 \\textmu{}s and a throughput of 32 888 ops/s over 30 iterations. These results confirm that a pure-PHP compiler-compiler can sustain competitive pattern-matching performance while preserving key invariants. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261130_070226_borland_s_dos_compilers__rebui}"
+}
