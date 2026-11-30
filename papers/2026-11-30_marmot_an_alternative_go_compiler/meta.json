@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Preservation in Aether-Compiler: A Haskell-Based Balanced Search Tree for Go Semantic Analysis",
+  "topic": "Marmot, an Alternative Go Compiler",
+  "domain": "concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-11-30",
+  "publication_date": "2026-11-30",
+  "year": "2026",
+  "release_timestamp": "20261130_020421",
+  "created_at": "2026-11-30T02:04:21.432650+00:00",
+  "published_at": "2026-11-30",
+  "description": "Aether-Compiler implements a Go-like language in Haskell using a self-balancing binary search tree to manage symbol tables and control-flow graphs. The tree ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261129_230256_marmot__an_alternative_go_comp",
+  "abstract": "Aether-Compiler implements a Go-like language in Haskell using a self-balancing binary search tree to manage symbol tables and control-flow graphs. The tree guarantees strict height-balance, ensuring that all search, insertion, and rebalancing operations execute in $O(\\log N)$ time. We formalise the height-balance invariant, prove its preservation under the compiler's update semantics, and verify the invariant through automated AST inspection and static analysis on an AMD EPYC 9V74 platform. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261129_230256_marmot__an_alternative_go_comp}. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261129_230256_marmot__an_alternative_go_comp}"
+}
