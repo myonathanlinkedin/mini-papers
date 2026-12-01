@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced GPU-Resident Balanced Search for Timing-Predictable Sensor Processing in C++",
+  "topic": "GPU-resident Execution for Timing-predictable Sensor Processing Systems",
+  "domain": "concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-01",
+  "publication_date": "2026-12-01",
+  "year": "2026",
+  "release_timestamp": "20261201_230351",
+  "created_at": "2026-12-01T23:03:51.562688+00:00",
+  "published_at": "2026-12-01",
+  "description": "We present a GPU-resident execution framework that embeds a strictly height-balanced balanced search tree into a contiguous memory layout, enabling determini...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261012_090120_gpu-resident_execution_for_tim",
+  "abstract": "We present a GPU-resident execution framework that embeds a strictly height-balanced balanced search tree into a contiguous memory layout, enabling deterministic scheduling of sensor-processing tasks in real-time C++ applications. The kernel performs point and range queries in $O(\\log N)$ time while preserving a key-ordered invariant across all nodes. A lightweight scheduler maps periodic tasks to GPU streams, guaranteeing that each job completes before its deadline under the assumption of bounded kernel launch latency. Formal invariants are proven by induction on the tree height, and static analysis confirms that the implementation satisfies the required asymptotic bounds. No empirical wall-clock measurements are reported; the analysis relies on AST inspection and theoretical reasoning. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261012_090120_gpu-resident_execution_for_tim}"
+}
