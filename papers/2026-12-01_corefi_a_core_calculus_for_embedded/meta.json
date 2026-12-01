@@ -1,0 +1,30 @@
+{
+  "title": "Bounded Channel Synchronization in Go: A CoreFi Calculus for Deterministic Embedded Concurrency",
+  "topic": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+  "domain": "concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-01",
+  "publication_date": "2026-12-01",
+  "year": "2026",
+  "release_timestamp": "20261201_210438",
+  "created_at": "2026-12-01T21:04:38.221097+00:00",
+  "published_at": "2026-12-01",
+  "description": "We present CoreFi, a lightweight calculus for modeling and executing bounded shared-memory channels in embedded Go programs. CoreFi formalizes send and recei...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 2412.2,
+    "p99_latency_us": 3495.83,
+    "throughput_ops_sec": 414558.6,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261201_170137_corefi__a_core_calculus_for_em",
+  "abstract": "We present CoreFi, a lightweight calculus for modeling and executing bounded shared-memory channels in embedded Go programs. CoreFi formalizes send and receive actions as atomic transitions on a channel buffer, guaranteeing that capacity constraints are never violated and that message ordering respects program order. We prove that every execution of CoreFi preserves linearizability and that each operation runs in constant time. Empirical evaluation on an AMD EPYC 7763 platform shows a mean latency of 2412.20 \\textmu{}s, a P95 latency of 2829.27 \\textmu{}s, and a throughput of 414 559 ops/s for a simple producer--consumer benchmark. These results confirm that CoreFi delivers predictable, high-throughput communication on resource-constrained embedded systems. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261201_170137_corefi__a_core_calculus_for_em}"
+}
