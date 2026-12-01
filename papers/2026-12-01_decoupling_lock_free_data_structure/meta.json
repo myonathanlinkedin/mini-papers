@@ -1,0 +1,30 @@
+{
+  "title": "Decoupling Lock-Free Stack Operations from Memory Reclamation: A Static Analysis Perspective in Zig",
+  "topic": "Decoupling lock-free data structures from memory reclamation for static analysis",
+  "domain": "lock-free, concurrency, allocator",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-01",
+  "publication_date": "2026-12-01",
+  "year": "2026",
+  "release_timestamp": "20261201_170629",
+  "created_at": "2026-12-01T17:06:29.194649+00:00",
+  "published_at": "2026-12-01",
+  "description": "Lock-free data structures are widely used in concurrent systems, yet their correctness proofs often assume a tightly coupled memory reclamation scheme. This ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261201_130127_decoupling_lock-free_data_stru",
+  "abstract": "Lock-free data structures are widely used in concurrent systems, yet their correctness proofs often assume a tightly coupled memory reclamation scheme. This work introduces a decoupled design for a lock-free stack in Zig that separates node allocation from reclamation, enabling static analysis of safety properties without runtime interference. We formalize the push and pop operations, prove linearizability, and establish that each operation runs in amortized $O(1)$ time while contention scales linearly with the number of threads. Static analysis of the Zig abstract syntax tree confirms that the implementation satisfies the required invariants and that the code size remains bounded. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261201_130127_decoupling_lock-free_data_stru}"
+}
