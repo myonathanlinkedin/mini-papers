@@ -1,0 +1,30 @@
+{
+  "title": "Tight Asymptotic Competitive Ratio for the Canadian Traveller Problem on Unit-Weighted Graphs via Balanced Search & Indexing",
+  "topic": "Tight asymptotic competitive ratio for the Canadian Traveller Problem on unit-weighted",
+  "domain": "graph, concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-01",
+  "publication_date": "2026-12-01",
+  "year": "2026",
+  "release_timestamp": "20261201_130402",
+  "created_at": "2026-12-01T13:04:02.259353+00:00",
+  "published_at": "2026-12-01",
+  "description": "The Canadian Traveller Problem (CTP) requires an online agent to reach a target in a graph whose edges may be blocked at execution time. For unit-weighted gr...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261012_230110_tight_asymptotic_competitive_r",
+  "abstract": "The Canadian Traveller Problem (CTP) requires an online agent to reach a target in a graph whose edges may be blocked at execution time. For unit-weighted graphs we present a balanced search-based routing algorithm that maintains a height-balanced binary search tree over frontier nodes. The algorithm guarantees an asymptotic competitive ratio of $3/2$ with respect to the offline optimum, matching the lower bound of Xu et al. \\cite{Xu_2008}. We prove that all tree operations---search, insertion, and rebalancing---run in $O(\\log N)$ time and that the tree remains strictly height-balanced and key-ordered. The implementation in C++ uses contiguous node layout and pointer indirection to achieve the stated bounds. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261012_230110_tight_asymptotic_competitive_r}"
+}
