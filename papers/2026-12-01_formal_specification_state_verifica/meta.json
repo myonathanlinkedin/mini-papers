@@ -1,0 +1,30 @@
+{
+  "title": "Algorithmic Correctness Invariants and Execution Bounds of Formal Specification State Verification Engine in C++",
+  "topic": "Formal Specification State Verification Engine",
+  "domain": "concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-01",
+  "publication_date": "2026-12-01",
+  "year": "2026",
+  "release_timestamp": "20261201_054455",
+  "created_at": "2026-12-01T05:44:55.150683+00:00",
+  "published_at": "2026-12-01",
+  "description": "We present a formally verified C++ engine that maintains a height-balanced search tree while preserving key-ordering invariants under concurrent access. The ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261014_170115_formal_specification_state_engine",
+  "abstract": "We present a formally verified C++ engine that maintains a height-balanced search tree while preserving key-ordering invariants under concurrent access. The engine employs a Bakery-style mutual exclusion protocol to serialize updates, guaranteeing that each operation executes atomically. We prove that the tree remains strictly height-balanced and that all keys satisfy the binary-search property after every insertion or deletion. Static analysis of the source yields a worst-case search, insertion, and rebalancing cost of $O(\\log N)$, with auxiliary memory proportional to $N$. The implementation is fully reproducible and available at \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261014_170115_formal_specification_state_engine}. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261014_170115_formal_specification_state_engine}"
+}
