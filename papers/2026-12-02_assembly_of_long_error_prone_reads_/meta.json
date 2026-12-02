@@ -1,0 +1,30 @@
+{
+  "title": "A Zig Implementation of Repeat-Graph Assembly for Long, Error-Prone Reads: Invariant-Preserving Network Flow and Asymptotic Analysis",
+  "topic": "Assembly of long, error-prone reads using repeat graphs",
+  "domain": "graph, concurrency, allocator",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "year": "2026",
+  "release_timestamp": "20261202_130427",
+  "created_at": "2026-12-02T13:04:27.618733+00:00",
+  "published_at": "2026-12-02",
+  "description": "We present a compact Zig implementation of repeat-graph assembly for long, error-prone sequencing reads. The design follows the repeat-graph model introduced...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261202_080814_assembly_of_long__error-prone",
+  "abstract": "We present a compact Zig implementation of repeat-graph assembly for long, error-prone sequencing reads. The design follows the repeat-graph model introduced by Kolmogorov et al. \\cite{Kolmogorov_2019} and implements a network-flow engine that resolves ambiguous repeat structures while preserving contiguity. The graph is constructed from k-mer overlaps, condensed into a directed acyclic graph, and traversed using a depth-first search whose complexity is $O(|V|+|E|)$. Flow augmentation is performed with a bipartite matching subroutine whose worst-case bound follows the $O(n^{5/2})$ algorithm of Hopcroft and Karp \\cite{Hopcroft_1973_BipartiteMatching}. Amortized analysis of the augmentation steps yields $O((|V|+|E|)\\log|V|)$, as established by Tarjan \\cite{Tarjan_1985_AmortizedComplexity}. The implementation is verified by static AST inspection and formal invariant proofs, and the source code is publicly available. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261202_080814_assembly_of_long__error-prone}"
+}
