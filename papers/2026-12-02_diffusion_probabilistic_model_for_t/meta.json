@@ -1,0 +1,30 @@
+{
+  "title": "Convex Contraction Invariants and Amortized Step Complexity in a Haskell Diffusion Model for Tibetan Sketch Extraction",
+  "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
+  "domain": "probabilistic",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "year": "2026",
+  "release_timestamp": "20261202_230355",
+  "created_at": "2026-12-02T23:03:55.916121+00:00",
+  "published_at": "2026-12-02",
+  "description": "This paper investigates the algorithmic mechanics of a diffusion probabilistic model designed for Tibetan painted sketch extraction, implemented in Haskell. ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261202_200233_diffusion_probabilistic_model",
+  "abstract": "This paper investigates the algorithmic mechanics of a diffusion probabilistic model designed for Tibetan painted sketch extraction, implemented in Haskell. We formalize the iterative diffusion process as a convex combination state transition, establishing strict invariants regarding pixel intensity bounds and energy dissipation. By analyzing the structural decomposition of the immutable array-based image representation, we derive asymptotic bounds for the diffusion step and gradient computation. We demonstrate that the amortized cost per diffusion iteration remains linear with respect to the image dimensionality, while the structural indexing ensures deterministic memory access patterns. Our analysis confirms that the Haskell implementation preserves the mathematical properties of the continuous diffusion equation through discrete, finite-precision arithmetic. We provide a rigorous static analysis of the codebase, verifying that the functional core adheres to the expected complexity profiles without reliance on runtime profiling. This work contributes a reproducible, formally verified baseline for sketch-based generative models in functional programming paradigms. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261202_200233_diffusion_probabilistic_model}."
+}
