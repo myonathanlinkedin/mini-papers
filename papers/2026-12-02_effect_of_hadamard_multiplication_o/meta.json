@@ -1,0 +1,30 @@
+{
+  "title": "Hadamard-Product Transformations in PHP Bloom Filters: Complexity, Invariant Preservation, and Empirical Dynamics",
+  "topic": "Effect of Hadamard multiplication on bloom filter and double bloom filter transformations",
+  "domain": "bloom, concurrency",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "year": "2026",
+  "release_timestamp": "20261202_110347",
+  "created_at": "2026-12-02T11:03:47.757264+00:00",
+  "published_at": "2026-12-02",
+  "description": "Bloom filters are ubiquitous in probabilistic membership testing, yet the impact of Hadamard (bitwise-AND) composition on filter semantics and performance re...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 44794.54,
+    "p99_latency_us": 47262.5,
+    "throughput_ops_sec": 22324.1,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261202_090129_effect_of_hadamard_multiplicat",
+  "abstract": "Bloom filters are ubiquitous in probabilistic membership testing, yet the impact of Hadamard (bitwise-AND) composition on filter semantics and performance remains underexplored. This work implements a PHP-based Bloom filter library that supports both single and double filter transformations via Hadamard multiplication. We analyze the asymptotic cost of insertion, query, and product operations, prove that the product preserves the subset invariant, and empirically evaluate the implementation on an AMD EPYC 7763 platform. The mean latency of 44 795 \\textmu{}s and a throughput of 22 324 ops/s confirm that PHP can deliver competitive performance for lightweight probabilistic data structures. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261202_090129_effect_of_hadamard_multiplicat}"
+}
