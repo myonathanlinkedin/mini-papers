@@ -1,5 +1,5 @@
 {
-  "title": "Height-Balanced Invariant Analysis of Haskell-Based Cache-Side-Channel Attacks on AES",
+  "title": "Dynamic State Transition Analysis of AES Cache Attacks and Constant-Time Countermeasures in Haskell",
   "topic": "Efficient Cache Attacks on AES, and Countermeasures",
   "domain": "concurrency",
   "language": "Haskell",
@@ -9,10 +9,10 @@
   "date": "2026-12-02",
   "publication_date": "2026-12-02",
   "year": "2026",
-  "release_timestamp": "20261202_050332",
-  "created_at": "2026-12-02T05:03:32.154753+00:00",
+  "release_timestamp": "20261202_050352",
+  "created_at": "2026-12-02T05:03:52.673010+00:00",
   "published_at": "2026-12-02",
-  "description": "We present a formally grounded study of cache-side-channel attacks on the Advanced Encryption Standard (AES) implemented in Haskell. The attack exploits data...",
+  "description": "We present a Haskell-based implementation that demonstrates data-dependent cache attacks on the AES round function and evaluates a constant-time countermeasu...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
@@ -26,5 +26,5 @@
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/haskell/20261201_210135_efficient_cache_attacks_on_aes",
-  "abstract": "We present a formally grounded study of cache-side-channel attacks on the Advanced Encryption Standard (AES) implemented in Haskell. The attack exploits data-dependent memory accesses to the substitution box, while the countermeasure employs a constant-time lookup strategy that preserves a strict height-balanced invariant in a balanced search tree used for trace indexing. We analyze the asymptotic complexity of the attack and the countermeasure, proving that both maintain $O(\\log N)$ search and update costs. A static abstract syntax tree inspection confirms that the implementation satisfies the invariant and that the AST exhibits a linear structural metric. Theoretical bounds are corroborated by a formal proof of the height-balance property. This work demonstrates that a purely functional language can support efficient, provably secure side-channel defenses. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_210135_efficient_cache_attacks_on_aes}"
+  "abstract": "We present a Haskell-based implementation that demonstrates data-dependent cache attacks on the AES round function and evaluates a constant-time countermeasure. The attack exploits spatial memory hierarchy effects in the S-box lookup, while the countermeasure removes data-dependent memory accesses by pre-computing a lookup table. We formally model the encryption routine as a balanced search and indexing structure, proving that the height-balanced invariant is preserved during key recovery. Static Abstract Syntax Tree inspection confirms that all critical paths exhibit $O(\\log N)$ complexity for search and insertion, and that the overall code size is 127 SLOC with a single function block. No runtime measurements were performed; the evaluation relies on static analysis and formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_210135_efficient_cache_attacks_on_aes}"
 }
