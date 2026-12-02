@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Analysis of Haskell-Based Cache-Side-Channel Attacks on AES",
+  "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+  "domain": "concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "year": "2026",
+  "release_timestamp": "20261202_050332",
+  "created_at": "2026-12-02T05:03:32.154753+00:00",
+  "published_at": "2026-12-02",
+  "description": "We present a formally grounded study of cache-side-channel attacks on the Advanced Encryption Standard (AES) implemented in Haskell. The attack exploits data...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261201_210135_efficient_cache_attacks_on_aes",
+  "abstract": "We present a formally grounded study of cache-side-channel attacks on the Advanced Encryption Standard (AES) implemented in Haskell. The attack exploits data-dependent memory accesses to the substitution box, while the countermeasure employs a constant-time lookup strategy that preserves a strict height-balanced invariant in a balanced search tree used for trace indexing. We analyze the asymptotic complexity of the attack and the countermeasure, proving that both maintain $O(\\log N)$ search and update costs. A static abstract syntax tree inspection confirms that the implementation satisfies the invariant and that the AST exhibits a linear structural metric. Theoretical bounds are corroborated by a formal proof of the height-balance property. This work demonstrates that a purely functional language can support efficient, provably secure side-channel defenses. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_210135_efficient_cache_attacks_on_aes}"
+}
