@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Tiered Invariant Maintenance in a Go StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+  "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+  "domain": "concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-02",
+  "publication_date": "2026-12-02",
+  "year": "2026",
+  "release_timestamp": "20261202_010413",
+  "created_at": "2026-12-02T01:04:13.667634+00:00",
+  "published_at": "2026-12-02",
+  "description": "The StratumEngine implements a three-tiered key-value store that prioritizes hot data in an unbounded in-memory map (L1), warm data in a bounded LRU cache (L...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261201_230248_stratumengine__evolution_of_de",
+  "abstract": "The StratumEngine implements a three-tiered key-value store that prioritizes hot data in an unbounded in-memory map (L1), warm data in a bounded LRU cache (L2), and cold data in an append-only log (L3). The design preserves a strict height-balanced invariant across tiers, guaranteeing that search, insertion, and deletion remain $O(log N)$ in the number of distinct keys, while eviction and compaction incur $O(1)$ amortized and $O(N log N)$ costs respectively. We formally prove that the L2 cache never exceeds its capacity and that the L3 log preserves key order, thereby ensuring data consistency during concurrent access. The implementation is fully verified by static abstract syntax tree inspection and by a formal invariant proof that follows the methodology of Tarjan's amortized analysis \\cite{Tarjan_1985_AmortizedComplexity} and Knuth's algorithmic foundations \\cite{Knuth_1997_ArtOfProgramming}. Source Code: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261201_230248_stratumengine__evolution_of_de}"
+}
