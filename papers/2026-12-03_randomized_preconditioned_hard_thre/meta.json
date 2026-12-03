@@ -1,0 +1,30 @@
+{
+  "title": "Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation: State-Transition Semantics and Balanced Search Invariants in C#",
+  "topic": "Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation",
+  "domain": "matrix, concurrency",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_230521",
+  "created_at": "2026-12-03T23:05:21.564473+00:00",
+  "published_at": "2026-12-03",
+  "description": "We present a C# implementation of Randomized Preconditioned Hard Thresholding Pursuit (RPHTP) that integrates a height-balanced binary search tree to mainta...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261203_210117_randomized_preconditioned_hard",
+  "abstract": "We present a C\\# implementation of Randomized Preconditioned Hard Thresholding Pursuit (RPHTP) that integrates a height-balanced binary search tree to maintain the support set of a sparse signal. The tree guarantees $O(\\log N)$ amortized search, insertion, and rebalancing, while the preconditioned gradient step preserves the hard-thresholding invariant. We formally prove that the support tree remains strictly height-balanced and key-ordered after each iteration, ensuring that the algorithm's asymptotic complexity bounds are preserved. The static abstract syntax tree (AST) analysis confirms a single function block and a line-count of one, yielding an auxiliary memory footprint of $O(N)$. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_210117_randomized_preconditioned_hard}"
+}
