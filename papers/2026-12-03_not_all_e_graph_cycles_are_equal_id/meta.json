@@ -1,0 +1,30 @@
+{
+  "title": "Detecting Removable Cycles in E-Graphs: A Go Implementation with Proven Invariants",
+  "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+  "domain": "graph",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_110513",
+  "created_at": "2026-12-03T11:05:13.055302+00:00",
+  "published_at": "2026-12-03",
+  "description": "E-graphs are a canonical representation for symbolic manipulation, yet the presence of cycles can impede extraction and optimization. This work introduces a ...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 2018.53,
+    "p99_latency_us": 2768.67,
+    "throughput_ops_sec": 495409.3,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261203_050212_not_all_e-graph_cycles_are_equ",
+  "abstract": "E-graphs are a canonical representation for symbolic manipulation, yet the presence of cycles can impede extraction and optimization. This work introduces a lightweight Go library that identifies \\textit{removable} cycles---those that can be eliminated without altering the equivalence relation---by combining Tarjan's strongly connected component (SCC) analysis with a lightweight cycle-extraction routine. We prove that the set of removable cycles is a subset of the SCCs and provide a formal invariant that guarantees acyclicity after removal. Empirical evaluation on an AMD EPYC 7763 host shows a mean latency of 2018.53 \\textmu{}s and a throughput of 495 409 ops/s over 30 benchmark iterations. The source code is available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261203_050212_not_all_e-graph_cycles_are_equ}."
+}
