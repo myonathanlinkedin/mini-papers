@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Consensus: A Go Implementation of Mean-Subsequence-Reduced Protocol for Fuzzy Multi-Agent Systems",
+  "topic": "Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems",
+  "domain": "concurrency, byzantine, consensus",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_090327",
+  "created_at": "2026-12-03T09:03:27.431938+00:00",
+  "published_at": "2026-12-03",
+  "description": "We present a Go-based implementation of the Mean-Subsequence-Reduced (MSR) consensus protocol tailored for fuzzy multi-agent systems. The protocol tolerates ...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1454.03,
+    "p99_latency_us": 2031.5,
+    "throughput_ops_sec": 687742.6,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261203_050112_distributed_fault-tolerant_con",
+  "abstract": "We present a Go-based implementation of the Mean-Subsequence-Reduced (MSR) consensus protocol tailored for fuzzy multi-agent systems. The protocol tolerates up to $f$ Byzantine faults under the condition $n>3f$ and employs a height-balanced sorting step to prune extreme values each synchronous round. We formally prove that the protocol preserves the convex-hull invariant of non-faulty agents and that the per-round complexity is $O(n\\log n)$. Empirical evaluation on an Intel(R) Xeon(R) 6975P-C single-core system yields a mean latency of 1454.03 \\textmu{}s ($\\pm$536.86 \\textmu{}s) and a throughput of 687,743 ops/s over 30 benchmark iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261203_050112_distributed_fault-tolerant_con}."
+}
