@@ -1,0 +1,30 @@
+{
+  "title": "Spectral Condition-Number Estimation of Large Sparse Matrices via Power Iteration in Haskell",
+  "topic": "Spectral condition\u2010number estimation of large sparse matrices",
+  "domain": "spectral, matrix, concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_130441",
+  "created_at": "2026-12-03T13:04:41.824963+00:00",
+  "published_at": "2026-12-03",
+  "description": "We present a compact Haskell implementation that estimates the spectral condition number of large sparse matrices using a power-iteration framework. The algo...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261201_110227_spectral_conditionnumber_estim",
+  "abstract": "We present a compact Haskell implementation that estimates the spectral condition number of large sparse matrices using a power-iteration framework. The algorithm maintains a sparse representation as a list of row-wise index/value pairs and performs dense conversion only for the limited number of iterations required by the power method. A balanced search tree is employed to index non-zero entries, guaranteeing $O(\\log N)$ lookup and insertion, while the overall complexity per iteration is $O(\\text{nnz})$. Formal invariants on the tree height and key ordering are preserved throughout the algorithm, ensuring correctness of the indexing structure. Theoretical analysis yields $O(\\text{nnz}\\cdot k)$ time for $k$ iterations and $O(N)$ auxiliary memory. No empirical runtime measurements are reported; the analysis is purely asymptotic and verified by static AST inspection. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_110227_spectral_conditionnumber_estim}"
+}
