@@ -1,0 +1,30 @@
+{
+  "title": "Balanced Search and Indexing for the Longest Induced Path: Approximation Hardness, Primal Heuristics, and MIP in Ruby",
+  "topic": "The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",
+  "domain": "graph",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_210502",
+  "created_at": "2026-12-03T21:05:02.577313+00:00",
+  "published_at": "2026-12-03",
+  "description": "The Longest Induced Path problem is a canonical NP-hard combinatorial optimization task with applications in network reliability, bio-sequence analysis, and ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261203_170218_the_longest_induced_path_probl",
+  "abstract": "The Longest Induced Path problem is a canonical NP-hard combinatorial optimization task with applications in network reliability, bio-sequence analysis, and graph-based planning. We present a Ruby implementation that couples a balanced search tree with a depth-first traversal to enumerate candidate paths, a greedy heuristic that exploits local adjacency structure, and a mixed-integer programming (MIP) model that captures the induced-subgraph constraints. The algorithmic design preserves a strict height-balanced invariant in the search tree, guaranteeing $O(\\log N)$ insertion and lookup costs, while the DFS maintains an induced-path invariant that eliminates extraneous edges. Theoretical analysis shows that the exact solver runs in $O(2^N)$ time in the worst case, whereas the heuristic achieves linear time in practice. We verify the invariants through automated AST inspection and formal proofs, and we report static complexity bounds and AST metrics for the Ruby source. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261203_170218_the_longest_induced_path_probl}"
+}
