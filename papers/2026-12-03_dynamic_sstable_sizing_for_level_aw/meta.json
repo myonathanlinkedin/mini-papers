@@ -1,0 +1,30 @@
+{
+  "title": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-Tree: Height-Balanced Invariant and AST Complexity Analysis in C#",
+  "topic": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree",
+  "domain": "concurrency, lsm",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_050338",
+  "created_at": "2026-12-03T05:03:38.852783+00:00",
+  "published_at": "2026-12-03",
+  "description": "Dynamic sizing of immutable SSTables is a critical lever for balancing read amplification and compaction overhead in Log-Structured Merge-Trees (LSM-Trees). ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261203_010123_dynamic_sstable_sizing_for_lev",
+  "abstract": "Dynamic sizing of immutable SSTables is a critical lever for balancing read amplification and compaction overhead in Log-Structured Merge-Trees (LSM-Trees). We introduce a level-aware sizing policy that preserves a strict height-balanced invariant while adapting SSTable capacities to observed write rates. The policy is implemented in a compact C\\# library that integrates with existing LSM-Tree frameworks. We formally prove that the invariant guarantees $O(\\log N)$ point and range search complexity, and we provide a static abstract-syntax-tree (AST) profile that confirms the implementation's linear auxiliary memory usage. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_010123_dynamic_sstable_sizing_for_lev}."
+}
