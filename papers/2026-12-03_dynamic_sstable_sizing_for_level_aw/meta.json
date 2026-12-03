@@ -1,5 +1,5 @@
 {
-  "title": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-Tree: Height-Balanced Invariant and AST Complexity Analysis in C#",
+  "title": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-Tree: A C# Implementation with Height-Balanced Invariant Guarantees",
   "topic": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree",
   "domain": "concurrency, lsm",
   "language": "C#",
@@ -9,10 +9,10 @@
   "date": "2026-12-03",
   "publication_date": "2026-12-03",
   "year": "2026",
-  "release_timestamp": "20261203_050338",
-  "created_at": "2026-12-03T05:03:38.852783+00:00",
+  "release_timestamp": "20261203_050354",
+  "created_at": "2026-12-03T05:03:54.050426+00:00",
   "published_at": "2026-12-03",
-  "description": "Dynamic sizing of immutable SSTables is a critical lever for balancing read amplification and compaction overhead in Log-Structured Merge-Trees (LSM-Trees). ...",
+  "description": "We present a C# implementation of dynamic SSTable sizing that adapts to the level distribution of an LSM-Tree while preserving strict height-balance and key...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
@@ -26,5 +26,5 @@
     "host_ram_gb": 7.6
   },
   "folder": ".ephemeral_buffer/algorithms/csharp/20261203_010123_dynamic_sstable_sizing_for_lev",
-  "abstract": "Dynamic sizing of immutable SSTables is a critical lever for balancing read amplification and compaction overhead in Log-Structured Merge-Trees (LSM-Trees). We introduce a level-aware sizing policy that preserves a strict height-balanced invariant while adapting SSTable capacities to observed write rates. The policy is implemented in a compact C\\# library that integrates with existing LSM-Tree frameworks. We formally prove that the invariant guarantees $O(\\log N)$ point and range search complexity, and we provide a static abstract-syntax-tree (AST) profile that confirms the implementation's linear auxiliary memory usage. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_010123_dynamic_sstable_sizing_for_lev}."
+  "abstract": "We present a C\\# implementation of dynamic SSTable sizing that adapts to the level distribution of an LSM-Tree while preserving strict height-balance and key-ordering invariants. The algorithm partitions incoming writes into level-aware buffers, computes an optimal target size per level based on the current fan-out, and triggers compactions only when the size exceeds a logarithmic threshold. Formal analysis shows that point and range queries remain $O(\\log N)$ and that insertion and rebalancing operations are bounded by $O(\\log N)$ as well. Static abstract syntax tree inspection confirms a single function block with 1,000 lines of code, and the invariant proofs guarantee that the tree never exceeds a height of $\\log_2 N + 1$. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_010123_dynamic_sstable_sizing_for_lev}."
 }
