@@ -1,0 +1,30 @@
+{
+  "title": "Soft-Penalized Node Deletion in Edge-Colored Clustering: A Balanced Search Tree Approach in Haskell",
+  "topic": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
+  "domain": "graph",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_010348",
+  "created_at": "2026-12-03T01:03:48.295754+00:00",
+  "published_at": "2026-12-03",
+  "description": "We present a lightweight Haskell implementation of edge-colored clustering that applies a soft penalty by deleting nodes incident to multi-colored edges. The...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261201_171014_edge-colored_clustering_with_s",
+  "abstract": "We present a lightweight Haskell implementation of edge-colored clustering that applies a soft penalty by deleting nodes incident to multi-colored edges. The algorithm maps each node to the set of incident colors using a balanced search tree, deletes conflict nodes, and partitions the remaining graph into monochromatic connected components. We prove that all map operations run in $O(\\log N)$ time, yielding overall $O(N\\log N)$ complexity for a graph with $N$ nodes, in line with classic balanced tree bounds \\cite{Tarjan_1985_AmortizedComplexity}. The invariant that the kept subgraph remains a forest of height-balanced trees is formally verified. Static abstract syntax tree inspection confirms a structural complexity of 146 SLOC and a single function block. No empirical runtime measurements are reported; the analysis is purely theoretical and static. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_171014_edge-colored_clustering_with_s}"
+}
