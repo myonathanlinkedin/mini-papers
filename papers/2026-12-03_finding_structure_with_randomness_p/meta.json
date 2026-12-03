@@ -1,0 +1,30 @@
+{
+  "title": "Probabilistic Approximate Matrix Multiplication via Randomized Sampling in Rust: Complexity, Invariant Preservation, and Empirical Performance",
+  "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+  "domain": "probabilistic, matrix",
+  "language": "Rust",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-03",
+  "publication_date": "2026-12-03",
+  "year": "2026",
+  "release_timestamp": "20261203_170400",
+  "created_at": "2026-12-03T17:04:00.972373+00:00",
+  "published_at": "2026-12-03",
+  "description": "We present a lightweight randomized sampling algorithm for approximate matrix multiplication implemented in Rust. The method selects a small set of column--r...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1057.33,
+    "p99_latency_us": 2163.57,
+    "throughput_ops_sec": 945781.4,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/rust/20261203_130137_finding_structure_with_randomn",
+  "abstract": "We present a lightweight randomized sampling algorithm for approximate matrix multiplication implemented in Rust. The method selects a small set of column--row pairs, computes their outer products, and scales the accumulated sum to estimate the exact product. We analyze the asymptotic complexity, prove that the estimator preserves the linearity invariant of matrix multiplication in expectation, and evaluate the implementation on an AMD EPYC 7763 system. Empirical results show a mean latency of 1057.33 \\textmu{}s and a throughput of 945,781 ops/s over 30 benchmark iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261203_130137_finding_structure_with_randomn}."
+}
