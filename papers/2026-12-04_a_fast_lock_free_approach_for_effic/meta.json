@@ -1,0 +1,30 @@
+{
+  "title": "Lock-Free Atomic Bucket Insertion for Parallel k-mer Counting in C",
+  "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+  "domain": "lock-free, concurrency",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-04",
+  "publication_date": "2026-12-04",
+  "year": "2026",
+  "release_timestamp": "20261204_210609",
+  "created_at": "2026-12-04T21:06:09.252202+00:00",
+  "published_at": "2026-12-04",
+  "description": "We present a lock-free hash-based counter that processes DNA k-mers in parallel without per-bucket locks, achieving constant-time updates on average. The des...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1532.29,
+    "p99_latency_us": 2649.32,
+    "throughput_ops_sec": 652616.2,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261204_200230_a_fast__lock-free_approach_for",
+  "abstract": "We present a lock-free hash-based counter that processes DNA k-mers in parallel without per-bucket locks, achieving constant-time updates on average. The design adopts atomic compare-exchange for bucket reservation and a power-of-two table to guarantee bounded probe length. Formal invariants ensure sequential consistency of the counter, and empirical evaluation on an AMD EPYC 7763 system shows a mean latency of 1,532.29 \\textmu{}s and a throughput of 652,616 ops/s over 30 runs. The implementation is fully portable to POSIX-compliant systems and is available under a permissive license. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261204_200230_a_fast__lock-free_approach_for}"
+}
