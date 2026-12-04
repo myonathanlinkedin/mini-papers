@@ -1,0 +1,30 @@
+{
+  "title": "Tiled Matrix Multiplication via MLIR Nano-Kernels: A Rust Implementation for CPU Acceleration",
+  "topic": "Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels",
+  "domain": "matrix, concurrency",
+  "language": "Rust",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-04",
+  "publication_date": "2026-12-04",
+  "year": "2026",
+  "release_timestamp": "20261204_110410",
+  "created_at": "2026-12-04T11:04:10.069706+00:00",
+  "published_at": "2026-12-04",
+  "description": "Matrix multiplication is a ubiquitous kernel in high-performance computing, yet its efficient execution on commodity CPUs remains challenging when expressed ...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 680.25,
+    "p99_latency_us": 766.45,
+    "throughput_ops_sec": 1470042.2,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/rust/20261204_090155_bridging_tiled_domain-specific",
+  "abstract": "Matrix multiplication is a ubiquitous kernel in high-performance computing, yet its efficient execution on commodity CPUs remains challenging when expressed through high-level domain-specific languages (DSLs). Existing DSLs for tiled matrix operations rely heavily on GPU backends, leaving a gap for CPU-centric acceleration that can exploit modern multi-core architectures without incurring the overhead of data movement. This work presents a Rust-based bridge that compiles a tiled DSL into MLIR nano-kernels, enabling efficient execution on a CPU matrix accelerator. The bridge preserves a height-balanced tile index tree, guaranteeing $O(log n)$ access to sub-matrices and amortized O(n$^3$) multiplication cost. The implementation leverages Rust's zero-cost abstractions and MLIR's polyhedral optimizations to generate lightweight kernels that fit within the CPU's spatial memory hierarchy. Empirical evaluation on an AMD EPYC 9V45 system shows a mean latency of 680.25 \\textmu{}s and a throughput of 1 470 042 ops/s for 30 benchmark iterations. The implementation is fully reproducible and available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261204\\_090155\\_bridging\\_tiled\\_domain-specific}."
+}
