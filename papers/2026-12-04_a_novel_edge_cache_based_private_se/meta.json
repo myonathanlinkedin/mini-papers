@@ -1,0 +1,30 @@
+{
+  "title": "EdgeCache-PRF: A Lightweight Oblivious PRF--Based Private Set Intersection Protocol in Kotlin",
+  "topic": "A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF",
+  "domain": "",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-04",
+  "publication_date": "2026-12-04",
+  "year": "2026",
+  "release_timestamp": "20261204_010423",
+  "created_at": "2026-12-04T01:04:23.135202+00:00",
+  "published_at": "2026-12-04",
+  "description": "Private set intersection (PSI) enables two parties to compute the common elements of their private collections without revealing non-shared data. Existing PS...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261202_020235_a_novel_edge_cache-based_priva",
+  "abstract": "Private set intersection (PSI) enables two parties to compute the common elements of their private collections without revealing non-shared data. Existing PSI schemes either incur heavy cryptographic primitives or rely on server-side key-value stores that limit deployment at network edges. We propose EdgeCache-PRF, a PSI protocol that leverages a lightweight oblivious pseudorandom function (PRF) and a bounded in-memory cache to reduce both communication and computation overhead. The protocol preserves a strict height-balanced invariant in the underlying balanced search structure, guaranteeing $O(\\log N)$ lookup and insertion costs. Formal analysis shows that the cache eviction policy maintains the invariant with probability one, and the overall protocol achieves $O(N \\log N)$ asymptotic complexity. The implementation in Kotlin demonstrates that the protocol can be deployed on commodity edge devices without external dependencies. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261202_020235_a_novel_edge_cache-based_priva}"
+}
