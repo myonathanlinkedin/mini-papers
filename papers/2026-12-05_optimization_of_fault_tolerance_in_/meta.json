@@ -1,0 +1,30 @@
+{
+  "title": "Consensus-Driven Fault Tolerance in Distributed Java Systems",
+  "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
+  "domain": "concurrency, consensus, paxos",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_010345",
+  "created_at": "2026-12-05T01:03:45.475150+00:00",
+  "published_at": "2026-12-05",
+  "description": "Distributed data stores must reconcile consistency and availability while tolerating node failures. This work presents a lightweight Java implementation of a...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261204_230239_optimization_of_fault_toleranc",
+  "abstract": "Distributed data stores must reconcile consistency and availability while tolerating node failures. This work presents a lightweight Java implementation of a single-decree Paxos variant that integrates a balanced search tree for proposal ordering and a lightweight learner that guarantees strict height-balance and key-order invariants. We formally prove that the tree remains height-balanced after each proposal, yielding $O(\\log N)$ point and range queries, and that the consensus protocol tolerates up to $\\lfloor (f-1)/2 \\rfloor$ failed acceptors. The algorithmic design is verified by automated AST inspection and static invariant checks on an AMD EPYC 7763 host. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261204_230239_optimization_of_fault_toleranc}"
+}
