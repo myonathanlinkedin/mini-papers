@@ -1,0 +1,30 @@
+{
+  "title": "Zero-Copy Lock-Free Ring Buffer with Contiguous Node Layout for Edge Streaming",
+  "topic": "A zero-copy lock-free data pipeline for edge streaming",
+  "domain": "zero-copy, lock-free, concurrency",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_210317",
+  "created_at": "2026-12-05T21:03:17.037389+00:00",
+  "published_at": "2026-12-05",
+  "description": "We present a lightweight, zero-copy, lock-free ring buffer implemented in C for edge streaming workloads. The design exploits a power-of-two capacity and ato...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1351.59,
+    "p99_latency_us": 1440.88,
+    "throughput_ops_sec": 739868.2,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261205_170133_a_zero-copy_lock-free_data_pip",
+  "abstract": "We present a lightweight, zero-copy, lock-free ring buffer implemented in C for edge streaming workloads. The design exploits a power-of-two capacity and atomic head/tail indices to achieve constant-time enqueue and dequeue without contention. Formal invariants guarantee linearizability under a single-producer, single-consumer model. Empirical evaluation on an Intel Xeon 6975P-C (1 core / 2 threads, 7.6~GB RAM, Linux 7.0.0-1018-aws) yields a mean latency of 1351.59 \\textmu{}s ($\\pm$43.17 \\textmu{}s) and a throughput of 739 868 ops/s over 30 iterations. The implementation is publicly available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261205_170133_a_zero-copy_lock-free_data_pip}."
+}
