@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Preservation in a Swift Hierarchical Quadrant Spatial LSM Tree for Blockchain-Based Geospatial Point Indexing",
+  "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
+  "domain": "concurrency, lsm",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_230334",
+  "created_at": "2026-12-05T23:03:34.628483+00:00",
+  "published_at": "2026-12-05",
+  "description": "We present a height-balanced hierarchical quadrant spatial LSM tree that indexes geospatial point data stored on a blockchain. The design extends the classic...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261205_200237_hierarchical_quadrant_spatial",
+  "abstract": "We present a height-balanced hierarchical quadrant spatial LSM tree that indexes geospatial point data stored on a blockchain. The design extends the classic quadtree with a log-structured merge (LSM) buffer to support append-only blockchains while preserving strict height-balance and key-ordering invariants. We formalize the node transition rules, prove that the tree depth remains $O(\\log_{m} N)$ where $m$ is the node capacity, and show that point and range queries execute in $O(\\log N)$ time. The Swift implementation is fully type-safe, leverages contiguous node layouts, and integrates with a lightweight blockchain ledger for immutable provenance. No empirical wall-clock measurements are reported; all claims are supported by static AST inspection, structural complexity profiling, and formal invariant proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261205_200237_hierarchical_quadrant_spatial}"
+}
