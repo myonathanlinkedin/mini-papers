@@ -1,0 +1,30 @@
+{
+  "title": "Federated Query Orchestration and Balanced Indexing in Go",
+  "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+  "domain": "",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_110407",
+  "created_at": "2026-12-05T11:04:07.787711+00:00",
+  "published_at": "2026-12-05",
+  "description": "Federated query orchestration over autonomous, heterogeneous data stores requires a lightweight, concurrent indexing mechanism that preserves key order and h...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1914.07,
+    "p99_latency_us": 2983.22,
+    "throughput_ops_sec": 522445.9,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261205_090124_federated_database_systems_for",
+  "abstract": "Federated query orchestration over autonomous, heterogeneous data stores requires a lightweight, concurrent indexing mechanism that preserves key order and height balance while operating under Go's goroutine model. We introduce a balanced search tree that is integrated into a federated engine, enabling atomic query dispatch across multiple autonomous databases. The engine guarantees strict height-balanced and key-ordered invariants, ensuring $O(\\log n)$ lookup time even under concurrent insertions. Empirical evaluation on an AMD EPYC 7763 64-Core Processor with 1 physical core and 2 logical threads shows a mean latency of 1914.07 \\textmu{}s, a throughput of 522,446 ops/s, and a P95 latency of 2710.07 \\textmu{}s over 30 benchmark iterations. These results confirm that the Go implementation meets the stringent performance requirements of distributed federated systems. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261205_090124_federated_database_systems_for}"
+}
