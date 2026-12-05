@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Balanced Search for Nonlinear Function Approximation via Nonnegative Least Squares in TypeScript",
+  "topic": "Nonlinear approximation of functions based on nonnegative least squares solver",
+  "domain": "matrix, concurrency",
+  "language": "TypeScript",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_170345",
+  "created_at": "2026-12-05T17:03:45.121646+00:00",
+  "published_at": "2026-12-05",
+  "description": "We present a TypeScript implementation of a nonnegative least-squares (NNLS) solver that drives nonlinear function approximation within a strictly height-bal...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/typescript/20261205_130124_nonlinear_approximation_of_fun",
+  "abstract": "We present a TypeScript implementation of a nonnegative least-squares (NNLS) solver that drives nonlinear function approximation within a strictly height-balanced search tree. The solver follows the Lawson--Hanson active-set method and is embedded in a balanced indexing structure that guarantees $O(\\log N)$ search, insertion, and rebalancing. Formal invariants enforce key ordering and strict height balance, while static analysis confirms the absence of negative coefficients and the preservation of the NNLS feasibility set. The algorithmic design is grounded in the nonlinear approximation framework of Vabishchevich \\cite{Vabishchevich_2023} and the invariant-preserving properties of Berghaus \\cite{Berghaus_1977}. No empirical wall-clock measurements are reported; instead, we provide asymptotic large-scale-O bounds and AST-based structural metrics. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261205_130124_nonlinear_approximation_of_fun}"
+}
