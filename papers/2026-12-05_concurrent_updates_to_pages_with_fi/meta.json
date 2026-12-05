@@ -1,0 +1,30 @@
+{
+  "title": "Lock-Free Row-Level Updates in Fixed-Size Page Structures Using Zig Atomic Primitives",
+  "topic": "Concurrent updates to pages with fixed-size rows using lock-free algorithms",
+  "domain": "concurrency, allocator, lock-free",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-05",
+  "publication_date": "2026-12-05",
+  "year": "2026",
+  "release_timestamp": "20261205_090336",
+  "created_at": "2026-12-05T09:03:36.322312+00:00",
+  "published_at": "2026-12-05",
+  "description": "Concurrent data stores that expose pages of fixed-size rows must support high-throughput updates without sacrificing correctness. We present a lock-free upda...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261205_050233_concurrent_updates_to_pages_wi",
+  "abstract": "Concurrent data stores that expose pages of fixed-size rows must support high-throughput updates without sacrificing correctness. We present a lock-free update primitive that operates on individual rows within a page by leveraging Zig's atomic types. The primitive guarantees linearizability by performing a compare-and-swap on the target row and preserves a monotonicity invariant that each row's value is non-decreasing under a user-supplied update function. We formally prove that the update operation is sequentially consistent and that the overall page structure remains in a valid state after any interleaving of concurrent updates. The algorithm achieves amortized $O(1)$ complexity per update and requires only $O(N)$ auxiliary memory for a page of $N$ rows. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261205_050233_concurrent_updates_to_pages_wi}"
+}
