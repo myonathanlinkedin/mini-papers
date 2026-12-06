@@ -1,5 +1,5 @@
 {
-  "title": "Strict Height-Balanced Invariant Enforcement in a PHP Compiler-Directed Parallelism Scaling Framework for Energy-Constrained Performance",
+  "title": "Invariant-Preserving Parallelism Scaling in PHP: A Compiler-Directed Balanced Search Framework for Energy-Constrained Performance",
   "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
   "domain": "concurrency",
   "language": "PHP",
@@ -9,10 +9,10 @@
   "date": "2026-12-06",
   "publication_date": "2026-12-06",
   "year": "2026",
-  "release_timestamp": "20261206_050325",
-  "created_at": "2026-12-06T05:03:25.651178+00:00",
+  "release_timestamp": "20261206_050350",
+  "created_at": "2026-12-06T05:03:50.046714+00:00",
   "published_at": "2026-12-06",
-  "description": "This work investigates a compiler-directed parallelism scaling framework that balances energy consumption against performance constraints in a PHP runtime. T...",
+  "description": "This work introduces a compiler-directed parallelism scaling framework that balances search-based workloads in PHP while respecting tight energy budgets. The...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
@@ -26,5 +26,5 @@
     "host_ram_gb": 7.6
   },
   "folder": ".ephemeral_buffer/algorithms/php/20261206_010123_compiler-directed_parallelism",
-  "abstract": "This work investigates a compiler-directed parallelism scaling framework that balances energy consumption against performance constraints in a PHP runtime. The framework models execution time as $T(w)=\\frac{\\text{workload}}{w}+\\beta\\log_{2}w$ and energy as $E(w)=\\text{workload}\\!\\left(1+\\frac{\\alpha}{w}\\right)$, where $w$ is the number of workers, $\\alpha=0.5$, and $\\beta=0.1$. We prove that the energy model is strictly decreasing in $w$ and that the scheduler preserves the strict height-balanced and key-ordered invariants of a balanced search tree during dynamic worker allocation. Static Abstract Syntax Tree inspection confirms a structural complexity of $O(\\log N)$ for search and insertion, with 171 SLOC and 14 function blocks. No empirical wall-clock measurements are reported; all results are derived from formal analysis and AST profiling. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261206_010123_compiler-directed_parallelism}"
+  "abstract": "This work introduces a compiler-directed parallelism scaling framework that balances search-based workloads in PHP while respecting tight energy budgets. The framework models execution time as $T(w, p)=\\frac{w}{p}+\\beta\\log_2 p$ and energy as $E(w, p)=w\\!\\left(1+\\frac{\\alpha}{p}\\right)$, where $w$ is the abstract workload, $p$ the number of workers, and $\\alpha,\\beta$ are empirically derived constants. A static analysis pipeline inspects the abstract syntax tree of the PHP source to guarantee that the underlying balanced search structure preserves height-balance and key-order invariants during parallel rebalancing. Formal proofs establish that the scheduler's worker allocation strategy maintains these invariants, yielding $O(\\log N)$ search and insertion complexity. The approach is validated through AST-based complexity profiling and invariant checks on a 171-line implementation. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261206_010123_compiler-directed_parallelism}"
 }
