@@ -1,0 +1,30 @@
+{
+  "title": "Bounded-Cost Dynamic Flow Hardness in Fixed Graphs: A Swift Implementation of Successive Shortest Augmenting Paths",
+  "topic": "Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph",
+  "domain": "graph",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-06",
+  "publication_date": "2026-12-06",
+  "year": "2026",
+  "release_timestamp": "20261206_010357",
+  "created_at": "2026-12-06T01:03:57.497773+00:00",
+  "published_at": "2026-12-06",
+  "description": "We study the bounded-cost dynamic flow problem on a fixed directed graph, where a target flow value must be achieved without exceeding a prescribed cost boun...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261205_230228_hardness_of_the_bounded-cost_d",
+  "abstract": "We study the bounded-cost dynamic flow problem on a fixed directed graph, where a target flow value must be achieved without exceeding a prescribed cost bound. The problem is known to be NP-hard in general, yet its precise complexity on static topologies remains unclear. We present a Swift implementation that augments the classical successive shortest augmenting path algorithm with a cost-aware potential function, preserving optimality while enabling dynamic capacity updates. The algorithm maintains a residual network and a potential vector, guaranteeing that each augmentation follows a shortest-cost path in the reweighted graph. We prove that the algorithm runs in $O((|V|+|E|)\\log|V|)$ time per augmentation and that the overall complexity is bounded by $O(|F|(|V|+|E|)\\log|V|)$, where $|F|$ is the number of augmentations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261205_230228_hardness_of_the_bounded-cost_d}."
+}
