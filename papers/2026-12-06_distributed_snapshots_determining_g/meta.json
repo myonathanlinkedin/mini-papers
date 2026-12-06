@@ -1,5 +1,5 @@
 {
-  "title": "Causal Consistency and Invariant Preservation in Go-Based Distributed Snapshots",
+  "title": "Formal Invariant Guarantees and Structural Verification of Distributed snapshots in Go",
   "topic": "Distributed snapshots: determining global states of distributed systems",
   "domain": "concurrency",
   "language": "Go",
@@ -9,10 +9,10 @@
   "date": "2026-12-06",
   "publication_date": "2026-12-06",
   "year": "2026",
-  "release_timestamp": "20261206_170351",
-  "created_at": "2026-12-06T17:03:51.601538+00:00",
+  "release_timestamp": "20261206_170415",
+  "created_at": "2026-12-06T17:04:15.226749+00:00",
   "published_at": "2026-12-06",
-  "description": "We investigate the problem of capturing a consistent global state in a message-passing system implemented in Go. The algorithm follows the classic marker-bas...",
+  "description": "In this paper, we present a formal complexity and structural invariant analysis of Distributed snapshots implemented in Go. We establish rigorous asymptotic ...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
@@ -26,5 +26,5 @@
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/go/20261206_130114_distributed_snapshots__determi",
-  "abstract": "We investigate the problem of capturing a consistent global state in a message-passing system implemented in Go. The algorithm follows the classic marker-based protocol of Chandy and Lamport, extended with a lightweight balanced-search index to record in-transit messages. We formally prove that the snapshot satisfies the causal consistency invariant and that the index maintains strict height-balance and key-ordering, yielding $O(\\log N)$ insertion and lookup. The implementation is verified by static AST inspection on an AMD EPYC 7763 platform, confirming that the code adheres to the theoretical bounds. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261206_130114_distributed_snapshots__determi}."
+  "abstract": "In this paper, we present a formal complexity and structural invariant analysis of Distributed snapshots implemented in Go. We establish rigorous asymptotic bounds under the Balanced Search \\& Indexing Structure archetype, validating modular encapsulation, structural bounds, and formal correctness invariants.\n\n\\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261206_130114_distributed_snapshots__determi}"
 }
