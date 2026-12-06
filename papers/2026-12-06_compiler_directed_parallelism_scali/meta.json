@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant Enforcement in a PHP Compiler-Directed Parallelism Scaling Framework for Energy-Constrained Performance",
+  "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
+  "domain": "concurrency",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-06",
+  "publication_date": "2026-12-06",
+  "year": "2026",
+  "release_timestamp": "20261206_050325",
+  "created_at": "2026-12-06T05:03:25.651178+00:00",
+  "published_at": "2026-12-06",
+  "description": "This work investigates a compiler-directed parallelism scaling framework that balances energy consumption against performance constraints in a PHP runtime. T...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261206_010123_compiler-directed_parallelism",
+  "abstract": "This work investigates a compiler-directed parallelism scaling framework that balances energy consumption against performance constraints in a PHP runtime. The framework models execution time as $T(w)=\\frac{\\text{workload}}{w}+\\beta\\log_{2}w$ and energy as $E(w)=\\text{workload}\\!\\left(1+\\frac{\\alpha}{w}\\right)$, where $w$ is the number of workers, $\\alpha=0.5$, and $\\beta=0.1$. We prove that the energy model is strictly decreasing in $w$ and that the scheduler preserves the strict height-balanced and key-ordered invariants of a balanced search tree during dynamic worker allocation. Static Abstract Syntax Tree inspection confirms a structural complexity of $O(\\log N)$ for search and insertion, with 171 SLOC and 14 function blocks. No empirical wall-clock measurements are reported; all results are derived from formal analysis and AST profiling. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261206_010123_compiler-directed_parallelism}"
+}
