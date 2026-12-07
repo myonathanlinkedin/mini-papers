@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Maintenance in a Go-Based Dynamic Adaptive PBFT Framework",
+  "topic": "A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensus Protocol",
+  "domain": "consensus, concurrency, byzantine",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-07",
+  "publication_date": "2026-12-07",
+  "year": "2026",
+  "release_timestamp": "20261207_210435",
+  "created_at": "2026-12-07T21:04:35.616521+00:00",
+  "published_at": "2026-12-07",
+  "description": "Practical Byzantine Fault Tolerance (PBFT) protocols must reconcile strong safety guarantees with low latency in highly concurrent environments. We present a...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261207_170247_a_dynamic_adaptive_framework_f",
+  "abstract": "Practical Byzantine Fault Tolerance (PBFT) protocols must reconcile strong safety guarantees with low latency in highly concurrent environments. We present a Go implementation that embeds a height-balanced tree into the PBFT state machine, enabling dynamic adaptation of quorum sizes and message routing while preserving the classic PBFT safety invariants. The framework augments the standard pre-prepare/prepare/commit phases with a lightweight rebalancing routine that runs in $O(\\log N)$ time, where $N$ is the number of participating nodes. Formal invariants are proven for the tree height and key ordering, and static analysis confirms that the source code satisfies the required asymptotic bounds. The design is evaluated through automated AST inspection and structural profiling on an Intel(R) Xeon(R) Platinum 8370C CPU with 1 core and 2 threads, 7.7~GB RAM, running Linux 7.0.0-1020-azure. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261207_170247_a_dynamic_adaptive_framework_f}"
+}
