@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Balanced Search Trees for Compiler Test Generation in Zig",
+  "topic": "Boosting Compiler Testing via Compiler Optimization Exploration",
+  "domain": "allocator, concurrency, arena",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-07",
+  "publication_date": "2026-12-07",
+  "year": "2026",
+  "release_timestamp": "20261207_110423",
+  "created_at": "2026-12-07T11:04:23.449009+00:00",
+  "published_at": "2026-12-07",
+  "description": "Compiler test suites must exercise the full spectrum of optimization passes while remaining tractable. We present ZigBoost, a test-generation engine that con...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261207_090127_boosting_compiler_testing_via",
+  "abstract": "Compiler test suites must exercise the full spectrum of optimization passes while remaining tractable. We present ZigBoost, a test-generation engine that constructs balanced search trees of symbolic expressions and applies compiler-level optimizations to expose subtle semantic violations. ZigBoost is implemented in Zig, leveraging its compile-time metaprogramming to generate deterministic expression trees and to perform constant-folding and algebraic simplification. We prove that the tree remains height-balanced and key-ordered after each transformation, guaranteeing $O(\\log N)$ search and insertion costs. Empirical validation on a static AST inspection pipeline confirms that the number of nodes never increases and that semantic equivalence is preserved across all simplification steps. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261207_090127_boosting_compiler_testing_via}."
+}
