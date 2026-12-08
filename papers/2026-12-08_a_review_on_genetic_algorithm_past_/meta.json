@@ -1,0 +1,30 @@
+{
+  "title": "Genetic Algorithm Review: Structural Decomposition, State Semantics, and Go Implementation",
+  "topic": "A review on genetic algorithm: past, present, and future",
+  "domain": "concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-08",
+  "publication_date": "2026-12-08",
+  "year": "2026",
+  "release_timestamp": "20261208_230438",
+  "created_at": "2026-12-08T23:04:38.693700+00:00",
+  "published_at": "2026-12-08",
+  "description": "We present a concise review of genetic algorithms (GAs) with a focus on their structural decomposition, state semantics, and a fully typed implementation in ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261208_170122_a_review_on_genetic_algorithm",
+  "abstract": "We present a concise review of genetic algorithms (GAs) with a focus on their structural decomposition, state semantics, and a fully typed implementation in Go. The paper formalises the population as a balanced search structure, derives invariant preservation for chromosome length and population size, and establishes asymptotic bounds for selection, crossover, and mutation phases. A static abstract-syntax-tree inspection confirms a source-level complexity of $O(P\\log P)$ for tournament selection and $O(P\\cdot L)$ for fitness evaluation, where $P$ is the population size and $L$ the chromosome length. The implementation satisfies all invariants across deterministic and stochastic test cases, including edge-case chromosome lengths. Source Code: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261208_170122_a_review_on_genetic_algorithm}."
+}
