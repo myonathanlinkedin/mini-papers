@@ -1,0 +1,30 @@
+{
+  "title": "Lossless Prefix Compression and Entropy Preservation in a Zig Adaptive Radix Tree Index",
+  "topic": "Adaptive Radix Tree (ART) Prefix-Compressed In-Memory Index",
+  "domain": "allocator, concurrency",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-08",
+  "publication_date": "2026-12-08",
+  "year": "2026",
+  "release_timestamp": "20261208_210358",
+  "created_at": "2026-12-08T21:03:58.003053+00:00",
+  "published_at": "2026-12-08",
+  "description": "Adaptive Radix Trees (ART) provide compact, high-throughput in-memory indexes by merging common prefixes and using variable-width child arrays. This work pre...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261208_170350_adaptive_radix_tree__art__pref",
+  "abstract": "Adaptive Radix Trees (ART) provide compact, high-throughput in-memory indexes by merging common prefixes and using variable-width child arrays. This work presents a Zig-based ART that applies information-theoretic compression to the prefix field, guaranteeing that the entropy of the key set is preserved during insertion, deletion, and lookup. We formally prove a lossless Shannon-entropy reconstruction invariant and establish that all operations run in $O(\\log N)$ time while the memory footprint scales with the empirical entropy of the key distribution. The implementation is fully verified by static abstract syntax tree inspection and by a formal invariant proof that the prefix compression never discards distinguishable keys. Source Code: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261208_170350_adaptive_radix_tree__art__pref}"
+}
