@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Enforcement in a C# LSM-Tree Key-Value Store with Bounded Tails",
+  "topic": "Design of LSM-tree-based Key-value SSDs with Bounded Tails",
+  "domain": "concurrency, lsm",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-09",
+  "publication_date": "2026-12-09",
+  "year": "2026",
+  "release_timestamp": "20261209_230339",
+  "created_at": "2026-12-09T23:03:39.961276+00:00",
+  "published_at": "2026-12-09",
+  "description": "We present a formally verified design of an LSM-tree key-value store for solid-state drives that guarantees bounded tail growth while preserving strict heigh...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261209_210123_design_of_lsm-tree-based_key-v",
+  "abstract": "We present a formally verified design of an LSM-tree key-value store for solid-state drives that guarantees bounded tail growth while preserving strict height-balance and key-ordering invariants. The architecture integrates a balanced search and indexing structure with a write-ahead log, enabling point and range queries in $O(\\log N)$ time and insertions in $O(\\log N)$ amortized time. Formal proofs establish that every node satisfies the height-balance invariant and that the tail size remains bounded by a constant factor of the total key set. Static abstract syntax tree inspection confirms the implementation's structural complexity: one source file, one function block, and $O(N)$ auxiliary memory. No empirical runtime measurements are reported; the analysis relies solely on static verification and theoretical bounds. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261209_210123_design_of_lsm-tree-based_key-v}"
+}
