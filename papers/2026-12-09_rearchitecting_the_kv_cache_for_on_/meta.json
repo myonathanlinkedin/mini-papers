@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant Preservation in a Swift KV Cache for On-CPU LLM Serving",
+  "topic": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+  "domain": "concurrency",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-09",
+  "publication_date": "2026-12-09",
+  "year": "2026",
+  "release_timestamp": "20261209_210417",
+  "created_at": "2026-12-09T21:04:17.821790+00:00",
+  "published_at": "2026-12-09",
+  "description": "The KV cache is the critical data structure that enables efficient on-CPU inference for large language models. Existing designs rely on naive circular buffer...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261209_170128_rearchitecting_the_kv_cache_fo",
+  "abstract": "The KV cache is the critical data structure that enables efficient on-CPU inference for large language models. Existing designs rely on naive circular buffers that incur unbounded search costs and violate key-ordered invariants, leading to stale activations and degraded accuracy. We propose a balanced search and indexing structure that maintains a height-balanced tree of key vectors per transformer layer, guaranteeing $O(\\log N)$ point and range queries while preserving strict key ordering and height balance after each insertion or overwrite. Formal invariants are proven using structural induction, and the implementation is expressed in Swift with a minimal public API. Theoretical analysis confirms amortized $O(\\log N)$ complexity for all cache operations. No empirical runtime measurements are reported; all claims are supported by static AST inspection and formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261209_170128_rearchitecting_the_kv_cache_fo}."
+}
