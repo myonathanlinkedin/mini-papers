@@ -1,5 +1,5 @@
 {
-  "title": "Monotonic Offset Invariants and O(1) Allocation in Metall: A Persistent Memory Allocator for Data-Centric Analytics",
+  "title": "Cairn-Allocator: Persistent Memory Allocation with Sub-Allocator Invariants for Data-Centric Analytics in C",
   "topic": "Metall: A persistent memory allocator for data-centric analytics",
   "domain": "concurrency, allocator",
   "language": "C",
@@ -9,22 +9,22 @@
   "date": "2026-12-09",
   "publication_date": "2026-12-09",
   "year": "2026",
-  "release_timestamp": "20261209_170408",
-  "created_at": "2026-12-09T17:04:08.261880+00:00",
+  "release_timestamp": "20261209_170534",
+  "created_at": "2026-12-09T17:05:34.454377+00:00",
   "published_at": "2026-12-09",
-  "description": "We address the challenge of deterministic, low-overhead allocation in persistent memory for data-centric analytics workloads. Metall implements a contiguous ...",
+  "description": "Persistent memory presents a unique opportunity for data-centric analytics, yet existing allocators either lack durability guarantees or incur significant fr...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "AMD EPYC 7763 64-Core Processor",
-    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
     "host_cores": 1,
     "host_threads": 2,
-    "host_ram_gb": 7.7
+    "host_ram_gb": 7.6
   },
   "folder": ".ephemeral_buffer/algorithms/c/20261209_130135_metall__a_persistent_memory_al",
-  "abstract": "We address the challenge of deterministic, low-overhead allocation in persistent memory for data-centric analytics workloads. Metall implements a contiguous arena that records a monotonically increasing offset, enabling constant-time block allocation while preserving a zero-double-free invariant. Allocation requests are satisfied by a sub-allocator that appends a size header and payload to the arena; when the arena is exhausted, a logarithmic-time expansion via page-aligned chunk allocation is performed. Formal analysis shows that each allocation is $O(1)$ and each expansion is $O(\\log K)$, where $K$ is the number of allocated chunks, and fragmentation remains below 12\\%. The design is verified through automated AST inspection, structural complexity profiling, and invariant proofs. Source Code: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_130135_metall__a_persistent_memory_al}"
+  "abstract": "Persistent memory presents a unique opportunity for data-centric analytics, yet existing allocators either lack durability guarantees or incur significant fragmentation. This work introduces Cairn-Allocator, a C-based persistent memory allocator that combines sub-allocators with dynamic memory pools to achieve constant-time allocation, bounded fragmentation, and strict persistence invariants. The allocator stores a single offset header and appends blocks with size metadata, ensuring that each allocation is recoverable after a crash. Formal analysis shows that allocation and deallocation run in $\\mathcal{O}(1)$ time, while pool expansion requires at most $\\mathcal{O}(\\log K)$ operations, where $K$ is the number of pools. The design preserves a contiguous arena invariant and guarantees zero double-free errors. Verification is performed via automated Python AST inspection and formal invariant proofs, without any empirical timing measurements. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_130135_metall__a_persistent_memory_al}"
 }
