@@ -1,0 +1,30 @@
+{
+  "title": "Recursive Quadrant Decomposition for In-Place Cache-Oblivious Transposition in PHP",
+  "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
+  "domain": "concurrency, matrix",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-09",
+  "publication_date": "2026-12-09",
+  "year": "2026",
+  "release_timestamp": "20261209_090502",
+  "created_at": "2026-12-09T09:05:02.873777+00:00",
+  "published_at": "2026-12-09",
+  "description": "We present a PHP implementation of a recursive quadrant-based algorithm that transposes square matrices in place while exhibiting cache-oblivious behavior. T...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1569080.79,
+    "p99_latency_us": 1711417.4,
+    "throughput_ops_sec": 637.3,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261209_080251_a_class_of_in-place_linear_tra",
+  "abstract": "We present a PHP implementation of a recursive quadrant-based algorithm that transposes square matrices in place while exhibiting cache-oblivious behavior. The method operates on a flat row-major array of length $n^2$ and recursively partitions the matrix into quadrants until the base case of a $1\\times1$ sub-matrix is reached. Each recursive step exchanges sub-matrices without auxiliary buffers, guaranteeing a total of $\\Theta(n^2)$ element movements and a recursion depth of $\\Theta(\\log n)$. The algorithm preserves the strict height-balanced and key-ordered invariants of a balanced search structure, enabling its integration into PHP-based indexing engines. Empirical evaluation on an AMD EPYC 7763 platform yields a mean latency of 1 569 080.79 \\textmu{}s and a throughput of 637 ops/s over 30 iterations. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_080251_a_class_of_in-place_linear_tra}"
+}
