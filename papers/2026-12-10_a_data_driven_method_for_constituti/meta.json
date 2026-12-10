@@ -1,0 +1,30 @@
+{
+  "title": "Data-Driven Constitutive-Model-Free Multiscale Concurrent Analysis via Height-Balanced Search Trees in C#",
+  "topic": "A data-driven method for constitutive-model-free multiscale concurrent analysis",
+  "domain": "concurrency",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-10",
+  "publication_date": "2026-12-10",
+  "year": "2026",
+  "release_timestamp": "20261210_110337",
+  "created_at": "2026-12-10T11:03:37.628479+00:00",
+  "published_at": "2026-12-10",
+  "description": "We present a lightweight, data-driven framework that embeds a height-balanced search tree into a multiscale concurrent analysis pipeline. The tree supports p...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261210_090151_a_data-driven_method_for_const",
+  "abstract": "We present a lightweight, data-driven framework that embeds a height-balanced search tree into a multiscale concurrent analysis pipeline. The tree supports point and range queries, as well as concurrent insertions, with asymptotic guarantees of $O(\\log N)$ per operation and $O(N)$ auxiliary memory. The implementation is fully linearizable, following the correctness model of Herlihy and Wing \\cite{Herlihy_1990_Linearizability}. By leveraging contiguous node packing, the structure achieves predictable spatial locality on modern multi-core processors. The framework is validated through static abstract syntax tree inspection and formal invariant proofs, without any empirical timing measurements. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261210_090151_a_data-driven_method_for_const}."
+}
