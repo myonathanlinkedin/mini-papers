@@ -1,0 +1,30 @@
+{
+  "title": "Flush-Driven Invariant Preservation in a Persistent-Memory LSM-Tree OLTP Engine",
+  "topic": "Revisiting the design of LSM-tree Based OLTP storage engine with persistent memory",
+  "domain": "concurrency, lsm",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-10",
+  "publication_date": "2026-12-10",
+  "year": "2026",
+  "release_timestamp": "20261210_130508",
+  "created_at": "2026-12-10T13:05:08.062807+00:00",
+  "published_at": "2026-12-10",
+  "description": "The Log-Structured Merge-Tree (LSM-Tree) remains a cornerstone of high-throughput OLTP storage, yet its interaction with persistent memory (PMem) introduces ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261210_110249_revisiting_the_design_of_lsm-t",
+  "abstract": "The Log-Structured Merge-Tree (LSM-Tree) remains a cornerstone of high-throughput OLTP storage, yet its interaction with persistent memory (PMem) introduces subtle invariant violations during flush and compaction. This work revisits the core algorithmic design of an LSM-Tree OLTP engine written in C++ and formalizes the key-ordered and height-balanced invariants that must survive PMem-aware flushes. We prove that the engine preserves the key-ordered invariant across all state transitions, and we establish that each operation incurs an amortized $O(\\log N)$ cost, where $N$ is the number of live keys. Static analysis of the source yields a structural complexity of 123 SLOC and a single function block, confirming the compactness of the implementation. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261210_110249_revisiting_the_design_of_lsm-t}"
+}
