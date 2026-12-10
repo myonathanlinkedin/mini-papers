@@ -1,0 +1,30 @@
+{
+  "title": "Late-Interaction Kernel Benchmarking: LIRK-Bench for Balanced Search Structures in C",
+  "topic": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
+  "domain": "concurrency",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-10",
+  "publication_date": "2026-12-10",
+  "year": "2026",
+  "release_timestamp": "20261210_210437",
+  "created_at": "2026-12-10T21:04:37.551786+00:00",
+  "published_at": "2026-12-10",
+  "description": "Late-Interaction Kernels (LIRK) capture a class of data-dependent transformations where each element of a sequence is updated based on a predecessor located ...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 627.42,
+    "p99_latency_us": 1655.98,
+    "throughput_ops_sec": 1593817.8,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261210_170138_maxsim_is_not_one_function__li",
+  "abstract": "Late-Interaction Kernels (LIRK) capture a class of data-dependent transformations where each element of a sequence is updated based on a predecessor located a fixed stride away. This paper introduces LIRK-Bench, a lightweight C benchmark that evaluates the latency and throughput of such kernels on a balanced search-style array. We formalize the kernel's state transition, prove that the array remains non-decreasing after each iteration, and empirically measure its performance on an AMD EPYC 9V45 system. The kernel operates in linear time, updating each element once per stride, and the data layout is a contiguous array that preserves spatial locality across iterations. The benchmark achieves a mean latency of 627.42 \\textmu{}s and a throughput of 1,593,818 ops/s over 30 runs. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261210_170138_maxsim_is_not_one_function__li}."
+}
