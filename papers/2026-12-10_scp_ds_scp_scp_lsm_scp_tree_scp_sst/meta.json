@@ -1,0 +1,30 @@
+{
+  "title": "SSTable-Decoupled State Transitions and Amortized Search Invariants in a Go LSM-Tree Implementation",
+  "topic": "scp DS /scp \u2010 scp LSM /scp \u2010Tree: scp SSTable /scp \u2010Decoupled scp LSM /scp \u2010Tree",
+  "domain": "lsm",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-10",
+  "publication_date": "2026-12-10",
+  "year": "2026",
+  "release_timestamp": "20261210_050417",
+  "created_at": "2026-12-10T05:04:17.740090+00:00",
+  "published_at": "2026-12-10",
+  "description": "Log-Structured Merge-Tree (LSM-Tree) structures decouple write operations from read paths by buffering mutations in a volatile memory table (memtable) before...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261210_020305_scp_ds__scp__scp_lsm__scp_tree",
+  "abstract": "Log-Structured Merge-Tree (LSM-Tree) structures decouple write operations from read paths by buffering mutations in a volatile memory table (memtable) before flushing to immutable, sorted string tables (SSTables). This work presents a Go implementation of an SSTable-decoupled LSM-Tree, focusing on the structural invariants governing key ordering and state transitions during flush operations. We formally define the Key-Ordered Invariant and the Tombstone Visibility Invariant, proving their preservation under concurrent-free sequential execution. Using static Abstract Syntax Tree (AST) inspection and formal complexity analysis, we verify that point lookups exhibit $O(\\log N)$ asymptotic bounds within SSTables, while memtable operations maintain $O(1)$ average-case complexity. The implementation demonstrates strict adherence to the SSTable-decoupled architecture, ensuring that read operations traverse a bounded hierarchy of immutable structures. This investigation provides a rigorous baseline for evaluating structural consistency in in-memory key-value stores. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261210_020305_scp_ds__scp__scp_lsm__scp_tree}."
+}
