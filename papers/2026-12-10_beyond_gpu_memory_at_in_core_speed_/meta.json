@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Streaming PDE Solvers on Near-Node Flash: A Kotlin Implementation",
+  "topic": "Beyond GPU memory at in-core speed: streaming PDE solvers from near-node flash",
+  "domain": "concurrency",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-10",
+  "publication_date": "2026-12-10",
+  "year": "2026",
+  "release_timestamp": "20261210_010328",
+  "created_at": "2026-12-10T01:03:28.613191+00:00",
+  "published_at": "2026-12-10",
+  "description": "We present a height-balanced streaming solver for the one-dimensional heat equation that operates on data stored in near-node flash memory. The solver partit...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261209_230258_beyond_gpu_memory_at_in-core_s",
+  "abstract": "We present a height-balanced streaming solver for the one-dimensional heat equation that operates on data stored in near-node flash memory. The solver partitions the spatial grid into blocks that fit within the flash page size and processes them sequentially, thereby avoiding the need for a full in-core grid. A balanced binary search tree indexes the block boundaries, guaranteeing $O(\\log N)$ access for boundary updates and $O(\\log N)$ amortized insertion when the grid is extended. We formally prove that the tree remains strictly height-balanced and that the overall algorithm preserves the key-ordered invariant. Theoretical analysis shows that each time step requires $O(N\\log N)$ work and $O(N)$ auxiliary memory. No empirical timing measurements are reported; the results are derived from static AST inspection and formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261209_230258_beyond_gpu_memory_at_in-core_s}"
+}
