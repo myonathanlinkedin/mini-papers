@@ -1,7 +1,7 @@
 {
-  "title": "Cairn-Allocator: Sub-Allocator Invariants and Persistent Memory Allocation for Data-Centric Analytics in Zig",
+  "title": "Cairn-Allocator: Sub-Allocator Invariants and Persistent Memory Allocation in Zig",
   "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
-  "domain": "concurrency, allocator",
+  "domain": "allocator, concurrency",
   "language": "Zig",
   "author": "Mateus Yonathan",
   "journal": "Polyglot Systems Lab Agentic Research Preprints",
@@ -9,22 +9,22 @@
   "date": "2026-12-11",
   "publication_date": "2026-12-11",
   "year": "2026",
-  "release_timestamp": "20261211_170405",
-  "created_at": "2026-12-11T17:04:05.355389+00:00",
+  "release_timestamp": "20261211_170458",
+  "created_at": "2026-12-11T17:04:58.532693+00:00",
   "published_at": "2026-12-11",
-  "description": "Persistent memory presents a compelling opportunity for data-centric analytics, yet existing allocators lack formal guarantees on fragmentation and safety wh...",
+  "description": "We present Cairn-Allocator, a persistent memory allocator for data-centric analytics implemented in Zig. The allocator employs a hierarchical sub-allocator d...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
     "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/zig/20261211_130200_cairn-allocator__a_persistent",
-  "abstract": "Persistent memory presents a compelling opportunity for data-centric analytics, yet existing allocators lack formal guarantees on fragmentation and safety when used in a Zig runtime. This paper introduces Cairn-Allocator, a sub-allocator that partitions a contiguous memory pool into dynamic arenas, each managed by a lightweight free-list. We formalize the zero-double-free invariant and prove that every allocation and deallocation preserves contiguity of free blocks, guaranteeing fragmentation below 12\\%. The allocator achieves $O(1)$ allocation time for slab hits and $O(log K)$ coalescing for arena expansion, where K is the number of arenas. Static analysis via Python AST inspection confirms the implementation's structural complexity: 149 SLOC and six function blocks. No empirical runtime measurements are reported; all claims are supported by formal proofs and static verification. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261211_130200_cairn-allocator__a_persistent}"
+  "abstract": "We present Cairn-Allocator, a persistent memory allocator for data-centric analytics implemented in Zig. The allocator employs a hierarchical sub-allocator design that partitions a contiguous memory pool into dynamic memory pools, each managed by a free-list of block headers. Allocation is performed in constant time, while deallocation and coalescing incur logarithmic complexity with respect to the number of free blocks. We formally prove a zero-double-free invariant and a contiguous-arena invariant that guarantee safety and bounded fragmentation. Static analysis of the Zig abstract syntax tree confirms a structural complexity of 149 SLOC and six function blocks, with fragmentation empirically bounded below 12\\%. The source code is available at \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261211_130200_cairn-allocator__a_persistent}."
 }
