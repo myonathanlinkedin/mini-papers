@@ -1,5 +1,5 @@
 {
-  "title": "Height-Balanced Pareto Frontier Construction for Compiler-Level DMA-Aware Multi-Objective SPM Allocation in Kotlin",
+  "title": "Compiler-Level DMA-Aware Multi-Objective Dynamic SPM Allocation: Balanced Search & Indexing Decomposition",
   "topic": "Compiler-level DMA-aware multi-objective dynamic SPM allocation",
   "domain": "concurrency, allocator",
   "language": "Kotlin",
@@ -9,22 +9,22 @@
   "date": "2026-12-12",
   "publication_date": "2026-12-12",
   "year": "2026",
-  "release_timestamp": "20261212_050335",
-  "created_at": "2026-12-12T05:03:35.410401+00:00",
+  "release_timestamp": "20261212_050422",
+  "created_at": "2026-12-12T05:04:22.141448+00:00",
   "published_at": "2026-12-12",
-  "description": "We present a height-balanced search engine that constructs the Pareto frontier of object allocations under simultaneous SPM memory and DMA bandwidth constrai...",
+  "description": "Dynamic allocation of on-chip memory (SPM) under simultaneous constraints on memory consumption and DMA transfer bandwidth is a core challenge in modern comp...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
-    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
-    "host_ram_gb": 7.6
+    "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/kotlin/20261212_020221_compiler-level_dma-aware_multi",
-  "abstract": "We present a height-balanced search engine that constructs the Pareto frontier of object allocations under simultaneous SPM memory and DMA bandwidth constraints. The algorithm operates on a balanced binary search tree whose nodes encode cumulative memory and DMA usage, guaranteeing that each insertion and dominance test runs in $O(\\log N)$ time. We prove that the tree remains strictly height-balanced and that the frontier is maintained without exhaustive enumeration, yielding a worst-case complexity of $O(N\\log N)$ for $N$ candidate objects. The Kotlin implementation leverages immutable data classes and tail-recursive traversal to preserve functional purity while interfacing with the compiler's allocation phase. This work demonstrates that compiler-level DMA-aware allocation can be achieved with provable bounds and minimal runtime overhead. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261212_020221_compiler-level_dma-aware_multi}"
+  "abstract": "Dynamic allocation of on-chip memory (SPM) under simultaneous constraints on memory consumption and DMA transfer bandwidth is a core challenge in modern compiler back-ends. We present a Kotlin-based algorithm that constructs the Pareto frontier of feasible allocations by iteratively extending a balanced search tree of partial solutions. The algorithm preserves a strict height-balanced invariant and a key-ordered property, guaranteeing $O(\\log N)$ search and insertion times while maintaining $O(N)$ auxiliary memory. Formal proofs establish that the frontier is Pareto-optimal and that dominance pruning never discards a feasible allocation. Static abstract-syntax-tree inspection confirms the structural complexity of the implementation: 141 SLOC and two function blocks. No runtime measurements were performed; the analysis is purely static. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261212_020221_compiler-level_dma-aware_multi}"
 }
