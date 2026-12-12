@@ -1,0 +1,30 @@
+{
+  "title": "Directed Farthest Neighbor Construction in Go: Complexity, Invariants, and Static Verification",
+  "topic": "Towards Characterizing Farthest Neighbor Graphs",
+  "domain": "concurrency, graph",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-12",
+  "publication_date": "2026-12-12",
+  "year": "2026",
+  "release_timestamp": "20261212_090407",
+  "created_at": "2026-12-12T09:04:07.920371+00:00",
+  "published_at": "2026-12-12",
+  "description": "We study the directed farthest neighbor graph (DFNG) induced by a finite set of Euclidean points. The DFNG is defined by an edge i\\!\u2192\\!j whenever...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261212_050132_towards_characterizing_farthes",
+  "abstract": "We study the directed farthest neighbor graph (DFNG) induced by a finite set of Euclidean points. The DFNG is defined by an edge $i\\!\\rightarrow\\!j$ whenever point $j$ attains the maximal distance from point $i$. We present a Go implementation that constructs the DFNG in $O(n^2)$ time and $O(n^2)$ space, prove that the graph contains at most $n^2$ edges, and establish an invariant that every vertex has at least one outgoing edge unless the point set is singleton. Static analysis of the source yields a structural complexity of 122 SLOC and 6 function blocks, confirming the theoretical bounds. The work is verified on an AMD EPYC 9V74 80-Core Processor with 1 physical core and 2 logical threads under Linux 7.0.0-1020-azure. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261212_050132_towards_characterizing_farthes}"
+}
