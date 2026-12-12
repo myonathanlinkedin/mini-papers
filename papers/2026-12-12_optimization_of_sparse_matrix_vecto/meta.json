@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Indexing for Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms in Rust",
+  "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
+  "domain": "concurrency, matrix",
+  "language": "Rust",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-12",
+  "publication_date": "2026-12-12",
+  "year": "2026",
+  "release_timestamp": "20261212_130353",
+  "created_at": "2026-12-12T13:03:53.158122+00:00",
+  "published_at": "2026-12-12",
+  "description": "We present a lightweight, height-balanced indexing scheme that accelerates sparse matrix-vector multiplication (SpMV) on modern multicore CPUs using Rust. Th...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 835.13,
+    "p99_latency_us": 947.81,
+    "throughput_ops_sec": 1197425.0,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/rust/20261212_080244_optimization_of_sparse_matrix-",
+  "abstract": "We present a lightweight, height-balanced indexing scheme that accelerates sparse matrix-vector multiplication (SpMV) on modern multicore CPUs using Rust. The design preserves a strict height-balance invariant while enabling fine-grained parallelism across logical threads. We prove that the algorithm maintains $O(\\text{nnz} + n)$ asymptotic complexity and that each worker thread processes a contiguous block of rows, guaranteeing deterministic memory access patterns. Empirical evaluation on an Intel(R) Xeon(R) 6975P-C with 1 physical core and 2 logical threads shows a mean latency of 835.13 \\textmu{}s and a throughput of 1,197,425 ops/s over 30 iterations. The implementation is fully reproducible and available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261212_080244_optimization_of_sparse_matrix-}."
+}
