@@ -1,0 +1,30 @@
+{
+  "title": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases in Go",
+  "topic": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
+  "domain": "concurrency, graph",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-12",
+  "publication_date": "2026-12-12",
+  "year": "2026",
+  "release_timestamp": "20261212_210339",
+  "created_at": "2026-12-12T21:03:39.216963+00:00",
+  "published_at": "2026-12-12",
+  "description": "We present a self-stabilizing protocol that simultaneously assigns a dual-base ranking and elects a leader in a distributed graph, implemented in Go. The pro...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261212_170137_self-stabilizing_ranking_and_l",
+  "abstract": "We present a self-stabilizing protocol that simultaneously assigns a dual-base ranking and elects a leader in a distributed graph, implemented in Go. The protocol operates on an arbitrary undirected topology, converging to a state where each node's rank1 and rank2 are monotonic multiples of its distance to the elected leader, and the leader is the node with minimal identifier. We formally prove that the protocol preserves a strict height-balanced and key-ordered invariant, guaranteeing that all ranks remain within a logarithmic bound of the network size. The algorithm achieves $O(\\log N)$ complexity for point-to-point search, insertion, and rebalancing, as verified by static abstract syntax tree (AST) analysis. No empirical wall-clock measurements are reported; all claims are supported by formal proofs and AST metrics. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261212_170137_self-stabilizing_ranking_and_l}"
+}
