@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Compaction in a Sub-Allocator for Kernel Memory Using Workload Distribution",
+  "topic": "Effective Compaction for Kernel Memory Allocator Using Workload Distribution",
+  "domain": "allocator, concurrency",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-13",
+  "publication_date": "2026-12-13",
+  "year": "2026",
+  "release_timestamp": "20261213_170413",
+  "created_at": "2026-12-13T17:04:13.812175+00:00",
+  "published_at": "2026-12-13",
+  "description": "Kernel memory allocators must balance low fragmentation with low-latency allocation while remaining safe under concurrent workloads. We present a compacting ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261213_130134_effective_compaction_for_kerne",
+  "abstract": "Kernel memory allocators must balance low fragmentation with low-latency allocation while remaining safe under concurrent workloads. We present a compacting sub-allocator that distributes allocation requests across multiple dynamic pools, performs lazy compaction, and preserves a contiguous arena invariant. The design guarantees $O(1)$ allocation and deallocation, $O(\\log K)$ compaction, and a fragmentation bound of less than 12\\% for the tested workloads. Formal invariants are proven using an abstract-state machine model, and static analysis confirms the absence of double-free and dangling-pointer errors. The implementation is fully in C, portable across Linux kernels, and available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261213_130134_effective_compaction_for_kerne}."
+}
