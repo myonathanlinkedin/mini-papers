@@ -1,0 +1,30 @@
+{
+  "title": "Unified Mixed-Precision KV Cache Policy Engine for LLM Serving with Allotrope",
+  "topic": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+  "domain": "concurrency",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-13",
+  "publication_date": "2026-12-13",
+  "year": "2026",
+  "release_timestamp": "20261213_090323",
+  "created_at": "2026-12-13T09:03:23.280184+00:00",
+  "published_at": "2026-12-13",
+  "description": "Large-language-model (LLM) serving systems increasingly rely on key-value (KV) caches that must accommodate both high-precision and low-precision activations...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261213_050150_unifying_mixed-precision_kv_ca",
+  "abstract": "Large-language-model (LLM) serving systems increasingly rely on key-value (KV) caches that must accommodate both high-precision and low-precision activations while preserving correctness and minimizing memory footprint. We present a Swift-based, balanced-search-tree implementation that unifies mixed-precision KV cache policies under a single Allotrope framework. The design maintains strict height-balance and key-ordering invariants, enabling $O(log N)$ point and range queries, as well as $O(log N)$ insertions and rebalancings. We formally prove the height bound and demonstrate that the cache entry promotion and demotion operations preserve the invariant. Static abstract-syntax-tree (AST) inspection confirms a structural complexity of 139 SLOC and 12 function blocks, while the theoretical analysis yields the claimed asymptotic bounds. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261213_050150_unifying_mixed-precision_kv_ca}"
+}
