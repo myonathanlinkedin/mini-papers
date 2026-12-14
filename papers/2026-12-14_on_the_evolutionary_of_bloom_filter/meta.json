@@ -1,0 +1,30 @@
+{
+  "title": "Evolutionary Dynamics of Bloom Filter False Positives in a Pure Functional Haskell Implementation",
+  "topic": "On the Evolutionary of Bloom Filter False Positives",
+  "domain": "bloom",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-14",
+  "publication_date": "2026-12-14",
+  "year": "2026",
+  "release_timestamp": "20261214_210417",
+  "created_at": "2026-12-14T21:04:17.748562+00:00",
+  "published_at": "2026-12-14",
+  "description": "We investigate the evolution of false-positive probabilities in Bloom filters implemented in a purely functional Haskell environment. The filter is represent...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261214_170252_on_the_evolutionary_of_bloom_f",
+  "abstract": "We investigate the evolution of false-positive probabilities in Bloom filters implemented in a purely functional Haskell environment. The filter is represented as an immutable record containing the bit array, the number of hash functions, and the element counter. We formalise the state transition induced by the \\texttt{add} operation, prove that the number of set bits is monotonically non-decreasing, and derive the classical false-positive formula $p = \\left(1-e^{-\\text{kn}/m}\\right)^{k}$. Static abstract-syntax-tree inspection yields a structural complexity of $O(\\log N)$ for the auxiliary hash-index computation, while the overall filter operations remain $O(k)$. No empirical wall-clock measurements are reported; instead, we validate the theoretical bounds through AST profiling and formal invariant proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261214_170252_on_the_evolutionary_of_bloom_f}"
+}
