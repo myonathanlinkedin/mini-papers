@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Flow-Size Estimation in Count-Min Sketches Using Bloom Filters: A Java Implementation",
+  "topic": "Avoiding Flow Size Overestimation in Count-Min Sketch With Bloom Filter Constructions",
+  "domain": "concurrency, bloom",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-15",
+  "publication_date": "2026-12-15",
+  "year": "2026",
+  "release_timestamp": "20261215_170401",
+  "created_at": "2026-12-15T17:04:01.119675+00:00",
+  "published_at": "2026-12-15",
+  "description": "Count-Min Sketches (CMS) are widely used for cardinality estimation in high-throughput networks, yet they suffer from flow-size overestimation when hash coll...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261215_130232_avoiding_flow_size_overestimat",
+  "abstract": "Count-Min Sketches (CMS) are widely used for cardinality estimation in high-throughput networks, yet they suffer from flow-size overestimation when hash collisions inflate counters. This work integrates a Bloom filter to gate updates, ensuring that only items confirmed to be present in the stream modify the CMS matrix. We formalise the invariant that the Bloom filter's false-positive rate bounds the additive error of the CMS estimate, and we prove that the combined structure never underestimates true frequencies. The Java implementation follows the interface contracts in the verified source repository and achieves a deterministic hash seed strategy for reproducibility. Theoretical analysis shows that the time complexity remains $O(d \\log w)$ per update, while the space overhead is $O(\\text{wd} + b)$ bits, where $d$ is depth, $w$ width, and $b$ Bloom size. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261215_130232_avoiding_flow_size_overestimat}"
+}
