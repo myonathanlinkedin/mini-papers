@@ -1,0 +1,30 @@
+{
+  "title": "Delegated Randomization and Leader Election in DRBFT: A Go Implementation",
+  "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
+  "domain": "consensus, byzantine, concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-15",
+  "publication_date": "2026-12-15",
+  "year": "2026",
+  "release_timestamp": "20261215_110429",
+  "created_at": "2026-12-15T11:04:29.107540+00:00",
+  "published_at": "2026-12-15",
+  "description": "Delegated Randomization Byzantine Fault Tolerance (DRBFT) combines a lightweight leader election with a randomized quorum selection to achieve safety and liv...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 2512.31,
+    "p99_latency_us": 2949.72,
+    "throughput_ops_sec": 398039.9,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261215_090138_drbft__delegated_randomization",
+  "abstract": "Delegated Randomization Byzantine Fault Tolerance (DRBFT) combines a lightweight leader election with a randomized quorum selection to achieve safety and liveness in permissioned blockchains. We formalize the protocol's state machine, prove that the commit phase preserves sequential consistency, and evaluate a lock-free Go implementation on an AMD EPYC 7763 platform. Empirical results show a mean latency of 2512.31 \\textmu{}s and a throughput of 398 040 ops/s over 30 iterations. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261215_090138_drbft__delegated_randomization}"
+}
