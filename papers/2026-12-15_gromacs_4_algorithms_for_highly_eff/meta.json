@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Cell-List Construction for GROMACS 4 in Zig: Invariant Preservation and Asymptotic Guarantees",
+  "topic": "GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",
+  "domain": "concurrency, allocator",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-15",
+  "publication_date": "2026-12-15",
+  "year": "2026",
+  "release_timestamp": "20261215_210415",
+  "created_at": "2026-12-15T21:04:15.436903+00:00",
+  "published_at": "2026-12-15",
+  "description": "Molecular dynamics simulations rely on efficient spatial partitioning to reduce pairwise force calculations. In GROMACS 4, the cell-list technique partitions...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261215_200231_gromacs_4__algorithms_for_high",
+  "abstract": "Molecular dynamics simulations rely on efficient spatial partitioning to reduce pairwise force calculations. In GROMACS 4, the cell-list technique partitions the simulation box into a regular grid, but existing implementations in C/C++ exhibit load-skew and sub-optimal memory locality when ported to modern systems. This work presents a Zig-based cell-list construction that maintains strict height-balance and key-ordered invariants while achieving $O(\\log N)$ construction and query times. The algorithm employs a two-pass prefix-sum strategy over particle coordinates, yielding contiguous particle indices per cell and guaranteeing that each cell's particle count is bounded by a constant factor of the average. Formal invariants are proven using structural induction, and static analysis confirms the absence of pointer aliasing and memory leaks. The source code is available at \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261215_200231_gromacs_4__algorithms_for_high}."
+}
