@@ -1,0 +1,30 @@
+{
+  "title": "A Go Implementation of Levenberg--Marquardt for Nonlinear Least-Squares Estimation with Formal Invariant Verification",
+  "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+  "domain": "matrix",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-15",
+  "publication_date": "2026-12-15",
+  "year": "2026",
+  "release_timestamp": "20261215_130531",
+  "created_at": "2026-12-15T13:05:31.801106+00:00",
+  "published_at": "2026-12-15",
+  "description": "Least-squares estimation of nonlinear parameters is a foundational problem in scientific computing. We present a Go implementation of the Levenberg--Marquard...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261215_110237_an_algorithm_for_least-squares",
+  "abstract": "Least-squares estimation of nonlinear parameters is a foundational problem in scientific computing. We present a Go implementation of the Levenberg--Marquardt algorithm that integrates static analysis, formal invariant verification, and a concise AST-based complexity profile. The solver operates on arbitrary user-supplied models, computes residuals and Jacobians via central finite differences, and iteratively updates parameters until a user-defined tolerance is met. We prove that the residual sum of squares is non-increasing under the algorithm's update rule and provide a formal invariant that guarantees the Jacobian matrix remains full-rank during iterations. Theoretical analysis shows each iteration requires $O(\\text{nm})$ arithmetic operations, where $n$ is the number of data points and $m$ the number of parameters, and the overall memory footprint is $O(n)$. The source code is available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261215_110237_an_algorithm_for_least-squares}."
+}
