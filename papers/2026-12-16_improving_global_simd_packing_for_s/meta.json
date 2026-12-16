@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant for SIMD Packing of Static Kernels with Irregular Memory Accesses in C",
+  "topic": "Improving Global SIMD Packing for Static Kernels with Irregular Memory Accesses",
+  "domain": "simd",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-16",
+  "publication_date": "2026-12-16",
+  "year": "2026",
+  "release_timestamp": "20261216_210440",
+  "created_at": "2026-12-16T21:04:40.930337+00:00",
+  "published_at": "2026-12-16",
+  "description": "We present a lightweight SIMD packing engine that preserves a strict height-balanced invariant while handling irregular index patterns in static kernels. The...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 619.26,
+    "p99_latency_us": 686.73,
+    "throughput_ops_sec": 1614838.8,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261216_170318_improving_global_simd_packing",
+  "abstract": "We present a lightweight SIMD packing engine that preserves a strict height-balanced invariant while handling irregular index patterns in static kernels. The engine operates on a \\texttt{simd\\_pack\\_t} structure, validates indices in linear time, and performs scatter/gather in a single pass. Formal analysis shows that both packing and unpacking run in $O(k)$ time, where $k$ is the number of indices, and that the invariant guarantees no out-of-bounds accesses. Empirical evaluation on an AMD EPYC 9V74 80-core processor (1 physical core, 2 logical threads) yields a mean latency of 619.26 \\textmu{}s and a throughput of 1,614,839 ops/s over 30 iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261216_170318_improving_global_simd_packing}."
+}
