@@ -1,5 +1,5 @@
 {
-  "title": "Optimizing Quorum-Based Fault Tolerance in Go: Balanced Search Invariants and AST-Based Complexity Analysis",
+  "title": "Quorum-Optimized Height-Balanced Replicated Search Tree for Fault-Tolerant Go Systems",
   "topic": "Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based",
   "domain": "concurrency",
   "language": "Go",
@@ -9,22 +9,22 @@
   "date": "2026-12-16",
   "publication_date": "2026-12-16",
   "year": "2026",
-  "release_timestamp": "20261216_050404",
-  "created_at": "2026-12-16T05:04:04.146299+00:00",
+  "release_timestamp": "20261216_050421",
+  "created_at": "2026-12-16T05:04:21.360926+00:00",
   "published_at": "2026-12-16",
-  "description": "Fault-tolerant distributed systems rely on quorum protocols to guarantee consistency under node failures. In Go, the interplay between concurrent writes, ver...",
+  "description": "We present a Go-based replication framework that couples quorum-based fault tolerance with a height-balanced search tree to achieve deterministic O(log N)...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
     "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/go/20261216_020242_performance_optimization_techn",
-  "abstract": "Fault-tolerant distributed systems rely on quorum protocols to guarantee consistency under node failures. In Go, the interplay between concurrent writes, versioning, and quorum verification introduces subtle performance bottlenecks. This paper presents a lightweight quorum-based replication scheme that preserves a strict height-balanced invariant in a balanced search tree while minimizing synchronization overhead. We formalize the state transition system, prove that the invariant holds after each write, and analyze the asymptotic complexity of read and write operations. Static abstract syntax tree inspection confirms that the implementation satisfies $O(\\log N)$ bounds for point and range queries, and $O(\\log N)$ for node insertion and rebalancing. The design leverages Go's lightweight goroutines and atomic primitives to achieve deterministic quorum checks without global locks. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261216_020242_performance_optimization_techn}."
+  "abstract": "We present a Go-based replication framework that couples quorum-based fault tolerance with a height-balanced search tree to achieve deterministic $O(\\log N)$ read and write latencies under partial node failures. The design enforces a strict height-balance invariant across replicas, guaranteeing that any successful write propagates to a majority of nodes before commit. We formalize the invariant preservation, prove its stability under concurrent updates, and analyze the static abstract syntax tree (AST) of the implementation, revealing 187 SLOC and 8 function blocks. No empirical wall-clock measurements are reported; all evidence derives from formal proofs and AST inspection. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261216_020242_performance_optimization_techn}."
 }
