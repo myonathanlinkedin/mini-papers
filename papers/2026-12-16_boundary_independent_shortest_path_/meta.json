@@ -1,0 +1,30 @@
+{
+  "title": "Boundary-Independent Shortest Path Integration for Planar Pressure Reconstruction: Zig Implementation and Invariant Analysis",
+  "topic": "Boundary-independent shortest path integration algorithm for planar pressure reconstruction",
+  "domain": "allocator, concurrency",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-16",
+  "publication_date": "2026-12-16",
+  "year": "2026",
+  "release_timestamp": "20261216_230406",
+  "created_at": "2026-12-16T23:04:06.866591+00:00",
+  "published_at": "2026-12-16",
+  "description": "We present a boundary-independent shortest path integration algorithm for reconstructing planar pressure fields on regular grids. The algorithm couples Dijks...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261216_210205_boundary-independent_shortest",
+  "abstract": "We present a boundary-independent shortest path integration algorithm for reconstructing planar pressure fields on regular grids. The algorithm couples Dijkstra-style propagation with a balanced binary heap implemented in Zig, yielding a provably $O(N\\log N)$ time complexity for $N$ grid nodes while preserving a strict height-balanced invariant. We formalize the state semantics of the priority queue, prove that the Zig implementation maintains the heap property, and verify that the integration of pressure gradients along the shortest-path tree recovers the exact pressure field for any linear or quadratic gradient field. Theoretical bounds are corroborated by static abstract syntax tree (AST) inspection, yielding a structural complexity profile of 242 SLOC and 9 function blocks. No empirical runtime measurements are reported; all evidence is derived from formal proofs and static analysis. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261216_210205_boundary-independent_shortest}"
+}
