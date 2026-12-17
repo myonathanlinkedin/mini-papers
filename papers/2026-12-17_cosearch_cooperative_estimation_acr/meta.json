@@ -1,0 +1,30 @@
+{
+  "title": "Cooperative Estimation and Hierarchical Node Packing for Memory--SSD Graph Search in C++",
+  "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+  "domain": "concurrency, graph",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-17",
+  "publication_date": "2026-12-17",
+  "year": "2026",
+  "release_timestamp": "20261217_110359",
+  "created_at": "2026-12-17T11:03:59.372361+00:00",
+  "published_at": "2026-12-17",
+  "description": "We introduce CoSearch, a balanced search and indexing structure that jointly estimates traversal cost across main memory and solid-state storage for graph-ba...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261217_090256_cosearch__cooperative_estimati",
+  "abstract": "We introduce CoSearch, a balanced search and indexing structure that jointly estimates traversal cost across main memory and solid-state storage for graph-based vector search. CoSearch maintains a height-balanced tree whose nodes are laid out contiguously in memory, while auxiliary adjacency lists are streamed from SSD using a cooperative scheduling policy that predicts I/O latency. The algorithm preserves strict height-balance and key-ordering invariants, yielding $O(\\log N)$ point and range search, and $O(\\log N)$ insertion and rebalancing. Formal invariants are proven using a lightweight AST-based verification framework on an AMD EPYC 7763 host. No empirical wall-clock measurements are reported; the analysis relies solely on static complexity bounds and AST metrics. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261217_090256_cosearch__cooperative_estimati}"
+}
