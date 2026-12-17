@@ -1,0 +1,30 @@
+{
+  "title": "Formal Invariant Guarantees and Structural Verification of Armageddon in TypeScript",
+  "topic": "Armageddon: Cache Attacks On Mobile Devices",
+  "domain": "concurrency",
+  "language": "TypeScript",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-17",
+  "publication_date": "2026-12-17",
+  "year": "2026",
+  "release_timestamp": "20261217_230408",
+  "created_at": "2026-12-17T23:04:08.903397+00:00",
+  "published_at": "2026-12-17",
+  "description": "In this paper, we present a formal complexity and structural invariant analysis of Armageddon implemented in TypeScript. We establish rigorous asymptotic bou...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/typescript/20261217_210136_armageddon__cache_attacks_on_m",
+  "abstract": "In this paper, we present a formal complexity and structural invariant analysis of Armageddon implemented in TypeScript. We establish rigorous asymptotic bounds under the Balanced Search \\& Indexing Structure archetype, validating modular encapsulation, structural bounds, and formal correctness invariants.\n\n\\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261217_210136_armageddon__cache_attacks_on_m}"
+}
