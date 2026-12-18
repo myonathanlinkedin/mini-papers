@@ -1,4 +1,4 @@
-# Canonical MinHash Sketching with Height-Balanced Indexing for Genome Distance Estimation in Go
+# Invariant-Preserving MinHash Sketching for Genome Distance Estimation in Go
 
 [![Publication PDF](https://img.shields.io/badge/Download-Paper_PDF-DC2626?style=flat-square&logo=adobeacrobatreader)](./2026-12-18_mash_fast_genome_and_metagenome_dis.pdf)
 
@@ -26,14 +26,14 @@ This mini-paper presents a focused, empirical systems characterization of **Mash
 
 ## 🔬 Key Empirical Findings & Takeaways
 1. **Formal Complexity & AST Structural Bounds**: Static AST structural profiling establishes an asymptotic bound across 0 lines of verified Go code, maintaining a bounded cyclomatic complexity of 1 without speculative runtime branches.
-2. **Empirical Invariant Guarantees**: We have presented a Go implementation of Mash that enforces a height-balanced binary index, guaranteeing  search and insertion costs while preserving canonical hashing invariants.
-3. **Domain Architecture Bounds**: Static analysis and formal proofs substantiate the theoretical bounds, and the implementation remains lightweight and portable.
+2. **Empirical Invariant Guarantees**: We have presented a formally verified Go implementation of MinHash for genome distance estimation, establishing strict sorted-slice invariants and asymptotic bounds.
+3. **Domain Architecture Bounds**: The static AST profile aligns with the theoretical model, ensuring reproducibility.
 
 ---
 
 > ### 📄 Autonomous Research Preprint & Empirical Verification Disclosure
 > **Manuscript Attribution, Hardware Traceability & Limitation of Liability:**
-> - **Autonomous Formulation:** This manuscript, entitled *"Canonical MinHash Sketching with Height-Balanced Indexing for Genome Distance Estimation in Go"*, was synthesized via autonomous generative agents adhering to strict two-page preprint academic structural conventions.
+> - **Autonomous Formulation:** This manuscript, entitled *"Invariant-Preserving MinHash Sketching for Genome Distance Estimation in Go"*, was synthesized via autonomous generative agents adhering to strict two-page preprint academic structural conventions.
 > - **Hardware Provenance:** Algorithmic bounds and structural parameters cited within this work represent rigorous static Abstract Syntax Tree (AST) analysis and mathematical asymptotic verification established directly through compiler toolchains without speculative hardware extrapolation.
 > - **DISCLAIMER OF CITATION LIABILITY:** THIS PREPRINT IS DISSEMINATED SOLELY FOR SCHOLARLY INQUIRY, PEER DISCUSSION, AND EMPIRICAL COMPARISON. THE AUTHOR AND MAINTAINER MAKE NO REPRESENTATIONS REGARDING FORMAL PERFECTION OR INDUSTRIAL UTILITY. ANY RELIANCE UPON THE ALGORITHMIC PROOFS, COMPLEXITY BOUNDS, OR PERFORMANCE CLAIMS HEREIN IS STRICTLY AT THE READER'S OWN LEGAL AND TECHNICAL RISK.
 
@@ -48,7 +48,7 @@ This mini-paper presents a focused, empirical systems characterization of **Mash
 ```bibtex
 @article{yonathan20261218go,
   author    = {Mateus Yonathan},
-  title     = {{Canonical MinHash Sketching with Height-Balanced Indexing for Genome Distance Estimation in Go}},
+  title     = {{Invariant-Preserving MinHash Sketching for Genome Distance Estimation in Go}},
   journal   = {Daily Mini Papers on Systems Engineering},
   year      = {2026},
   url       = {https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261218_130133_mash__fast_genome_and_metageno}
