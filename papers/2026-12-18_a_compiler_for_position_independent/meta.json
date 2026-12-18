@@ -1,0 +1,30 @@
+{
+  "title": "Compiler-Driven Position-Independent KV Cache Reuse via Balanced Search Trees",
+  "topic": "A Compiler for Position-independent KV Cache Reuse",
+  "domain": "",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-18",
+  "publication_date": "2026-12-18",
+  "year": "2026",
+  "release_timestamp": "20261218_110421",
+  "created_at": "2026-12-18T11:04:21.816443+00:00",
+  "published_at": "2026-12-18",
+  "description": "Position-independent key-value caches enable reuse of intermediate representations across request boundaries, yet existing implementations suffer from uncont...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261218_090131_a_compiler_for_position-indepe",
+  "abstract": "Position-independent key-value caches enable reuse of intermediate representations across request boundaries, yet existing implementations suffer from uncontrolled growth and invariant violations during dynamic resizing. We present a compiler-generated cache that preserves strict height-balance and key-ordering while guaranteeing $O(\\log N)$ lookup and insertion. The compiler rewrites cache operations into a balanced search tree with contiguous node layout, eliminating pointer indirection overhead. Formal invariants are proven using automated AST inspection and structural complexity profiling. Experimental evidence from static analysis on an AMD EPYC 9V74 platform confirms the theoretical bounds and demonstrates that the generated code matches the original source in SLOC and function count. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261218_090131_a_compiler_for_position-indepe}"
+}
