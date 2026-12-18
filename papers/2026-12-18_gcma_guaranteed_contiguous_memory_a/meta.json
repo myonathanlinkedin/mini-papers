@@ -1,0 +1,30 @@
+{
+  "title": "Guaranteed Contiguous Memory Allocation in C: Sub-Allocator Design and Invariant Proofs",
+  "topic": "GCMA: Guaranteed Contiguous Memory Allocator",
+  "domain": "allocator, concurrency, arena",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-18",
+  "publication_date": "2026-12-18",
+  "year": "2026",
+  "release_timestamp": "20261218_090406",
+  "created_at": "2026-12-18T09:04:06.164982+00:00",
+  "published_at": "2026-12-18",
+  "description": "We present a lightweight contiguous memory allocator for C that guarantees alignment and non-overlap of allocations while maintaining constant-time amortized...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 736.25,
+    "p99_latency_us": 840.21,
+    "throughput_ops_sec": 1358243.0,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261218_050146_gcma__guaranteed_contiguous_me",
+  "abstract": "We present a lightweight contiguous memory allocator for C that guarantees alignment and non-overlap of allocations while maintaining constant-time amortized complexity. The allocator, GCMA, is built atop a single contiguous buffer and a simple offset counter, avoiding fragmentation and pointer indirection. We formally prove that every allocation satisfies the Contiguous Arena Invariant and that double-free is impossible under the provided API. Empirical evaluation on an AMD EPYC 7763 platform yields a mean latency of 736.25 \\textmu{}s per allocation and a throughput of 1,358,243 ops/s over 30 iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261218_050146_gcma__guaranteed_contiguous_me}."
+}
