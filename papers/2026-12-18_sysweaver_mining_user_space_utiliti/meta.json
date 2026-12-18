@@ -1,0 +1,30 @@
+{
+  "title": "Balanced Trie-Based Mining of User-Space Utilities for Kernel Fuzzing in Zig",
+  "topic": "SysWeaver: Mining User-space Utilities for Kernel Fuzzing",
+  "domain": "concurrency, allocator",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-18",
+  "publication_date": "2026-12-18",
+  "year": "2026",
+  "release_timestamp": "20261218_230423",
+  "created_at": "2026-12-18T23:04:23.208300+00:00",
+  "published_at": "2026-12-18",
+  "description": "We present SysWeaver, a Zig-based framework that mines user-space utility names into a balanced trie and uses the stored corpus to generate mutated inputs fo...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261218_210131_sysweaver__mining_user-space_u",
+  "abstract": "We present SysWeaver, a Zig-based framework that mines user-space utility names into a balanced trie and uses the stored corpus to generate mutated inputs for kernel fuzzing. The core data structure is a height-balanced prefix tree whose insertion, deletion, and search operations satisfy $O(\\log N)$ amortized bounds, as established by classical amortized analysis \\cite{Tarjan_1985_AmortizedComplexity}. We formally prove that the trie preserves the strict height-balance and key-ordered invariants after each mutation, guaranteeing that the mutation engine operates on a well-structured corpus. Static Abstract Syntax Tree inspection confirms that the implementation contains 194 SLOC and 12 function blocks, with auxiliary memory usage $O(N)$. No empirical runtime measurements are reported; all claims are supported by formal proofs and AST analysis. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261218_210131_sysweaver__mining_user-space_u}"
+}
