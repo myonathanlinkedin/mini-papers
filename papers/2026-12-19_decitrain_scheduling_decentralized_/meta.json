@@ -1,0 +1,30 @@
+{
+  "title": "Load-Balancing Invariants and Amortized Assignment Bounds in a Haskell-Based Decentralized LLM Training Scheduler",
+  "topic": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
+  "domain": "concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-19",
+  "publication_date": "2026-12-19",
+  "year": "2026",
+  "release_timestamp": "20261219_170422",
+  "created_at": "2026-12-19T17:04:22.023035+00:00",
+  "published_at": "2026-12-19",
+  "description": "Decentralized Large Language Model (LLM) training requires scheduling algorithms that maintain strict load-balancing invariants across heterogeneous worker n...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261219_130137_decitrain__scheduling_decentra",
+  "abstract": "Decentralized Large Language Model (LLM) training requires scheduling algorithms that maintain strict load-balancing invariants across heterogeneous worker nodes while minimizing structural complexity. This paper presents HelixScheduler, a pure functional scheduling engine implemented in Haskell, which utilizes a specialized decision model to assign compute-intensive training tasks to worker nodes. We formalize the state transitions of the scheduler and prove the preservation of the capacity invariant and the monotonicity of load distribution. By leveraging a balanced search structure for worker indexing, the system achieves $O(\\log N)$ complexity for task assignment and worker rebalancing operations. We verify these theoretical bounds through static Abstract Syntax Tree (AST) inspection and formal invariant proofs, avoiding reliance on volatile runtime benchmarks. The implementation demonstrates that pure functional data structures can enforce rigorous scheduling constraints without mutable state hazards. This work contributes a reproducible, formally verified scheduling primitive for decentralized GPU clusters. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261219_130137_decitrain__scheduling_decentra}."
+}
