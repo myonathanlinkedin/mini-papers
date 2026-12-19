@@ -1,0 +1,30 @@
+{
+  "title": "Thrashing Boundaries and Admission Control in a Java Prefix Cache for LLM Agent Serving",
+  "topic": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+  "domain": "concurrency",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-19",
+  "publication_date": "2026-12-19",
+  "year": "2026",
+  "release_timestamp": "20261219_210351",
+  "created_at": "2026-12-19T21:03:51.486209+00:00",
+  "published_at": "2026-12-19",
+  "description": "Prefix caching is a cornerstone of high-throughput LLM agent serving, yet repeated eviction of short-lived prefixes can induce thrashing that degrades stabil...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261219_170223_prefix-cache_thrashing__stabil",
+  "abstract": "Prefix caching is a cornerstone of high-throughput LLM agent serving, yet repeated eviction of short-lived prefixes can induce thrashing that degrades stability. This work introduces a Java-based prefix cache that couples a balanced search \\& indexing structure with a lightweight admission controller. The controller tracks thrashing events per prefix within a sliding window and enforces a hard limit before admission is denied. We formally prove that the cache preserves a strict height-balanced and key-ordered invariant, guaranteeing $O(\\log N)$ point and range search, $O(\\log N)$ insertion, and $O(N)$ memory usage. Static abstract-syntax-tree inspection confirms a source-line count of 172 and 27 function blocks. No runtime benchmarks were performed; the analysis is purely static. Source Code: \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261219_170223_prefix-cache_thrashing__stabil}"
+}
