@@ -1,0 +1,30 @@
+{
+  "title": "Learning-Guided Balanced Search for Compiler Optimisation: Invariant Preservation and Complexity Analysis",
+  "topic": "Machine Learning in Compiler Optimization",
+  "domain": "concurrency, matrix",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-19",
+  "publication_date": "2026-12-19",
+  "year": "2026",
+  "release_timestamp": "20261219_010429",
+  "created_at": "2026-12-19T01:04:29.952839+00:00",
+  "published_at": "2026-12-19",
+  "description": "We investigate the integration of lightweight supervised learning into a balanced search tree that underpins a compiler optimisation pass. The tree indexes l...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261218_170232_machine_learning_in_compiler_o",
+  "abstract": "We investigate the integration of lightweight supervised learning into a balanced search tree that underpins a compiler optimisation pass. The tree indexes loop-trip counts, body sizes and nesting depths, enabling a decision model to predict whether to apply loop unrolling. The design preserves strict height-balance and key-ordering invariants while maintaining $O(log N)$ point and range queries and $O(log N)$ insertion and rebalancing. We prove that the learning-augmented structure satisfies the same asymptotic bounds as a classic AVL tree and that the linear model converges to the optimal decision boundary on the training data. The implementation is in C++ and is publicly available at \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261218_170232_machine_learning_in_compiler_o}. The learning component is trained on synthetic loop traces and achieves a classification accuracy above 95\\% on held-out data. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261218_170232_machine_learning_in_compiler_o}"
+}
