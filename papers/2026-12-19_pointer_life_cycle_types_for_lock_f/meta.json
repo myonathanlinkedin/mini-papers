@@ -1,0 +1,30 @@
+{
+  "title": "Hazard Pointer Lifecycle Management in Zig Lock-Free Stacks",
+  "topic": "Pointer life cycle types for lock-free data structures with memory reclamation",
+  "domain": "lock-free, concurrency, allocator",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-19",
+  "publication_date": "2026-12-19",
+  "year": "2026",
+  "release_timestamp": "20261219_090348",
+  "created_at": "2026-12-19T09:03:48.442515+00:00",
+  "published_at": "2026-12-19",
+  "description": "This work investigates a lightweight hazard pointer scheme tailored for Zig lock-free stacks. We formalise pointer life-cycle types that guarantee safe recla...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261219_050236_pointer_life_cycle_types_for_l",
+  "abstract": "This work investigates a lightweight hazard pointer scheme tailored for Zig lock-free stacks. We formalise pointer life-cycle types that guarantee safe reclamation without garbage collection, preserving linearizability while achieving $O(1)$ amortised push and pop costs. The design introduces deterministic slot allocation, per-thread retire lists, and a bounded scan trigger that ensures no node is freed while still reachable. We prove that each operation completes in constant time and that the hazard pointer invariant holds across concurrent executions. The implementation is fully verified by static abstract syntax tree inspection and formal invariant proofs, and the source code is publicly available. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261219_050236_pointer_life_cycle_types_for_l}"
+}
