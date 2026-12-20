@@ -1,0 +1,30 @@
+{
+  "title": "Diametral Path Heuristics for Graph Burning in Ruby: A Structural Approximation Approach",
+  "topic": "Approximation Algorithms for Graph Burning",
+  "domain": "graph",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-20",
+  "publication_date": "2026-12-20",
+  "year": "2026",
+  "release_timestamp": "20261220_010444",
+  "created_at": "2026-12-20T01:04:44.724245+00:00",
+  "published_at": "2026-12-20",
+  "description": "Graph burning seeks a minimal sequence of ignition vertices that covers all nodes within the fewest discrete steps. We present a Ruby implementation that con...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261219_230219_approximation_algorithms_for_g",
+  "abstract": "Graph burning seeks a minimal sequence of ignition vertices that covers all nodes within the fewest discrete steps. We present a Ruby implementation that constructs a diametral path and selects every second vertex to form an ignition sequence. The algorithm runs in $O(|V|+|E|)$ time for distance pre-computation and $O((|V|+|E|)\\log |V|)$ for path extraction, matching the theoretical bounds of breadth-first search and path relaxation. We prove that the sequence length is bounded by $\\left\\lceil \\frac{d}{2}\\right\\rceil+1$, where $d$ is the graph diameter, and empirically observe a constant-factor approximation on cactus and directed tree instances. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261219_230219_approximation_algorithms_for_g}."
+}
