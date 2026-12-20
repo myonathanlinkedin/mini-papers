@@ -1,0 +1,30 @@
+{
+  "title": "Quality-Predicted KV Cache Compression for Contention-Aware On-Device LLM Inference in Haskell",
+  "topic": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+  "domain": "concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-20",
+  "publication_date": "2026-12-20",
+  "year": "2026",
+  "release_timestamp": "20261220_110412",
+  "created_at": "2026-12-20T11:04:12.500343+00:00",
+  "published_at": "2026-12-20",
+  "description": "On-device inference of large language models (LLMs) is constrained by limited memory and the need to maintain high throughput. We propose a lightweight, cont...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261220_090128_contention-aware_on-device_llm",
+  "abstract": "On-device inference of large language models (LLMs) is constrained by limited memory and the need to maintain high throughput. We propose a lightweight, contention-aware KV cache compression scheme that predicts the quality of each key--value pair and truncates vectors proportionally, thereby reducing memory pressure without sacrificing inference fidelity. The algorithm is implemented in pure Haskell, leveraging immutable maps and functional composition to guarantee thread safety. We formally prove a lossless Shannon-entropy reconstruction invariant that bounds the entropy of compressed vectors relative to their originals, and we establish that all cache operations run in linear time with respect to the vector length. Theoretical complexity bounds and static abstract-syntax-tree (AST) profiling confirm an $O(N)$ forward encoding and $O(N)$ inverse reconstruction, with auxiliary memory proportional to the alphabet size. Source Code: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261220_090128_contention-aware_on-device_llm}"
+}
