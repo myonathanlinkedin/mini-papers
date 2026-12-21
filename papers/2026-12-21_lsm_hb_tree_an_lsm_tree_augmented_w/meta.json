@@ -1,0 +1,30 @@
+{
+  "title": "LSM HB-Tree: Hierarchical B-Tree Augmentation for Log-Structured Merge-Tree Range Queries in C++",
+  "topic": "LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query",
+  "domain": "concurrency, b-tree, lsm",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-21",
+  "publication_date": "2026-12-21",
+  "year": "2026",
+  "release_timestamp": "20261221_170414",
+  "created_at": "2026-12-21T17:04:14.431359+00:00",
+  "published_at": "2026-12-21",
+  "description": "Log-structured merge-trees (LSM-trees) excel at high-write workloads but suffer from expensive range scans due to fragmented sorted runs. We propose the LSM ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261221_140308_lsm_hb-tree__an_lsm_tree_augme",
+  "abstract": "Log-structured merge-trees (LSM-trees) excel at high-write workloads but suffer from expensive range scans due to fragmented sorted runs. We propose the LSM HB-Tree, which augments each LSM run with a compact hierarchical B-tree that preserves key order and height balance. The design guarantees that point and range queries execute in $O(\\log N)$ time while insertions remain $O(\\log N)$ amortized. We prove that the B-tree invariant of strict height balance and key ordering is preserved across all merge and split operations. Static abstract syntax tree (AST) analysis confirms a structural complexity of $O(N)$ auxiliary memory and a source-code size of 148 SLOC. The implementation is fully reproducible in C++ and available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261221_140308_lsm_hb-tree__an_lsm_tree_augme}."
+}
