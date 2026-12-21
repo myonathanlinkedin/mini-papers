@@ -1,0 +1,30 @@
+{
+  "title": "An FPTAS for Dynamic Multiobjective Shortest Path Problems in Go: Balanced Search and Indexing Invariants",
+  "topic": "An FPTAS for Dynamic Multiobjective Shortest Path Problems",
+  "domain": "graph",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-21",
+  "publication_date": "2026-12-21",
+  "year": "2026",
+  "release_timestamp": "20261221_210403",
+  "created_at": "2026-12-21T21:04:03.359492+00:00",
+  "published_at": "2026-12-21",
+  "description": "We present a fully polynomial-time approximation scheme for the dynamic two-objective shortest path problem on directed graphs, implemented in Go. The scheme...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261221_170213_an_fptas_for_dynamic_multiobje",
+  "abstract": "We present a fully polynomial-time approximation scheme for the dynamic two-objective shortest path problem on directed graphs, implemented in Go. The scheme discretizes one objective while optimizing the other, yielding a Pareto front that is $\\epsilon$-close to optimal in both dimensions. The algorithm is built atop a height-balanced binary search structure that preserves key-ordered and height-balanced invariants during concurrent updates, ensuring amortized logarithmic insertion and query costs \\cite{Tarjan_1985_AmortizedComplexity}. We formally prove that the structure remains strictly height-balanced after each operation and that the discretization error is bounded by $\\epsilon$ times the maximum edge cost \\cite{Maristany_de_las_Casas_2021}. Theoretical analysis shows that the overall time complexity is O((|V|+|E|)$\\cdot$log|V|/$\\epsilon$) and the memory footprint is $O(|V|)$. No empirical wall-clock measurements are reported; the evaluation relies on static AST inspection and formal invariant proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261221_170213_an_fptas_for_dynamic_multiobje}"
+}
