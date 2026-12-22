@@ -1,0 +1,30 @@
+{
+  "title": "PHP Implementation of 2-Approximation for Graph Diameter and Eccentricities with Tight Invariant Guarantees",
+  "topic": "Towards tight approximation bounds for graph diameter and eccentricities",
+  "domain": "graph",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-22",
+  "publication_date": "2026-12-22",
+  "year": "2026",
+  "release_timestamp": "20261222_230423",
+  "created_at": "2026-12-22T23:04:23.926027+00:00",
+  "published_at": "2026-12-22",
+  "description": "We present a PHP-based implementation of a 2-approximation algorithm for graph diameter and node eccentricities that preserves formal invariants and delivers...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 28808.86,
+    "p99_latency_us": 31278.91,
+    "throughput_ops_sec": 34711.5,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261222_210131_towards_tight_approximation_bo",
+  "abstract": "We present a PHP-based implementation of a 2-approximation algorithm for graph diameter and node eccentricities that preserves formal invariants and delivers predictable performance on commodity hardware. The algorithm follows the two-phase strategy of selecting an arbitrary vertex, performing breadth-first search to identify a farthest vertex, and then executing a second breadth-first search from that vertex to obtain the diameter estimate. We prove that the returned estimate satisfies $D/2 \\le D' \\le D$ for any connected undirected graph, where $D$ is the exact diameter and $D'$ is the estimate. Empirical evaluation on an Intel(R) Xeon(R) 6975P-C with 1 core and 2 threads shows a mean latency of 28,808.86 \\textmu{}s, a throughput of 34,712 ops/s, and a P95 latency of 30,723.64 \\textmu{}s. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261222_210131_towards_tight_approximation_bo}."
+}
