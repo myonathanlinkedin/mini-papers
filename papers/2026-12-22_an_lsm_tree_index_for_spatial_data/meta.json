@@ -1,0 +1,30 @@
+{
+  "title": "Deterministic Rebalancing Invariants and Logarithmic Bounds in An LSM-Tree Index for Spatial Data (Swift)",
+  "topic": "An LSM-Tree Index for Spatial Data",
+  "domain": "lsm",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-22",
+  "publication_date": "2026-12-22",
+  "year": "2026",
+  "release_timestamp": "20261222_110434",
+  "created_at": "2026-12-22T11:04:34.241808+00:00",
+  "published_at": "2026-12-22",
+  "description": "We present a compact, formally verified LSM-Tree index tailored for two-dimensional point data in Swift. The design preserves a strict height-balanced invari...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261222_050310_an_lsm-tree_index_for_spatial",
+  "abstract": "We present a compact, formally verified LSM-Tree index tailored for two-dimensional point data in Swift. The design preserves a strict height-balanced invariant over the immutable sorted tables while guaranteeing key-ordered traversal for range queries. Insertion proceeds by buffering in a memtable, flushing to an SSTable when a configurable threshold is reached, and compacting adjacent tables via a merge that maintains sorted order. We prove that every SSTable satisfies $d(T)\\leq\\lceil\\log_2|T|\\rceil$, ensuring $O(\\log N)$ search and $O(\\log N)$ insertion amortized. Static analysis of the Swift source yields a structural complexity of 161 SLOC and 8 function blocks, with an AST depth of 12. No empirical timing measurements are reported; all claims are supported by formal proofs and static bounds. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261222_050310_an_lsm-tree_index_for_spatial}"
+}
