@@ -1,0 +1,30 @@
+{
+  "title": "A Graph-Topology-Based Epsilon-Approximation Algorithm for Shortest Paths in Large Social Networks Implemented in C#",
+  "topic": "Approximation Algorithm for Shortest Path in Large Social Networks",
+  "domain": "graph, concurrency",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-22",
+  "publication_date": "2026-12-22",
+  "year": "2026",
+  "release_timestamp": "20261222_090407",
+  "created_at": "2026-12-22T09:04:07.766332+00:00",
+  "published_at": "2026-12-22",
+  "description": "We present a lightweight epsilon-approximation algorithm for single-source shortest paths in massive social graphs. The method exploits a hierarchical breadt...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261222_050152_approximation_algorithm_for_sh",
+  "abstract": "We present a lightweight epsilon-approximation algorithm for single-source shortest paths in massive social graphs. The method exploits a hierarchical breadth-first relaxation that preserves an optimal-substructure invariant while limiting edge relaxations to a bounded frontier. The algorithm is expressed in idiomatic C\\# and operates on adjacency arrays compressed for spatial locality. We prove that the algorithm maintains the invariant $d[v] \\le (1+\\varepsilon)\\,\\delta(s,v)$ for all vertices $v$, where $\\delta(s,v)$ denotes the exact shortest-path distance. Asymptotically, the traversal phase runs in $O(|V|+|E|)$ and the relaxation phase in $O((|V|+|E|)\\log |V|)$, with auxiliary memory $O(|V|+|E|)$. No empirical timing data are reported; the analysis is purely static. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261222_050152_approximation_algorithm_for_sh}"
+}
