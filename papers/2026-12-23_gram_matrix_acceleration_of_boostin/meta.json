@@ -1,0 +1,30 @@
+{
+  "title": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in NeuroSignal-Toolkit: A Balanced Search & Indexing Structure Approach",
+  "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
+  "domain": "matrix, concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-23",
+  "publication_date": "2026-12-23",
+  "year": "2026",
+  "release_timestamp": "20261223_230437",
+  "created_at": "2026-12-23T23:04:37.014951+00:00",
+  "published_at": "2026-12-23",
+  "description": "We present a C++ implementation that accelerates boosting-based temporal response function (TRF) estimation by precomputing a Gram matrix and exploiting a he...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261223_210131_gram_matrix_acceleration_of_bo",
+  "abstract": "We present a C++ implementation that accelerates boosting-based temporal response function (TRF) estimation by precomputing a Gram matrix and exploiting a height-balanced search tree for incremental updates. The algorithm reduces the per-iteration cost from $O(n p)$ to $O(p^2)$ for Gram construction and $O(\\log p)$ for coefficient refinement, where $n$ is the number of samples and $p$ the number of basis functions. Formal invariants guarantee that the tree remains strictly height-balanced and key-ordered after each insertion, ensuring deterministic $O(\\log p)$ search and update times. Static abstract-syntax-tree analysis confirms a structural complexity of $O(p)$ auxiliary memory and a line-count of 159 SLOC. No empirical timing measurements are reported; the evaluation relies on theoretical bounds and AST profiling. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261223_210131_gram_matrix_acceleration_of_bo}"
+}
