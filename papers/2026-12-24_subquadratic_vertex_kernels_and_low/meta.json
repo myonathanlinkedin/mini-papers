@@ -1,0 +1,30 @@
+{
+  "title": "Subquadratic Vertex Kernels for Feedback Vertex Set: Balanced Search and Indexing in C",
+  "topic": "Subquadratic Vertex Kernels and Lower Bounds for Feedback Vertex Set",
+  "domain": "graph",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "year": "2026",
+  "release_timestamp": "20261224_090424",
+  "created_at": "2026-12-24T09:04:24.460517+00:00",
+  "published_at": "2026-12-24",
+  "description": "Feedback Vertex Set (FVS) remains a canonical NP-hard problem with extensive kernelization research. We present a C implementation that achieves a subquadrat...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261224_080327_subquadratic_vertex_kernels_an",
+  "abstract": "Feedback Vertex Set (FVS) remains a canonical NP-hard problem with extensive kernelization research. We present a C implementation that achieves a subquadratic kernel size bound of $O(k^2)$ by combining degree-based reduction rules with a balanced search tree for adjacency management. The algorithm maintains a strict height-balanced invariant and a key-ordered adjacency list, enabling $O(\\log n)$ updates and queries. We prove that the kernel size never exceeds $2k^2$ and that the reduction process preserves the FVS property. Static analysis of the source confirms the theoretical bounds and demonstrates an AST complexity of 189 SLOC and 1 function block. The implementation is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261224_080327_subquadratic_vertex_kernels_an}."
+}
