@@ -1,0 +1,30 @@
+{
+  "title": "Linearizability in Concurrent Balanced Search Trees: Height-Balanced Invariants and Atomic Operation Ordering",
+  "topic": "Linearizability: a correctness condition for concurrent objects",
+  "domain": "matrix, concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "year": "2026",
+  "release_timestamp": "20261224_210414",
+  "created_at": "2026-12-24T21:04:14.295031+00:00",
+  "published_at": "2026-12-24",
+  "description": "We present a formally verified C++ implementation of a concurrent balanced search tree that satisfies linearizability, the canonical correctness condition fo...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261224_170309_linearizability__a_correctness",
+  "abstract": "We present a formally verified C++ implementation of a concurrent balanced search tree that satisfies linearizability, the canonical correctness condition for concurrent objects \\cite{Herlihy_1990_Linearizability}. The design couples a lock-free node-level protocol with a global height-balance invariant, ensuring that each operation appears atomic and preserves the binary-search-tree ordering. We prove that all exposed operations run in $O(\\log N)$ time, where $N$ is the number of stored keys, and that the tree remains height-balanced with height bounded by $c\\log N$ for a constant $c$. Static analysis of the source yields 130 SLOC and a single function block, confirming the compactness of the implementation. No empirical timing data is reported; the evaluation relies on formal proofs and AST-based complexity extraction. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261224_170309_linearizability__a_correctness}"
+}
