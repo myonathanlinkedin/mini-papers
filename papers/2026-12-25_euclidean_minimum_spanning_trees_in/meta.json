@@ -1,0 +1,30 @@
+{
+  "title": "Near-Linear Euclidean Minimum Spanning Trees in Three Dimensions via Balanced Spatial Indexing in Zig",
+  "topic": "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time",
+  "domain": "allocator, concurrency",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "year": "2026",
+  "release_timestamp": "20261225_210407",
+  "created_at": "2026-12-25T21:04:07.997599+00:00",
+  "published_at": "2026-12-25",
+  "description": "We present a deterministic algorithm for computing the Euclidean minimum spanning tree (EMST) of a set of points in \u211d\u00b3 that operates in near-line...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261225_200247_euclidean_minimum_spanning_tre",
+  "abstract": "We present a deterministic algorithm for computing the Euclidean minimum spanning tree (EMST) of a set of points in $\\mathbb{R}^3$ that operates in near-linear time while preserving strict height-balance and key-ordering invariants in a balanced spatial index. The method integrates a three-dimensional k-d tree for spatial partitioning with a union--find structure that follows the union-by-rank strategy of Tarjan \\cite{Tarjan_1975_UnionFind}. We prove that the tree height remains $O(\\log n)$ and that each edge insertion respects the invariant that all ancestor nodes contain points closer to the root than any descendant. Static abstract-syntax-tree analysis confirms that the implementation requires $O(n)$ auxiliary memory and that all critical operations execute in $O(\\log n)$ time. The algorithm is implemented in Zig, a systems language that guarantees memory safety without a garbage collector. Source Code: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261225_200247_euclidean_minimum_spanning_tre}"
+}
