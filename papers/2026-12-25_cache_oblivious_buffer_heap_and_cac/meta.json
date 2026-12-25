@@ -1,0 +1,30 @@
+{
+  "title": "Cache-Oblivious Buffer Heap and Cache-Efficient Shortest-Path Computation in TypeScript",
+  "topic": "Cache-Oblivious Buffer Heap and Cache-Efficient Computation of Shortest Paths in Graphs",
+  "domain": "graph, concurrency",
+  "language": "TypeScript",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "year": "2026",
+  "release_timestamp": "20261225_010356",
+  "created_at": "2026-12-25T01:03:56.752289+00:00",
+  "published_at": "2026-12-25",
+  "description": "We present a TypeScript implementation of a cache-oblivious buffer heap that supports Dijkstra's algorithm with asymptotically optimal memory traffic. The he...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/typescript/20261224_230247_cache-oblivious_buffer_heap_an",
+  "abstract": "We present a TypeScript implementation of a cache-oblivious buffer heap that supports Dijkstra's algorithm with asymptotically optimal memory traffic. The heap buffers insertions in a contiguous array and flushes them into a binary min-heap when the buffer saturates, achieving amortized $O(1)$ insertion and $O(\\log n)$ extraction. We prove that the heap invariant is preserved after each flush and that Dijkstra's relaxation maintains optimal substructure. Static analysis of the source yields a structural complexity of $O(|V|+|E|)$ for graph traversal and $O((|V|+|E|)\\log |V|)$ for distance updates, matching the theoretical bounds of the cache-oblivious design. No empirical timing data is reported; the evaluation relies on AST inspection and formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261224_230247_cache-oblivious_buffer_heap_an}"
+}
