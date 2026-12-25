@@ -1,0 +1,30 @@
+{
+  "title": "Concurrent Lock-Free State-Machine Invariants in a C# IBFT: An Impartial Byzantine Fault Tolerance Consensus Protocol for Blockchain",
+  "topic": "IBFT: An Impartial Byzantine Fault Tolerance Consensus Protocol for Blockchain",
+  "domain": "byzantine, consensus, concurrency",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "year": "2026",
+  "release_timestamp": "20261225_090445",
+  "created_at": "2026-12-25T09:04:45.572662+00:00",
+  "published_at": "2026-12-25",
+  "description": "This paper presents a lock-free implementation of the IBFT consensus protocol in C#, focusing on formal invariants that guarantee impartial Byzantine fault ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261225_080237_ibft__an_impartial_byzantine_f",
+  "abstract": "This paper presents a lock-free implementation of the IBFT consensus protocol in C\\#, focusing on formal invariants that guarantee impartial Byzantine fault tolerance. The protocol employs atomic enqueue and dequeue primitives to maintain a bounded queue of proposal messages, ensuring that each state transition preserves the invariant that the queue length never exceeds the configured capacity. We prove that the algorithm achieves sequential consistency by selecting linearization points at successful compare-and-swap operations. The asymptotic complexity of each operation is $O(1)$ amortized for enqueue and $O(1)$ with contention $O(P)$ for dequeue, where P is the number of concurrent threads. The design is verified through static abstract syntax tree inspection and formal invariant proofs on an Intel Xeon Platinum 8573C host. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261225_080237_ibft__an_impartial_byzantine_f}"
+}
