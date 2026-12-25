@@ -1,0 +1,30 @@
+{
+  "title": "Register-Pressure-Aware Loop Unrolling Planner in Zig",
+  "topic": "Research of Register Pressure Aware Loop Unrolling Optimizations for Compiler",
+  "domain": "concurrency",
+  "language": "Zig",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "year": "2026",
+  "release_timestamp": "20261225_050400",
+  "created_at": "2026-12-25T05:04:00.903394+00:00",
+  "published_at": "2026-12-25",
+  "description": "We investigate a register-pressure-aware loop-unrolling strategy that selects the maximal unroll factor admissible under a fixed register budget. The planner...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/zig/20261225_010149_research_of_register_pressure",
+  "abstract": "We investigate a register-pressure-aware loop-unrolling strategy that selects the maximal unroll factor admissible under a fixed register budget. The planner operates on a simple arithmetic model: the total register consumption of an unrolled loop is the product of the per-iteration register demand and the unroll factor, plus a constant bookkeeping overhead. We prove that the greedy search implemented in the Zig \\texttt{UnrollPlanner} returns the largest feasible factor and that the invariant \"total registers $\\le$ max-regs\" is preserved for all admissible factors. Static abstract-syntax-tree inspection of the Zig implementation yields a structural complexity of $O(\\log N)$ for search operations and $O(\\log N)$ for insertions, with linear auxiliary memory. No empirical timing data are reported; the analysis is purely theoretical and verified by formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261225_010149_research_of_register_pressure}"
+}
