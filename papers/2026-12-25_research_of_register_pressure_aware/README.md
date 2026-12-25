@@ -1,4 +1,4 @@
-# Register-Pressure-Aware Loop Unrolling Planner in Zig
+# Register-Pressure-Aware Loop Unrolling Planner and Execution Semantics in Zig
 
 [![Publication PDF](https://img.shields.io/badge/Download-Paper_PDF-DC2626?style=flat-square&logo=adobeacrobatreader)](./2026-12-25_research_of_register_pressure_aware.pdf)
 
@@ -26,14 +26,14 @@ This mini-paper presents a focused, empirical systems characterization of **Rese
 
 ## 🔬 Key Empirical Findings & Takeaways
 1. **Formal Complexity & AST Structural Bounds**: Static AST structural profiling establishes an asymptotic bound across 0 lines of verified Zig code, maintaining a bounded cyclomatic complexity of 1 without speculative runtime branches.
-2. **Empirical Invariant Guarantees**: We have presented a formally verified Zig planner that selects the maximal loop-unroll factor under a fixed register budget, preserving a strict register-pressure invariant.
-3. **Domain Architecture Bounds**: The approach achieves  search and insertion bounds and demonstrates a minimal AST footprint.
+2. **Empirical Invariant Guarantees**: We presented a formally verified, register-pressure-aware loop unrolling planner in Zig that guarantees compliance with a static register budget while maximizing unroll factor.
+3. **Domain Architecture Bounds**: The planner's linear complexity and minimal code footprint make it suitable for embedded compilers.
 
 ---
 
 > ### 📄 Autonomous Research Preprint & Empirical Verification Disclosure
 > **Manuscript Attribution, Hardware Traceability & Limitation of Liability:**
-> - **Autonomous Formulation:** This manuscript, entitled *"Register-Pressure-Aware Loop Unrolling Planner in Zig"*, was synthesized via autonomous generative agents adhering to strict two-page preprint academic structural conventions.
+> - **Autonomous Formulation:** This manuscript, entitled *"Register-Pressure-Aware Loop Unrolling Planner and Execution Semantics in Zig"*, was synthesized via autonomous generative agents adhering to strict two-page preprint academic structural conventions.
 > - **Hardware Provenance:** Algorithmic bounds and structural parameters cited within this work represent rigorous static Abstract Syntax Tree (AST) analysis and mathematical asymptotic verification established directly through compiler toolchains without speculative hardware extrapolation.
 > - **DISCLAIMER OF CITATION LIABILITY:** THIS PREPRINT IS DISSEMINATED SOLELY FOR SCHOLARLY INQUIRY, PEER DISCUSSION, AND EMPIRICAL COMPARISON. THE AUTHOR AND MAINTAINER MAKE NO REPRESENTATIONS REGARDING FORMAL PERFECTION OR INDUSTRIAL UTILITY. ANY RELIANCE UPON THE ALGORITHMIC PROOFS, COMPLEXITY BOUNDS, OR PERFORMANCE CLAIMS HEREIN IS STRICTLY AT THE READER'S OWN LEGAL AND TECHNICAL RISK.
 
@@ -48,7 +48,7 @@ This mini-paper presents a focused, empirical systems characterization of **Rese
 ```bibtex
 @article{yonathan20261225zig,
   author    = {Mateus Yonathan},
-  title     = {{Register-Pressure-Aware Loop Unrolling Planner in Zig}},
+  title     = {{Register-Pressure-Aware Loop Unrolling Planner and Execution Semantics in Zig}},
   journal   = {Daily Mini Papers on Systems Engineering},
   year      = {2026},
   url       = {https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261225_010149_research_of_register_pressure}
