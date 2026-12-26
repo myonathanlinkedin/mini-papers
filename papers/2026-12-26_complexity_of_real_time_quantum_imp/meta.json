@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Preservation and Amortized Complexity in C for Real-Time Quantum Impurity Dynamics",
+  "topic": "Complexity of Real-Time Quantum Impurity Dynamics",
+  "domain": "matrix",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-26",
+  "publication_date": "2026-12-26",
+  "year": "2026",
+  "release_timestamp": "20261226_110430",
+  "created_at": "2026-12-26T11:04:30.532171+00:00",
+  "published_at": "2026-12-26",
+  "description": "Real-time quantum impurity dynamics require repeated evaluation of propagators that are indexed by continuous time. We embed these propagators in a height-ba...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261226_090147_complexity_of_real-time_quantu",
+  "abstract": "Real-time quantum impurity dynamics require repeated evaluation of propagators that are indexed by continuous time. We embed these propagators in a height-balanced binary search tree to support logarithmic insertion, deletion, and range queries while preserving strict height balance and key ordering. The C implementation leverages contiguous node layout and pointer indirection to minimize spatial memory hierarchy penalties. We formally prove that the tree maintains the invariant $h \\le 2\\log_2(n+1)$ after each update, yielding amortized $O(\\log N)$ complexity for all operations. Static abstract syntax tree inspection confirms that the source contains 202 SLOC and one function block, matching the theoretical bounds. No empirical wall-clock measurements are reported; all claims are supported by static analysis and formal proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261226_090147_complexity_of_real-time_quantu}"
+}
