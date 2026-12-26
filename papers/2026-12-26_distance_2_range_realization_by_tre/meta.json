@@ -1,0 +1,30 @@
+{
+  "title": "Tree-Based Distance-2 Range Realization: Node-Level Traversal and Indexing",
+  "topic": "Distance 2-Range Realization by Trees",
+  "domain": "graph, concurrency",
+  "language": "C",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-26",
+  "publication_date": "2026-12-26",
+  "year": "2026",
+  "release_timestamp": "20261226_210334",
+  "created_at": "2026-12-26T21:03:34.766317+00:00",
+  "published_at": "2026-12-26",
+  "description": "We present a lightweight C implementation that realizes distance-2 range queries on arbitrary trees. The algorithm performs a breadth-first traversal limited...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 462.87,
+    "p99_latency_us": 1523.29,
+    "throughput_ops_sec": 2160447.4,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/c/20261226_170142_distance_2-range_realization_b",
+  "abstract": "We present a lightweight C implementation that realizes distance-2 range queries on arbitrary trees. The algorithm performs a breadth-first traversal limited to the maximum distance, then filters nodes by the lower bound, achieving linear worst-case time while preserving constant-space auxiliary data structures. We formally prove that the returned set is exactly the nodes whose graph distance from a source lies within the specified interval, and we establish a strict height-balanced invariant that guarantees the traversal depth never exceeds the tree diameter. Empirical evaluation on an Intel(R) Xeon(R) 6975P-C platform with 1 physical core and 2 logical threads shows a mean latency of 462.87 \\textmu{}s ($\\pm$198.65 \\textmu{}s) and a throughput of 2,160,447 ops/s over 30 iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261226_170142_distance_2-range_realization_b}."
+}
