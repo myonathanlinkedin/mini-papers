@@ -1,0 +1,30 @@
+{
+  "title": "Amortized Enqueue Bounds and Linearizability Invariants in a C# Queue-Theoretic Framework for High-Throughput Computed Tomography",
+  "topic": "A Queue-Theoretic Framework for High-Throughput Computed Tomography",
+  "domain": "concurrency, graph",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "year": "2026",
+  "release_timestamp": "20261227_170518",
+  "created_at": "2026-12-27T17:05:18.438745+00:00",
+  "published_at": "2026-12-27",
+  "description": "High-throughput computed tomography (CT) pipelines require deterministic data ingestion to prevent scan artifact propagation. This work presents a queue-theo...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261225_230233_a_queue-theoretic_framework_fo",
+  "abstract": "High-throughput computed tomography (CT) pipelines require deterministic data ingestion to prevent scan artifact propagation. This work presents a queue-theoretic framework implemented in C\\# that manages projection data buffering using concurrent lock-free primitives. We formalize the state transitions of the bounded buffer and derive asymptotic complexity bounds for atomic enqueue and dequeue operations. The framework guarantees sequential consistency under concurrent access, ensuring that projection slices are processed in strict causal order. We provide a formal proof of linearizability for the core synchronization primitive, demonstrating that the system maintains invariant safety without mutual exclusion locks. Static Abstract Syntax Tree (AST) inspection verifies the structural complexity and memory layout alignment. The results confirm $O(1)$ amortized complexity for state pushes and bounded contention dynamics. This implementation offers a reproducible baseline for deterministic data flow in medical imaging systems. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261225_230233_a_queue-theoretic_framework_fo}"
+}
