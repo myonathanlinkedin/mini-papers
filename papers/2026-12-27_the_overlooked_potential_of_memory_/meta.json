@@ -1,0 +1,30 @@
+{
+  "title": "Memory-Shared Balanced Search Trees for Serverless Function Chaining in C#",
+  "topic": "The Overlooked Potential of Memory Sharing in Serverless Computing",
+  "domain": "concurrency",
+  "language": "C#",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "year": "2026",
+  "release_timestamp": "20261227_090423",
+  "created_at": "2026-12-27T09:04:23.240944+00:00",
+  "published_at": "2026-12-27",
+  "description": "Serverless platforms expose stateless functions that are invoked on demand, yet many workloads require rapid, shared access to structured data across invocat...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/csharp/20261227_050258_the_overlooked_potential_of_me",
+  "abstract": "Serverless platforms expose stateless functions that are invoked on demand, yet many workloads require rapid, shared access to structured data across invocations. This paper investigates a memory-shared balanced search tree that enables concurrent read-only access while preserving strict height-balance and key ordering invariants. We formalize the tree's state transitions, prove that rebalancing preserves the invariants, and establish that point and range queries execute in $O(\\log N)$ time. The implementation is written in C\\# and leverages the language's immutable reference types to avoid pointer indirection overhead. No empirical wall-clock measurements are reported; instead, we rely on static abstract syntax tree inspection and formal invariant proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261227_050258_the_overlooked_potential_of_me}"
+}
