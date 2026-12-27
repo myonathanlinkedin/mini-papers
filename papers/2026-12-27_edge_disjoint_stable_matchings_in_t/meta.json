@@ -1,0 +1,30 @@
+{
+  "title": "Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy in Kotlin",
+  "topic": "Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy",
+  "domain": "concurrency, matrix",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-27",
+  "publication_date": "2026-12-27",
+  "year": "2026",
+  "release_timestamp": "20261227_050436",
+  "created_at": "2026-12-27T05:04:36.093093+00:00",
+  "published_at": "2026-12-27",
+  "description": "The Stable Roommates problem admits a polynomial-time solution via Irving's two-phase algorithm, yet the existence of multiple edge-disjoint stable matchings...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261226_080257_edge-disjoint_stable_matchings",
+  "abstract": "The Stable Roommates problem admits a polynomial-time solution via Irving's two-phase algorithm, yet the existence of multiple edge-disjoint stable matchings remains unresolved for general preference profiles. We present a Kotlin implementation that augments Irving's procedure with a balanced preference pruning tree, a balanced search \\& indexing structure that preserves strict height-balance and key-ordered invariants throughout both phases. The algorithm constructs a first stable matching in $O(n^2)$ time and then attempts to derive a second matching by re-ranking preferences while maintaining the tree invariants, yielding an overall $O(n^2)$ bound. Formal invariants are proven to hold after each pruning step, and static AST analysis confirms a structural complexity of $O(\\log n)$ for tree operations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261226_080257_edge-disjoint_stable_matchings}."
+}
