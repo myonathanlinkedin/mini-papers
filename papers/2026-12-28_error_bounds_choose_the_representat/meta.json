@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Representation Selection for Error-Bounded Scientific Data Compression in Ruby",
+  "topic": "Error Bounds Choose the Representation in Scientific Data Compression",
+  "domain": "",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "year": "2026",
+  "release_timestamp": "20261228_010415",
+  "created_at": "2026-12-28T01:04:15.935511+00:00",
+  "published_at": "2026-12-28",
+  "description": "Scientific data streams often require loss-controlled compression to meet bandwidth and storage constraints. We propose a Ruby-based compressor that selects ...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 93156.15,
+    "p99_latency_us": 96341.86,
+    "throughput_ops_sec": 10734.7,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261225_110552_error_bounds_choose_the_repres",
+  "abstract": "Scientific data streams often require loss-controlled compression to meet bandwidth and storage constraints. We propose a Ruby-based compressor that selects between absolute and relative quantization on a per-dataset basis while guaranteeing a user-specified maximum absolute error. The algorithm is formally shown to preserve the Shannon entropy of the quantized representation, ensuring that no additional redundancy is introduced. Empirical evaluation on a single-core Intel Xeon Platinum 8370C platform yields a mean latency of 93 156.15 \\textmu{}s and a throughput of 10 735 ops/s over 30 benchmark iterations. The implementation, tests, and benchmark scripts are publicly available. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261225_110552_error_bounds_choose_the_repres}"
+}
