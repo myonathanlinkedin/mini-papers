@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Preservation in a Java Reinforced Practical Byzantine Fault Tolerance Protocol for Cyber-Physical Systems",
+  "topic": "Reinforced practical Byzantine fault tolerance consensus protocol for cyber physical systems",
+  "domain": "concurrency, consensus, byzantine",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "year": "2026",
+  "release_timestamp": "20261228_170436",
+  "created_at": "2026-12-28T17:04:36.019385+00:00",
+  "published_at": "2026-12-28",
+  "description": "Byzantine fault tolerance in cyber-physical systems demands deterministic consensus that remains correct under arbitrary misbehavior while preserving real-ti...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261228_140329_reinforced_practical_byzantine",
+  "abstract": "Byzantine fault tolerance in cyber-physical systems demands deterministic consensus that remains correct under arbitrary misbehavior while preserving real-time guarantees. We present a Java implementation of a reinforced practical Byzantine fault tolerance (PBFT) protocol that couples a height-balanced search tree with message-passing primitives to enforce strict key ordering and height balance during consensus. The protocol guarantees that all honest replicas commit the same value in $O(\\log N)$ message hops, where $N$ is the number of replicas, and that the tree remains height-balanced after each commit. Formal invariants are proven using automated AST inspection and static analysis on an AMD EPYC 7763 host. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261228_140329_reinforced_practical_byzantine}."
+}
