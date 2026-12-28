@@ -1,0 +1,30 @@
+{
+  "title": "Height-Balanced Invariant Preservation in Ruby Federated Multi-Relational Data Synthesis with Differential Privacy",
+  "topic": "Federated Multi-Relational Data Synthesis with Differential Privacy",
+  "domain": "concurrency",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "year": "2026",
+  "release_timestamp": "20261228_090507",
+  "created_at": "2026-12-28T09:05:07.221042+00:00",
+  "published_at": "2026-12-28",
+  "description": "Federated synthesis of multi-relational data under differential privacy requires a compact, provably balanced index to aggregate noisy counts and generate sy...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261223_170132_federated_multi-relational_dat",
+  "abstract": "Federated synthesis of multi-relational data under differential privacy requires a compact, provably balanced index to aggregate noisy counts and generate synthetic tuples. We propose a height-balanced tree that stores per-relation histograms, supports logarithmic aggregation, and preserves a strict key-ordered invariant during concurrent updates. The Laplace mechanism is applied to each count query, and synthetic records are sampled proportionally to the noisy histogram. We formally prove that the tree remains height-balanced after each insertion and that the invariant guarantees consistent query results. Asymptotic analysis shows $O(\\log N)$ time for point and range queries, $O(\\log N)$ for node insertion, and $O(N)$ auxiliary memory. The implementation is fully in Ruby and publicly available. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261223_170132_federated_multi-relational_dat}"
+}
