@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant and Subvector Retrieval in a Ruby Matryoshka Vector Store",
+  "topic": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
+  "domain": "concurrency",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "year": "2026",
+  "release_timestamp": "20261228_050419",
+  "created_at": "2026-12-28T05:04:19.054929+00:00",
+  "published_at": "2026-12-28",
+  "description": "We present a lightweight Ruby implementation of a Matryoshka Vector Store that supports efficient on-device retrieval of full vectors and nested subvectors a...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 392105.87,
+    "p99_latency_us": 418679.39,
+    "throughput_ops_sec": 2550.3,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261224_130128_efficient_on-device_vector_ret",
+  "abstract": "We present a lightweight Ruby implementation of a Matryoshka Vector Store that supports efficient on-device retrieval of full vectors and nested subvectors across arbitrary dimensions. The store maintains a height-balanced index over vector identifiers, ensuring that insertion, lookup, and subvector extraction run in $O(\\log n)$ time while preserving immutability of stored data. We formalize a strict height-balanced invariant and prove that the depth of any stored vector is bounded by $\\lceil\\log_2 n\\rceil$. Empirical evaluation on an AMD EPYC 9V74 single-core Ruby interpreter yields a mean latency of 392 105.87 \\textmu{}s and a throughput of 2 550 ops/s for 30 benchmark iterations. The design demonstrates that Ruby can serve as a viable platform for on-device vector retrieval in resource-constrained environments. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261224_130128_efficient_on-device_vector_ret}"
+}
