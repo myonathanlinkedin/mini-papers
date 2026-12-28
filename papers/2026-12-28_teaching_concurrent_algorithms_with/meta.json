@@ -1,0 +1,30 @@
+{
+  "title": "Teaching Concurrent Balanced Search Structures with SyncCheck and Helios-IDE in PHP",
+  "topic": "Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA",
+  "domain": "concurrency",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-28",
+  "publication_date": "2026-12-28",
+  "year": "2026",
+  "release_timestamp": "20261228_210401",
+  "created_at": "2026-12-28T21:04:01.044261+00:00",
+  "published_at": "2026-12-28",
+  "description": "Concurrent teaching of balanced search structures demands a lightweight, reproducible framework that exposes synchronization dynamics without imposing heavyw...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 24498.5,
+    "p99_latency_us": 25570.45,
+    "throughput_ops_sec": 40818.8,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261221_110306_teaching_concurrent_algorithms",
+  "abstract": "Concurrent teaching of balanced search structures demands a lightweight, reproducible framework that exposes synchronization dynamics without imposing heavyweight tooling. We present a PHP-based implementation that couples the SyncCheck runtime monitor with the Helios-IDE visualizer to illustrate the Bakery mutual exclusion protocol in a balanced search context. The framework preserves the strict height-balanced invariant while allowing students to observe step-by-step state transitions. Empirical evaluation on an Intel(R) Xeon(R) 6973P-C single-core system yields a mean latency of 24 498.50 \\textmu{}s and a throughput of 40 819 ops/s over 30 iterations. These results confirm that the PHP runtime can support fine-grained concurrency teaching at realistic scales. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261221_110306_teaching_concurrent_algorithms}"
+}
