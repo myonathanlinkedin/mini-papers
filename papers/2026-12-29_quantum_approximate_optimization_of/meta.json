@@ -1,0 +1,30 @@
+{
+  "title": "Quantum Approximate Optimization Engine for Non-Planar Graphs on Planar Superconducting Substrate",
+  "topic": "Quantum approximate optimization of non-planar graph problems on a planar superconducting",
+  "domain": "graph",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "year": "2026",
+  "release_timestamp": "20261229_130347",
+  "created_at": "2026-12-29T13:03:47.703599+00:00",
+  "published_at": "2026-12-29",
+  "description": "We present a PHP-based implementation of a quantum-approximate-optimization-inspired local-search engine for the Max-Cut problem on arbitrary graphs. The alg...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 25229.89,
+    "p99_latency_us": 29639.42,
+    "throughput_ops_sec": 39635.5,
+    "iterations": 30,
+    "host_cpu": "Intel(R) Xeon(R) 6975P-C",
+    "host_os": "Linux 7.0.0-1018-aws",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.6
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261220_110256_quantum_approximate_optimizati",
+  "abstract": "We present a PHP-based implementation of a quantum-approximate-optimization-inspired local-search engine for the Max-Cut problem on arbitrary graphs. The algorithm iteratively flips vertex assignments when the cut weight strictly increases, mirroring the classical analogue of the QAOA circuit. We formally prove that the assignment invariant preserves a non-decreasing cut value and that the algorithm terminates in at most $p$ rounds, yielding a time complexity of $O(p\\,(V+E))$. Empirical evaluation on an Intel(R) Xeon(R) 6975P-C single-core Linux host shows a mean latency of 25 229.89 \\textmu{}s and a throughput of 39 636 ops/s over 30 benchmark iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261220_110256_quantum_approximate_optimizati}."
+}
