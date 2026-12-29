@@ -1,0 +1,30 @@
+{
+  "title": "Causal Order Monotonicity and Distributed State Machine Invariants in a C++ Neuromorphic Spiking Neural Network Engine",
+  "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+  "domain": "concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "year": "2026",
+  "release_timestamp": "20261229_010421",
+  "created_at": "2026-12-29T01:04:21.506868+00:00",
+  "published_at": "2026-12-29",
+  "description": "We present a lightweight C++ implementation of a spiking neural network (SNN) that models neuronal dynamics as a directed acyclic graph (DAG) of leaky integr...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20261228_230307_exploring_neuromorphic_computi",
+  "abstract": "We present a lightweight C++ implementation of a spiking neural network (SNN) that models neuronal dynamics as a directed acyclic graph (DAG) of leaky integrate-and-fire units. The network's state transitions are governed by a deterministic update rule that preserves a causal order invariant: spikes propagate only along edges whose source has already fired. We formally prove that the simulation maintains acyclicity and optimal substructure, yielding a worst-case complexity of $O(|V|+|E|)$ per time step. Static analysis of the source reveals 113 lines of code and a single function block, confirming the minimal structural footprint. No empirical timing data are reported; the analysis relies solely on AST inspection and invariant proofs. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261228_230307_exploring_neuromorphic_computi}"
+}
