@@ -1,0 +1,30 @@
+{
+  "title": "Invariant-Preserving Graph Construction and Complexity Analysis in a Java Knowledge-Graph Survey",
+  "topic": "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+  "domain": "concurrency, graph",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "year": "2026",
+  "release_timestamp": "20261229_170354",
+  "created_at": "2026-12-29T17:03:54.016044+00:00",
+  "published_at": "2026-12-29",
+  "description": "This paper presents a concise survey of knowledge-graph representation, acquisition, and application techniques implemented in Java. We formalize the graph c...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261220_020233_a_survey_on_knowledge_graphs",
+  "abstract": "This paper presents a concise survey of knowledge-graph representation, acquisition, and application techniques implemented in Java. We formalize the graph construction process as a sequence of immutable node and edge additions, and we prove that the resulting structure satisfies a unique-identifier invariant and a consistency invariant that all edges reference existing nodes. The algorithmic core employs depth-first and breadth-first traversals for reachability and path discovery, yielding a worst-case time complexity of $O(|V|+|E|)$ and a secondary bound of $O((|V|+|E|)\\log|V|)$ for path optimization. Static abstract syntax tree inspection confirms a structural complexity of 264 source lines and 43 function blocks. No runtime benchmarks were performed; all claims are derived from formal proofs and AST analysis. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261220_020233_a_survey_on_knowledge_graphs}."
+}
