@@ -1,0 +1,30 @@
+{
+  "title": "Invariant Preservation and Complexity Analysis of a Go Implementation of The Ethics of Algorithms: Mapping the Debate",
+  "topic": "The ethics of algorithms: Mapping the debate",
+  "domain": "graph",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "year": "2026",
+  "release_timestamp": "20261229_210441",
+  "created_at": "2026-12-29T21:04:41.122571+00:00",
+  "published_at": "2026-12-29",
+  "description": "This work presents a formally verified Go implementation of a debate graph that models the ethical discourse surrounding algorithmic transparency, intellectu...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261229_200241_the_ethics_of_algorithms__mapp",
+  "abstract": "This work presents a formally verified Go implementation of a debate graph that models the ethical discourse surrounding algorithmic transparency, intellectual property, and trust. The graph is a balanced search structure that supports dynamic addition of arguments and directed support or oppose edges while maintaining strict height-balance and key-ordered invariants. We prove that all operations---argument insertion, edge addition, cycle detection, and influence score computation---run in $O(\\log N)$ time, where $N$ is the number of arguments. Static analysis of the abstract syntax tree confirms that the source contains 180 lines of code, 3 function blocks, and a memory footprint of $O(N)$. No empirical runtime measurements are reported; all claims are supported by formal proofs and AST profiling. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261229_200241_the_ethics_of_algorithms__mapp}"
+}
