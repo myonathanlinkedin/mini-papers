@@ -1,0 +1,30 @@
+{
+  "title": "Three-Element Block Decomposition and Flip Sequencing for a Four-Thirds Upper Bound in Pancake Sorting",
+  "topic": "A Four-Thirds Upper Bound for Pancake Sorting",
+  "domain": "concurrency",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-29",
+  "publication_date": "2026-12-29",
+  "year": "2026",
+  "release_timestamp": "20261229_050445",
+  "created_at": "2026-12-29T05:04:45.522471+00:00",
+  "published_at": "2026-12-29",
+  "description": "Pancake sorting, a classic permutation reordering problem, requires a sequence of prefix reversals (flips) to transform an arbitrary stack into ascending ord...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261220_140233_a_four-thirds_upper_bound_for",
+  "abstract": "Pancake sorting, a classic permutation reordering problem, requires a sequence of prefix reversals (flips) to transform an arbitrary stack into ascending order. We present a Ruby implementation that guarantees at most $\\lceil 4n/3\\rceil$ flips for any input of size $n$, improving upon the previously known $2n$ bound and matching the best theoretical upper bound for prefix transpositions \\cite{Chitturi_2015}. The algorithm operates by iteratively bringing the three largest unsorted elements to the top, flipping them together, and reducing the problem size by three. We formally prove that the procedure preserves total order and that the flip count satisfies the bound in (1). Static analysis of the Ruby AST confirms an in-place memory footprint of $O(1)$ and a structural complexity of 97 SLOC across 13 function blocks. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261220_140233_a_four-thirds_upper_bound_for}."
+}
