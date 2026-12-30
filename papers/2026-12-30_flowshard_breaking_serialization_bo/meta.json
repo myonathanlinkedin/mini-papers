@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant Preservation in a Kotlin GraphSearch-Accelerator: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
+  "topic": "FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
+  "domain": "graph",
+  "language": "Kotlin",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-30",
+  "publication_date": "2026-12-30",
+  "year": "2026",
+  "release_timestamp": "20261230_010509",
+  "created_at": "2026-12-30T01:05:09.166532+00:00",
+  "published_at": "2026-12-30",
+  "description": "Graph-based search on GPUs is limited by serialization of edge data during shard construction and reconstruction. We present a Kotlin-based GraphSearch-Accel...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/kotlin/20261219_080252_flowshard__breaking_serializat",
+  "abstract": "Graph-based search on GPUs is limited by serialization of edge data during shard construction and reconstruction. We present a Kotlin-based GraphSearch-Accelerator that decouples serialization from traversal by partitioning the graph into deterministic shards, each preserving source-vertex locality, and maintaining a strict height-balanced search tree for intra-shard indexing. The design guarantees $O(\\log N)$ point and range queries, $O(\\log N)$ insertions, and $O(N)$ auxiliary memory, as proven by static analysis and formal invariant proofs. No empirical wall-clock measurements are reported; all claims are supported by AST inspection and theoretical bounds. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261219_080252_flowshard__breaking_serializat}"
+}
