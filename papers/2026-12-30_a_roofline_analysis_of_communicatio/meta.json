@@ -1,0 +1,30 @@
+{
+  "title": "Roofline Analysis of Communication Overheads in Distributed LLM Inference Using a Height-Balanced Search Tree in Java",
+  "topic": "A Roofline Analysis of Communication in Distributed LLM Inference",
+  "domain": "concurrency",
+  "language": "Java",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-30",
+  "publication_date": "2026-12-30",
+  "year": "2026",
+  "release_timestamp": "20261230_130702",
+  "created_at": "2026-12-30T13:07:02.857178+00:00",
+  "published_at": "2026-12-30",
+  "description": "We present a roofline-based framework for quantifying communication costs in distributed large-language-model (LLM) inference. The framework models the infer...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/java/20261218_080309_a_roofline_analysis_of_communi",
+  "abstract": "We present a roofline-based framework for quantifying communication costs in distributed large-language-model (LLM) inference. The framework models the inference pipeline as a balanced search and indexing structure whose point-search, range-search, and node-insertion operations exhibit logarithmic time complexity. By mapping each operation to a pair of FLOP and byte counts, we compute the operational intensity and determine whether the execution is compute- or memory-bound on a target accelerator. The analysis is implemented in pure Java and validated against a suite of unit tests that exercise both compute- and memory-bound scenarios. Theoretical guarantees are provided for the height-balance invariant and key-ordering property of the tree, and static abstract-syntax-tree inspection confirms the structural complexity of the implementation. The study demonstrates that communication-heavy inference workloads are typically memory-bound, whereas compute-heavy kernels saturate the peak FLOP rate. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261218_080309_a_roofline_analysis_of_communi}"
+}
