@@ -1,0 +1,30 @@
+{
+  "title": "Augmented LSM Tree with Btextsuperscript{+} Tree on Nonvolatile Memory: Height-Balanced Invariants and Empirical Latency in Go",
+  "topic": "An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory",
+  "domain": "lsm",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-30",
+  "publication_date": "2026-12-30",
+  "year": "2026",
+  "release_timestamp": "20261230_090442",
+  "created_at": "2026-12-30T09:04:42.188644+00:00",
+  "published_at": "2026-12-30",
+  "description": "We present a Go implementation of an LSM tree whose immutable components are stored as Btextsuperscript{+} trees on nonvolatile memory. The design preserves...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 1838.6,
+    "p99_latency_us": 2407.62,
+    "throughput_ops_sec": 543891.6,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261230_080305_an_lsm_tree_augmented_with_b_s",
+  "abstract": "We present a Go implementation of an LSM tree whose immutable components are stored as B\\textsuperscript{+} trees on nonvolatile memory. The design preserves strict height-balance and key-order invariants while exploiting the persistence of flash storage to reduce write amplification. We formally prove that the tree height remains bounded by $\\lceil \\log_{m/2} n \\rceil$ for order $m$, guaranteeing $O(\\log n)$ search and merge costs. Empirical evaluation on an AMD EPYC 9V74 processor (1 physical core, 2 logical threads, 7.7~GB RAM) shows a mean latency of 1838.60 \\textmu{}s and a throughput of 543,892 ops/s over 30 benchmark iterations. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261230_080305_an_lsm_tree_augmented_with_b_s}"
+}
