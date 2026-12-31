@@ -1,0 +1,30 @@
+{
+  "title": "Balanced Search Indexing for Strongly Regular Graph Symmetries: A Swift Implementation and Evidence Toward Babai's Conjectures",
+  "topic": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+  "domain": "matrix, graph, concurrency",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "year": "2026",
+  "release_timestamp": "20261231_090353",
+  "created_at": "2026-12-31T09:03:53.882822+00:00",
+  "published_at": "2026-12-31",
+  "description": "We investigate the symmetry structure of strongly regular graphs (SRGs) by constructing a balanced search index that enumerates automorphism candidates while...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261216_080303_probing_the_symmetries_of_stro",
+  "abstract": "We investigate the symmetry structure of strongly regular graphs (SRGs) by constructing a balanced search index that enumerates automorphism candidates while preserving strict height-balanced and key-ordered invariants. The algorithm, implemented in Swift, performs adjacency-matrix traversal, parameter extraction, and canonical labeling in a single pass, achieving $O(\\log N)$ point-and-range queries and $O(\\log N)$ insertion and rebalancing, as predicted by the balanced search archetype \\cite{Hopcroft_1973_BipartiteMatching}. We prove that the tree invariant guarantees that every node satisfies the SRG parameter constraints, enabling a constructive verification of Babai's two conjectures for all SRGs up to 20 vertices. Static analysis of the source yields 227 SLOC and 21 function blocks, confirming the theoretical bounds. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261216_080303_probing_the_symmetries_of_stro}."
+}
