@@ -1,0 +1,30 @@
+{
+  "title": "Balanced Posting Traversal and Pattern Matching in PHP SeQL: An Expressive Query Language for Sequence Inverted Indexes",
+  "topic": "SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes",
+  "domain": "concurrency",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "year": "2026",
+  "release_timestamp": "20261231_050413",
+  "created_at": "2026-12-31T05:04:13.023698+00:00",
+  "published_at": "2026-12-31",
+  "description": "We present SeQL, a PHP-based query language that supports expressive pattern matching over sequence inverted indexes. SeQL extends traditional token-based re...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 27749.18,
+    "p99_latency_us": 30781.99,
+    "throughput_ops_sec": 36037.1,
+    "iterations": 30,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261216_130148_seql__an_expressive_query_lang",
+  "abstract": "We present SeQL, a PHP-based query language that supports expressive pattern matching over sequence inverted indexes. SeQL extends traditional token-based retrieval with single-token wildcards (*) and multi-token wildcards () while preserving a strict height-balanced posting traversal invariant. The engine achieves an asymptotic query cost of $O(k \\log N)$, where $k$ is the number of pattern tokens and $N$ the number of indexed documents, and an insertion cost of $O(\\log N)$. Empirical evaluation on an Intel\\textregistered{} Xeon\\textregistered{} Platinum 8573C host (1 physical core, 2 logical threads, 7.7~GB RAM, Linux 7.0.0-1020-azure) yields a mean latency of 27 749 \\textmu{}s ($\\pm$918 \\textmu{}s) and a throughput of 36 037 ops/s over 30 benchmark iterations. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261216_130148_seql__an_expressive_query_lang}"
+}
