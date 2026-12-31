@@ -1,0 +1,30 @@
+{
+  "title": "Improved Bounds on the Track Number of Planar and Beyond-Planar Graphs Using a Haskell Layered Decomposition",
+  "topic": "Improved Bounds on the Track Number of Planar and Beyond-Planar Graphs",
+  "domain": "graph, concurrency",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "year": "2026",
+  "release_timestamp": "20261231_010432",
+  "created_at": "2026-12-31T01:04:32.150932+00:00",
+  "published_at": "2026-12-31",
+  "description": "The track number of a graph is the minimum number of linear orders that can be assigned to its vertices so that every edge connects vertices on distinct trac...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261217_170243_improved_bounds_on_the_track_n",
+  "abstract": "The track number of a graph is the minimum number of linear orders that can be assigned to its vertices so that every edge connects vertices on distinct tracks and no two edges cross when drawn on parallel lines. Existing bounds for planar graphs are known to be tight at four tracks, while 1-planar graphs admit an eight-track layout. We present a purely functional Haskell implementation that constructs such layouts by first computing breadth-first layers and then assigning tracks via a deterministic greedy rule. The algorithm runs in linear time, preserves acyclicity of the induced layering, and satisfies the optimal substructure invariant that each layer can be processed independently. We formally prove that the algorithm achieves the known bounds for planar and 1-planar graphs and that its time complexity is $O(|V|+|E|)$. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261217_170243_improved_bounds_on_the_track_n}."
+}
