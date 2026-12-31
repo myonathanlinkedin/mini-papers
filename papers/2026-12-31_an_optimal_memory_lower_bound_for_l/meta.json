@@ -1,0 +1,30 @@
+{
+  "title": "Memory-Efficient Sample Storage for Parity with Noise via Height-Balanced Binary Search Trees",
+  "topic": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+  "domain": "matrix, concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "year": "2026",
+  "release_timestamp": "20261231_210447",
+  "created_at": "2026-12-31T21:04:47.336250+00:00",
+  "published_at": "2026-12-31",
+  "description": "Learning parity with noise (LPN) requires storing a large set of noisy linear equations. We present a Go implementation that uses a height-balanced binary se...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20261231_200233_an_optimal_memory_lower_bound",
+  "abstract": "Learning parity with noise (LPN) requires storing a large set of noisy linear equations. We present a Go implementation that uses a height-balanced binary search tree to index samples, guaranteeing $O(\\log N)$ search and insertion while maintaining a linear memory footprint. The tree preserves a strict height-balance invariant, ensuring that the depth of any node never exceeds $\\lceil \\log_2(N+1)\\rceil$. We formally prove that the data structure uses $O(N)$ memory and that the invariant holds after each insertion. The source code is available at \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261231_200233_an_optimal_memory_lower_bound}."
+}
