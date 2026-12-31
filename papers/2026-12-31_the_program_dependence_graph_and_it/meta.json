@@ -1,0 +1,30 @@
+{
+  "title": "A Ruby Implementation of the Program Dependence Graph: Structural Invariants and Empirical Performance",
+  "topic": "The program dependence graph and its use in optimization",
+  "domain": "concurrency, graph",
+  "language": "Ruby",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2026-12-31",
+  "publication_date": "2026-12-31",
+  "year": "2026",
+  "release_timestamp": "20261231_130328",
+  "created_at": "2026-12-31T13:03:28.850179+00:00",
+  "published_at": "2026-12-31",
+  "description": "The Program Dependence Graph (PDG) is a foundational structure for compiler optimizations, yet its practical realization in high-level languages remains unde...",
+  "benchmark_metrics": {
+    "measured": true,
+    "mean_latency_us": 42732.84,
+    "p99_latency_us": 59044.86,
+    "throughput_ops_sec": 23401.2,
+    "iterations": 30,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/ruby/20261231_110305_the_program_dependence_graph_a",
+  "abstract": "The Program Dependence Graph (PDG) is a foundational structure for compiler optimizations, yet its practical realization in high-level languages remains underexplored. We present a Ruby implementation that constructs the PDG from a control-flow graph, preserves acyclicity, and supports dynamic updates. The construction algorithm follows the linear-time approach described by Ferrante et al. \\cite{Ferrante_1987}, yielding an asymptotic bound of $O(n+m)$ where $n$ and $m$ are the numbers of statements and dependencies. Empirical evaluation on an AMD EPYC 9V45 single logical thread shows a mean latency of 42 732.84 \\textmu{}s, a throughput of 23 401 ops/s, and a P99 tail of 59 044.86 \\textmu{}s over 30 iterations. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261231_110305_the_program_dependence_graph_a}."
+}
