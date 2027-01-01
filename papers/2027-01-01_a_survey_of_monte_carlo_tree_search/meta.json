@@ -1,0 +1,30 @@
+{
+  "title": "Invariant Preservation and Complexity Analysis of Monte Carlo Tree Search Implementations in Swift",
+  "topic": "A Survey of Monte Carlo Tree Search Methods",
+  "domain": "concurrency",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_110414",
+  "created_at": "2027-01-01T11:04:14.641952+00:00",
+  "published_at": "2027-01-01",
+  "description": "Monte Carlo Tree Search (MCTS) is a widely used decision-making framework that balances exploration and exploitation through a four-phase cycle: selection, e...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20270101_050238_a_survey_of_monte_carlo_tree_s",
+  "abstract": "Monte Carlo Tree Search (MCTS) is a widely used decision-making framework that balances exploration and exploitation through a four-phase cycle: selection, expansion, simulation, and backpropagation. This work presents a concise survey of MCTS variants implemented in Swift, focusing on the structural invariants that guarantee correctness and the asymptotic bounds that govern performance. We formalize the invariant that every node's state is reachable from the root by the sequence of moves along its ancestry, and we prove that this invariant is preserved by the selection and expansion operators. Theoretical analysis shows that node insertion, selection, and backpropagation each run in $O(\\log N)$ time under the balanced-search indexing structure employed, while the overall tree size grows linearly with the number of explored states. The source code is available at \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20270101_050238_a_survey_of_monte_carlo_tree_s}."
+}
