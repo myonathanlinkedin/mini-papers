@@ -1,0 +1,30 @@
+{
+  "title": "Sliding-Window Decision Forests for Concept-Drift Streams: Height-Balanced Invariants and Static Verification",
+  "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
+  "domain": "concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_210443",
+  "created_at": "2027-01-01T21:04:43.881310+00:00",
+  "published_at": "2027-01-01",
+  "description": "Concept drift in high-throughput streams demands data structures that can adaptively forget obsolete observations while preserving predictive accuracy. We pr...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20270101_200251_forgetful_forests__data_struct",
+  "abstract": "Concept drift in high-throughput streams demands data structures that can adaptively forget obsolete observations while preserving predictive accuracy. We present a C++ implementation of Forgetful Forests, a collection of lightweight decision trees that maintain a sliding window of recent samples. Each tree is kept height-balanced through deterministic rebalancing, guaranteeing $O(\\log N)$ point and range queries, where $N$ is the window size. We formally prove that the tree height never exceeds $\\lceil \\log_2 N \\rceil + 1$ and that the sliding-window invariant holds after every insertion. Static analysis of the source yields an AST complexity of 238 SLOC and a single function block, confirming the compactness of the design. No empirical timing data are reported; all claims are supported by formal proofs and AST inspection. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20270101_200251_forgetful_forests__data_struct}"
+}
