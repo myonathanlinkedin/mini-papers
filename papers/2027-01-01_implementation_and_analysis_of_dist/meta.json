@@ -1,5 +1,5 @@
 {
-  "title": "Causal Consistency and Height-Balanced Invariants in a Go Implementation of a Distributed Cache Between Virtual Machines",
+  "title": "Height-Balanced Invariant Preservation and Asymptotic Bounds in a Go-Based Distributed Cache for Virtual Machines",
   "topic": "Implementation and Analysis of Distributed Cache Architecture Between Virtual Machines",
   "domain": "concurrency",
   "language": "Go",
@@ -9,22 +9,22 @@
   "date": "2027-01-01",
   "publication_date": "2027-01-01",
   "year": "2027",
-  "release_timestamp": "20270101_170352",
-  "created_at": "2027-01-01T17:03:52.101013+00:00",
+  "release_timestamp": "20270101_170507",
+  "created_at": "2027-01-01T17:05:07.781427+00:00",
   "published_at": "2027-01-01",
-  "description": "We present a lightweight distributed cache that operates across virtual machines using Go's concurrency primitives. The design employs consistent hashing wit...",
+  "description": "Distributed caching across virtual machines is essential for scalable cloud services, yet the coordination of replicated key--value stores introduces subtle ...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
     "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/go/20270101_110342_implementation_and_analysis_of",
-  "abstract": "We present a lightweight distributed cache that operates across virtual machines using Go's concurrency primitives. The design employs consistent hashing with a two-replica policy and a height-balanced binary search tree for local key storage. We formalize a causal ordering invariant derived from Lamport clocks \\cite{Lamport_1978_TimeClocks} and a strict height-balance invariant that guarantees $O(\\log N)$ search and insertion times \\cite{Knuth_1997_ArtOfProgramming}. Static abstract syntax tree (AST) inspection confirms a structural complexity of 151 SLOC and four function blocks, while formal proofs establish the invariants for all state transitions. No empirical wall-clock measurements are reported; the evaluation relies solely on static analysis and invariant verification. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20270101_110342_implementation_and_analysis_of}"
+  "abstract": "Distributed caching across virtual machines is essential for scalable cloud services, yet the coordination of replicated key--value stores introduces subtle consistency and performance challenges. We present a Go implementation that partitions a global key space using a deterministic hash function and replicates each entry on a fixed number of nodes. The design preserves a strict height-balanced invariant on each node's internal map, guaranteeing that point and range queries execute in $O(\\log N)$ time while insertions and deletions remain $O(\\log N)$. Formal invariants are proved by induction over the node's balanced tree representation, and static analysis confirms that the source contains 151 SLOC and four function blocks. No empirical wall-clock measurements are reported; all claims are supported by static AST inspection and formal reasoning. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20270101_110342_implementation_and_analysis_of}"
 }
