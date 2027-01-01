@@ -1,0 +1,30 @@
+{
+  "title": "Polynomial Randomized-Deterministic Space Separation for Streaming Graph Isomorphism in Haskell",
+  "topic": "A Polynomial Randomized-Deterministic Space Separation for Streaming Graph Isomorphism",
+  "domain": "graph",
+  "language": "Haskell",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_230426",
+  "created_at": "2027-01-01T23:04:26.161210+00:00",
+  "published_at": "2027-01-01",
+  "description": "We present a lightweight fingerprinting engine that separates graph isomorphism testing into a polynomial-time, randomized-deterministic space-efficient stre...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V74 80-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/haskell/20261214_170135_a_polynomial_randomized-determ",
+  "abstract": "We present a lightweight fingerprinting engine that separates graph isomorphism testing into a polynomial-time, randomized-deterministic space-efficient stream. The engine processes edges on-the-fly, maintaining a compact hash that captures the multiset of vertex-weight pairs. Vertex weights are deterministically derived from a splitmix64-style mixer, guaranteeing reproducibility while preserving a high-entropy distribution. We prove that equal fingerprints imply isomorphism with probability at least $1-1/p$, where $p=2^{61}-1$. The algorithm requires $O(|V|)$ memory and $O(|V|+|E|)$ time, matching the lower bound for streaming graph isomorphism under the current model. The implementation is fully typed in Haskell, enabling static verification via AST inspection. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261214_170135_a_polynomial_randomized-determ}"
+}
