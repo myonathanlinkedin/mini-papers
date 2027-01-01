@@ -1,0 +1,30 @@
+{
+  "title": "Wear-Leveling-Aware Buddy Allocation with Sub-Allocator Hierarchies for Persistent Memory File Systems",
+  "topic": "Wear-leveling-aware buddy-like memory allocator for persistent memory file systems",
+  "domain": "allocator, buddy, concurrency",
+  "language": "C++",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_130434",
+  "created_at": "2027-01-01T13:04:34.242493+00:00",
+  "published_at": "2027-01-01",
+  "description": "We present a C++ allocator that combines a classic buddy scheme with wear-leveling counters and sub-allocator pools to serve persistent memory file systems. ...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "Intel(R) Xeon(R) 6973P-C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/cpp/20270101_110151_wear-leveling-aware_buddy-like",
+  "abstract": "We present a C++ allocator that combines a classic buddy scheme with wear-leveling counters and sub-allocator pools to serve persistent memory file systems. The design preserves the $O(1)$ allocation hit time of a buddy allocator while ensuring that each leaf block's wear counter is incremented only on first allocation, thereby preventing premature wear-out. We formalize two invariants: (1) the free-list invariant that guarantees no double-free, and (2) the contiguous-arena invariant that guarantees that all blocks of a given order are contiguous in the underlying address space. Static analysis of the source tree yields a worst-case allocation complexity of $O(1)$ and a deallocation complexity of $O(log K)$, where K is the number of active orders. The source code is available at \\url{https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20270101_110151_wear-leveling-aware_buddy-like}."
+}
