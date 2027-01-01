@@ -1,0 +1,30 @@
+{
+  "title": "Zone-Based Write-Optimized Indexing and Space Adaptation in BasaltKV",
+  "topic": "ZonesDB: Building Write-Optimized and Space-Adaptive Key-Value Store on Zoned Storage",
+  "domain": "concurrency",
+  "language": "Swift",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_010405",
+  "created_at": "2027-01-01T01:04:05.930293+00:00",
+  "published_at": "2027-01-01",
+  "description": "BasaltKV is a Swift-based key-value store that exploits zoned storage to achieve write-optimality while adapting its physical layout to the evolving data set...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/swift/20261215_230246_zonesdb__building_write-optimi",
+  "abstract": "BasaltKV is a Swift-based key-value store that exploits zoned storage to achieve write-optimality while adapting its physical layout to the evolving data set. The design partitions the storage surface into fixed-size zones, each holding a contiguous list of entries. A lightweight index maps keys to zone identifiers and entry offsets, enabling point queries in $O(\\log N)$ time. Insertion and deletion are performed by appending to the most waste-efficient zone; when a zone exceeds its capacity, a merge operation consolidates adjacent zones, preserving the height-balanced invariant of the underlying search structure. Formal invariants guarantee that every zone remains strictly height-balanced and that key ordering is maintained across zones. Theoretical analysis shows that all operations are amortized $O(\\log N)$ and that the memory footprint is $O(N)$. The source code is publicly available at \\url{https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261215_230246_zonesdb__building_write-optimi}."
+}
