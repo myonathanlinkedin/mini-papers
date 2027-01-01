@@ -1,7 +1,7 @@
 {
-  "title": "GLAM: Graph Language for Algebraic Manipulation -- Invariant-Preserving Topology and Flow Engine in C#",
+  "title": "Graph Language Semantics and Algebraic Transformation Engine for C# Graph Topology",
   "topic": "GLAM: Graph Language for Algebraic Manipulation",
-  "domain": "concurrency, graph",
+  "domain": "graph, concurrency",
   "language": "C#",
   "author": "Mateus Yonathan",
   "journal": "Polyglot Systems Lab Agentic Research Preprints",
@@ -9,22 +9,22 @@
   "date": "2027-01-01",
   "publication_date": "2027-01-01",
   "year": "2027",
-  "release_timestamp": "20270101_050405",
-  "created_at": "2027-01-01T05:04:05.975298+00:00",
+  "release_timestamp": "20270101_050500",
+  "created_at": "2027-01-01T05:05:00.430240+00:00",
   "published_at": "2027-01-01",
-  "description": "We introduce GLAM, a domain-specific language embedded in C# that represents algebraic expressions as directed acyclic graphs (DAGs) and manipulates them th...",
+  "description": "We present GLAM, a domain-specific graph language embedded in C# that enables algebraic manipulation of directed acyclic graphs (DAGs) while preserving opti...",
   "benchmark_metrics": {
     "measured": false,
     "mean_latency_us": 0.0,
     "p99_latency_us": 0.0,
     "throughput_ops_sec": 0.0,
     "iterations": 0,
-    "host_cpu": "AMD EPYC 7763 64-Core Processor",
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
     "host_os": "Linux 7.0.0-1020-azure",
     "host_cores": 1,
     "host_threads": 2,
     "host_ram_gb": 7.7
   },
   "folder": ".ephemeral_buffer/algorithms/csharp/20261215_050236_glam__graph_language_for_algeb",
-  "abstract": "We introduce GLAM, a domain-specific language embedded in C\\# that represents algebraic expressions as directed acyclic graphs (DAGs) and manipulates them through a network-flow engine. GLAM encodes each algebraic transformation as a graph rewrite rule, preserving the acyclic invariant and guaranteeing optimal substructure during evaluation. The engine performs depth-first search for pattern matching and relaxes edge weights to compute minimal-cost derivations, achieving a worst-case complexity of $O(|V|+|E|)$ for traversal and $O((|V|+|E|)\\log|V|)$ for relaxation, as proven in Section~\\ref{sec:invariants}. Static analysis of the source confirms a single function block and a linear abstract syntax tree, yielding a structural complexity of $O(|V|+|E|)$. The implementation is fully reproducible and available at \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261215_050236_glam__graph_language_for_algeb}."
+  "abstract": "We present GLAM, a domain-specific graph language embedded in C\\# that enables algebraic manipulation of directed acyclic graphs (DAGs) while preserving optimal substructure invariants. GLAM exposes a concise syntax for node-level operations and a traversal engine that guarantees acyclicity and linear-time topological ordering. Formal analysis shows that each transformation preserves the DAG invariant and that the engine achieves $O(|V|+|E|)$ traversal complexity, with path-relaxation steps bounded by $O((|V|+|E|)\\log|V|)$. The implementation is verified through automated AST inspection and invariant proofs, and the source code is publicly available at \\url{https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261215_050236_glam__graph_language_for_algeb}."
 }
