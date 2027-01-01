@@ -1,0 +1,30 @@
+{
+  "title": "Strict Height-Balanced Invariant Preservation in Go MICA: A end-to-end Approach to low-latency In-Memory Key-Value Storage",
+  "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
+  "domain": "concurrency",
+  "language": "Go",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-01",
+  "publication_date": "2027-01-01",
+  "year": "2027",
+  "release_timestamp": "20270101_090704",
+  "created_at": "2027-01-01T09:07:04.187942+00:00",
+  "published_at": "2027-01-01",
+  "description": "We present MICA, a Go-based in-memory key-value store that integrates a lock-striped hash table with a height-balanced binary search tree for secondary index...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/go/20270101_050208_mica__a_holistic_approach_to_f",
+  "abstract": "We present MICA, a Go-based in-memory key-value store that integrates a lock-striped hash table with a height-balanced binary search tree for secondary indexing. The design guarantees $O(\\log N)$ point and range queries, $O(\\log N)$ insertions, and $O(\\log N)$ deletions while preserving a strict height-balance invariant across all buckets. Formal proofs establish that the tree remains balanced after each update, ensuring worst-case bounds independent of input order. Static analysis of the source yields a structural complexity of 212 SLOC and 7 function blocks, with an AST depth of 9. No empirical runtime measurements are reported; all claims are derived from static verification and theoretical analysis. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20270101_050208_mica__a_holistic_approach_to_f}"
+}
