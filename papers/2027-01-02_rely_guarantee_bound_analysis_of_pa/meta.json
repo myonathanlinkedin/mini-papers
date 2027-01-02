@@ -1,0 +1,30 @@
+{
+  "title": "Rely-Guarantee Bound Analysis of Parameterized Concurrent Shared-Memory Programs in PHP: A Balanced Search Tree Approach",
+  "topic": "Rely-guarantee bound analysis of parameterized concurrent shared-memory programs",
+  "domain": "concurrency",
+  "language": "PHP",
+  "author": "Mateus Yonathan",
+  "journal": "Polyglot Systems Lab Agentic Research Preprints",
+  "publisher": "Polyglot Systems Lab",
+  "date": "2027-01-02",
+  "publication_date": "2027-01-02",
+  "year": "2027",
+  "release_timestamp": "20270102_130359",
+  "created_at": "2027-01-02T13:03:59.965804+00:00",
+  "published_at": "2027-01-02",
+  "description": "We present a formal analysis of parameterized concurrent programs written in PHP that manipulate a balanced search tree. By modeling each thread as a finite-...",
+  "benchmark_metrics": {
+    "measured": false,
+    "mean_latency_us": 0.0,
+    "p99_latency_us": 0.0,
+    "throughput_ops_sec": 0.0,
+    "iterations": 0,
+    "host_cpu": "AMD EPYC 9V45 96-Core Processor",
+    "host_os": "Linux 7.0.0-1020-azure",
+    "host_cores": 1,
+    "host_threads": 2,
+    "host_ram_gb": 7.7
+  },
+  "folder": ".ephemeral_buffer/algorithms/php/20261213_140235_rely-guarantee_bound_analysis",
+  "abstract": "We present a formal analysis of parameterized concurrent programs written in PHP that manipulate a balanced search tree. By modeling each thread as a finite-state automaton and applying the rely-guarantee framework, we derive tight asymptotic bounds on the number of interleavings required to reach a target state. The analysis preserves the strict height-balance and key-order invariants of the tree, guaranteeing that every reachable configuration satisfies the AVL-style balance condition. We prove that search, insertion, and rebalancing operations remain bounded by $O(\\log N)$ steps, where $N$ is the number of keys. The approach is implemented in a lightweight PHP library that performs static AST inspection and invariant verification. No empirical timing data is reported; all results are derived from formal reasoning and structural profiling. \\textbf{Source Code}: \\url{https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261213_140235_rely-guarantee_bound_analysis}"
+}
